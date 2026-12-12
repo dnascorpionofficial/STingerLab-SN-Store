@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1603,
+      "stars": 1604,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13552,
+      "stars": 13554,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
