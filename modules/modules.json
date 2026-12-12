@@ -44,7 +44,7 @@
       "homepage": "https://github.com/Shuos118/ADB-Disabler",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 3,
+      "stars": 4,
       "repo": "Shuos118/ADB-Disabler",
       "webui": true,
       "versions": [
@@ -322,7 +322,7 @@
       "homepage": "https://github.com/VD171/deadhand",
       "license": "MIT",
       "category": "Security",
-      "stars": 10,
+      "stars": 11,
       "repo": "VD171/deadhand",
       "webui": false,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4771,
+      "stars": 4772,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 525,
+      "stars": 526,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2848,
+      "stars": 2849,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 168,
+      "stars": 169,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 127,
+      "stars": 128,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1623,7 +1623,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 44,
+      "stars": 45,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
