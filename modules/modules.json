@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 51,
+      "stars": 52,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2728,
+      "stars": 2727,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13556,
+      "stars": 13555,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
