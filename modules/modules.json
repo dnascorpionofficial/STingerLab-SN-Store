@@ -322,7 +322,7 @@
       "homepage": "https://github.com/VD171/deadhand",
       "license": "MIT",
       "category": "Security",
-      "stars": 11,
+      "stars": 12,
       "repo": "VD171/deadhand",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4585,
+      "stars": 4586,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6551,
+      "stars": 6552,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1620,
+      "stars": 1621,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
