@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2730,
+      "stars": 2731,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2894,
+      "stars": 2893,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
