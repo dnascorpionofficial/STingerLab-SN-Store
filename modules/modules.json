@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4228,
+      "stars": 4229,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1868,7 +1868,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2244,
+      "stars": 2245,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
