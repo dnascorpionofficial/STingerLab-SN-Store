@@ -430,7 +430,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 546,
+      "stars": 547,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -465,7 +465,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 546,
+      "stars": 547,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4600,
+      "stars": 4601,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4776,
+      "stars": 4777,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1355,7 +1355,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 386,
+      "stars": 387,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1624,
+      "stars": 1625,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1732,7 +1732,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 204,
+      "stars": 205,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
