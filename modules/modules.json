@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 533,
+      "stars": 534,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1619,
+      "stars": 1620,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
