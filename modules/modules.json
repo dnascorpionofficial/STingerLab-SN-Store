@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 196,
+      "stars": 197,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4573,
+      "stars": 4574,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1623,7 +1623,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 45,
+      "stars": 46,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
