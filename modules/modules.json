@@ -716,7 +716,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 672,
+      "stars": 673,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4311,
+      "stars": 4313,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13566,
+      "stars": 13567,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
