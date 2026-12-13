@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4309,
+      "stars": 4310,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4775,
+      "stars": 4776,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2895,
+      "stars": 2896,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1622,
+      "stars": 1623,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1771,21 +1771,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v3.0.0 (521-59cf8bf-release)",
+          "version": "v3.1.0 (540-3f420d5-release)",
           "prerelease": false,
-          "versionCode": 521,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.0.0/ZNNext-v3.0.0-521-59cf8bf-release.zip",
-          "changelog": "## What's Changed\n* feat(hook)!: plugin-based hook engines by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/277\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.23.0...v3.0.0",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.0.0",
-          "size": 5190573,
-          "sha256": "f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d",
-          "timestamp": 1797073377000,
+          "versionCode": 540,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.0/ZNNext-v3.1.0-540-3f420d5-release.zip",
+          "changelog": "## What's Changed\n* chore(deps): bump the crates group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/273\n* chore(deps): bump loader/src/external/libarchive from `0e45d68` to `f647bd6` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/271\n* chore(deps): bump @m3e/icons from 1.0.24 to 2.13.9 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/265\n* chore(deps): bump vue from 3.5.46 to 3.5.47 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/264\n* chore(deps): bump @material-symbols/font-400 from 0.49.0 to 0.50.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/263\n* chore(deps): bump actions/download-artifact from 7 to 8 by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/257\n* chore(deps): bump @m3e/web from 2.13.9 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/262\n* chore(deps-dev): bump vite from 8.4.0 to 8.4.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/261\n* feat: custom linker with CSOLoader and YukiLinker by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/278\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.0.0...v3.1.0",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.1.0",
+          "size": 7966612,
+          "sha256": "92a577b1476682e4cf5c67b44663f91598a49c6fcdd779694733ce2ec6a2a032",
+          "timestamp": 1797162056000,
           "assets": [
             {
-              "name": "ZNNext-v3.0.0-521-59cf8bf-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.0.0/ZNNext-v3.0.0-521-59cf8bf-release.zip",
-              "size": 5190573,
-              "sha256": "f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d"
+              "name": "ZNNext-v3.1.0-540-3f420d5-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.0/ZNNext-v3.1.0-540-3f420d5-release.zip",
+              "size": 7966612,
+              "sha256": "92a577b1476682e4cf5c67b44663f91598a49c6fcdd779694733ce2ec6a2a032"
             }
           ]
         }
