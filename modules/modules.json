@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4611,
+      "stars": 4612,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 673,
+      "stars": 674,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 548,
+      "stars": 549,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4231,
+      "stars": 4230,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 132,
+      "stars": 133,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
