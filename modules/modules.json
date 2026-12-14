@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4318,
+      "stars": 4319,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1520,7 +1520,7 @@
       "id": "vdgoogle",
       "name": "VD Google",
       "author": "VD171",
-      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
+      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
       "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/modules/icons/VD171__VD-Google.png",
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
@@ -1530,21 +1530,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.17",
+          "version": "v1.18.1",
           "prerelease": false,
-          "versionCode": 101700,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.17/VDGoogle-WebUI-v1.17.zip",
-          "changelog": "- The About screen's \"See also\" now lists every sibling project with a short description of each, in the app and the WebUI.\n- Exporting the report now asks you to confirm first and records the action in the local on-device log, the same as the WebUI.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.17",
-          "size": 4832338,
-          "sha256": "41a722f57d6caef89e1389677131c672196a11dc768e824c068e9c88d01a1a07",
-          "timestamp": 1797025346000,
+          "versionCode": 101801,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.18.1/VDGoogle-WebUI-v1.18.1.zip",
+          "changelog": "- The WebUI module now updates itself. A new Updates tab checks a signed feed and applies incremental, flashless updates in place, no reflash needed; each update is verified against a bundled key and a downgrade is refused.\n- With this, VD Google is no longer fully offline: the module reaches the network to fetch its own signed updates. Your readings and the exported report still never leave the device, the app still declares no permissions at all, and there is still no telemetry.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.18.1",
+          "size": 4973999,
+          "sha256": "6e1932ba60f10f4292e82f5e6b552d4fa6332627453a6edd8729b190fb8c5fe0",
+          "timestamp": 1797244480000,
           "assets": [
             {
-              "name": "VDGoogle-WebUI-v1.17.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.17/VDGoogle-WebUI-v1.17.zip",
-              "size": 4832338,
-              "sha256": "41a722f57d6caef89e1389677131c672196a11dc768e824c068e9c88d01a1a07"
+              "name": "VDGoogle-WebUI-v1.18.1.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.18.1/VDGoogle-WebUI-v1.18.1.zip",
+              "size": 4973999,
+              "sha256": "6e1932ba60f10f4292e82f5e6b552d4fa6332627453a6edd8729b190fb8c5fe0"
             }
           ]
         }
