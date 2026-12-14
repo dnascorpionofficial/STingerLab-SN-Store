@@ -1564,51 +1564,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.26",
+          "version": "v1.26.1",
           "prerelease": false,
-          "versionCode": 102600,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-arm64-v8a-full.zip",
-          "changelog": "Improved:\n\n- Backing up a very large app to a Telegram destination no longer needs a second full copy of the backup on the device. The archive is streamed straight into the upload, one chunk at a time, so a backup of any size goes through.\n\nFixed:\n\n- The scheduled-job app picker showed empty tiles with the app name pushed off to the side. App names now render in place.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.26",
-          "size": 63448379,
-          "sha256": "87f24b6cb5cb03844b08c6cbaf038adb396e1f41abd944cd5b5b0ea7808365dd",
-          "timestamp": 1797209992000,
+          "versionCode": 102601,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-arm64-v8a-full.zip",
+          "changelog": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.26.1",
+          "size": 61063083,
+          "sha256": "409b01d114defa33f982da55343df1d1c575311dcb22de25717d2fa5b087e744",
+          "timestamp": 1797282158000,
           "assets": [
             {
-              "name": "VD-Backup-v1.26-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-arm64-v8a-full.zip",
-              "size": 63448379,
-              "sha256": "87f24b6cb5cb03844b08c6cbaf038adb396e1f41abd944cd5b5b0ea7808365dd"
+              "name": "VD-Backup-v1.26.1-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-arm64-v8a-full.zip",
+              "size": 61063083,
+              "sha256": "409b01d114defa33f982da55343df1d1c575311dcb22de25717d2fa5b087e744"
             },
             {
-              "name": "VD-Backup-v1.26-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-armeabi-v7a-full.zip",
-              "size": 63341187,
-              "sha256": "3fb8e1342790908baea86edde414ba1d41ef8398ee03ce78d9be19e9aa4b99d0"
+              "name": "VD-Backup-v1.26.1-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-armeabi-v7a-full.zip",
+              "size": 61802197,
+              "sha256": "967c409e2e64e3e0bc3ee4125111e82d1aa11954779201818c536885afcd5926"
             },
             {
-              "name": "VD-Backup-v1.26-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-universal-full.zip",
-              "size": 274737613,
-              "sha256": "965ec7a467f43c9fad9d071f0373898b5a8a3700373752069594e2456ec933b6"
+              "name": "VD-Backup-v1.26.1-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-universal-full.zip",
+              "size": 267008697,
+              "sha256": "26711fe5c149d261b6727a6e28969d5f06636f016156a086bc47cea795104463"
             },
             {
-              "name": "VD-Backup-v1.26-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-universal-lite.zip",
-              "size": 74471827,
-              "sha256": "5a7619f56d4d003a657f21dee235c772f9c14b80bca00190aff176963cbd2ca5"
+              "name": "VD-Backup-v1.26.1-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-universal-lite.zip",
+              "size": 66742925,
+              "sha256": "92a71b76db966e465eacd2554ce4964fc7c05474562147f0a76d87bf5002df3e"
             },
             {
-              "name": "VD-Backup-v1.26-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-x86-full.zip",
-              "size": 76770380,
-              "sha256": "8cabb0c6014abbe8c3dcec91876093fbf85387653a1e0b6b1aed134dd3458910"
+              "name": "VD-Backup-v1.26.1-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-x86-full.zip",
+              "size": 74952131,
+              "sha256": "cb7ba4c3bf5d506e8bdfe9c44b444a3a77489b8fbf172294821e57734416ef61"
             },
             {
-              "name": "VD-Backup-v1.26-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-x86_64-full.zip",
-              "size": 74894597,
-              "sha256": "369bed581dfc705ad7d12b28dfb4f5b94a82a31d36dc333a4846d715926d4829"
+              "name": "VD-Backup-v1.26.1-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.26.1/VD-Backup-v1.26.1-x86_64-full.zip",
+              "size": 72907934,
+              "sha256": "a61311356173be1eb0556e235a332d721e0526cbdb0e8ba9e8731a40defbc95b"
             }
           ]
         }
