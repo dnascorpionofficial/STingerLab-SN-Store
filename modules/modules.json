@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 356,
+      "stars": 357,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2733,
+      "stars": 2734,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4319,
+      "stars": 4320,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 171,
+      "stars": 172,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
