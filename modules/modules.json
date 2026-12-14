@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 201,
+      "stars": 202,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 888,
+      "stars": 889,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6553,
+      "stars": 6554,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
