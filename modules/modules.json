@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 3000,
+      "stars": 3001,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -259,21 +259,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v6.22-vd",
+          "version": "v6.23-vd",
           "prerelease": false,
-          "versionCode": 602200,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip",
-          "changelog": "- The fingerprint auto-update is now signed end to end. The feed publishes a detached signature for every resource, and the module verifies it before applying anything, refusing an unsigned or tampered profile (fail-closed). The feed has its own signing key, separate from the module-release key, so a compromise of one never forges the other.\n- The WebUI moves to the shared look used across the modules: a three-way theme (automatic, dark or light) that can follow your system, self-hosted fonts, and a cleaner, consistent interface.\n- The \"restart Play Services\" action now also restarts the Play Store, matching what saving your configuration already did, so a fresh integrity check sees the current profile everywhere.\n- Coherence: the verified-boot state and API-level properties are adjusted only when your device already exposes them, mirroring a stock device instead of adding values stock would not have.\n- The self-updater is sturdier: it no longer resumes an outdated or downgrade update after you reflash a newer build, even before the next reboot.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.22-vd",
-          "size": 906970,
-          "sha256": "415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
-          "timestamp": 1797027157000,
+          "versionCode": 602300,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip",
+          "changelog": "- The WebUI now follows a language switch everywhere. The Updates panel and the live progress toast re-render in the language you pick, instead of staying on the one that was active when the panel opened.\n- New interface-scale control in the System tab, so you can size the WebUI to your screen.\n- The fingerprint auto-update is sturdier at boot. A process wedged elsewhere on the device can no longer stall the once-per-boot profile refresh, and the environment read it depends on is hardened against unusual values.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.23-vd",
+          "size": 909454,
+          "sha256": "078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf",
+          "timestamp": 1797252658000,
           "assets": [
             {
-              "name": "COPG-VD-v6.22-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip",
-              "size": 906970,
-              "sha256": "415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009"
+              "name": "COPG-VD-v6.23-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.23-vd/COPG-VD-v6.23-vd.zip",
+              "size": 909454,
+              "sha256": "078990d4647681a8ae5df6880d1a0c335d08c16b2af6fac7f3d1683b842a5dcf"
             }
           ]
         }
@@ -1389,7 +1389,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3588,
+      "stars": 3589,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1080,
+      "stars": 1079,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
