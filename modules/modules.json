@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 834,
+      "stars": 835,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 544,
+      "stars": 545,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6554,
+      "stars": 6553,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1868,7 +1868,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2246,
+      "stars": 2247,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
