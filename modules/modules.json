@@ -5,7 +5,7 @@
       "id": "brene",
       "name": ".BRENE - SUSFS",
       "author": "rrr333nnn333, simonpunk, KOWX712",
-      "description": "KernelSU module with SUSFS support and more",
+      "description": "Root hiding module for KernelSU with SUSFS support and more",
       "icon": "",
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
@@ -15,21 +15,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.0.77",
+          "version": "v0.0.78",
           "prerelease": false,
-          "versionCode": 77,
-          "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.77/BRENE-v0.0.77.zip",
-          "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\n\n⚫ add: exceptions to /data/local/tmp hiding (#72)\n⚫ webui: update PlayIntegrityFork module id\n⚫ webui: add zygisk-detach module to Incompatible/Untested modules\n⚫ add: Remove suspicious directories in /sdcard/Android/[data | media | obb]\n⚫ improve: Hide KernelSU directories: add support to the new SukiSU Nova package name\n⚫ fix: add executable permission to remove_sus_dir.sh file\n⚫ add: Hide Gapps\n⚫ add: exceptions to \"Hide non-standard /sdcard paths\"\n⚫ improve: run \"Remove Custom ROM and PIF properties\" after /storage/emulated/0/Android is accessible\n\n## What's Changed\n* add: exceptions to /data/local/tmp hiding by @tthorntone in https://github.com/rrr333nnn333/BRENE/pull/72\n\n## New Contributors\n* @tthorntone made their first contribution in https://github.com/rrr333nnn333/BRENE/pull/72\n\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.76...v0.0.77",
-          "changelogUrl": "https://github.com/rrr333nnn333/BRENE/releases/tag/v0.0.77",
-          "size": 123997,
-          "sha256": "e6b1383bb1324c8a88be4e4bdf1abd1f05f45c8d9fe913e19443c1f7cfb0a47e",
-          "timestamp": 1795398021000,
+          "versionCode": 78,
+          "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.78/BRENE-v0.0.78.zip",
+          "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\n\n⚫ webui: drop dead modules\n⚫ add: post-boot.sh stage and move some features to it\n⚫ improve: add support for SUSFS 2.5.0\n⚫ webui: drop Re-Malwack module (outdated and detectable)\n⚫ improve: move more features to post-boot stage\n⚫ improve: new module description\n⚫ drop: Spoof verified boot hash property\n⚫ improve: wait 1s instead of 3s in post-boot stage\n⚫ refactor: Hide Vector Injection\n⚫ improve: add update_module_description wrapper\n⚫ webui: add detection vectors\n\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.77...v0.0.78",
+          "changelogUrl": "https://github.com/rrr333nnn333/BRENE/releases/tag/v0.0.78",
+          "size": 122202,
+          "sha256": "db54e42df8f300d2ab9e3d4b02746af7612abac2717f260b7b4a87918ec9c072",
+          "timestamp": 1797218000000,
           "assets": [
             {
-              "name": "BRENE-v0.0.77.zip",
-              "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.77/BRENE-v0.0.77.zip",
-              "size": 123997,
-              "sha256": "e6b1383bb1324c8a88be4e4bdf1abd1f05f45c8d9fe913e19443c1f7cfb0a47e"
+              "name": "BRENE-v0.0.78.zip",
+              "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.78/BRENE-v0.0.78.zip",
+              "size": 122202,
+              "sha256": "db54e42df8f300d2ab9e3d4b02746af7612abac2717f260b7b4a87918ec9c072"
             }
           ]
         }
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 833,
+      "stars": 834,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4231,
+      "stars": 4230,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
