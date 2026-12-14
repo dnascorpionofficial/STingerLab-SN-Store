@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 198,
+      "stars": 199,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4619,
+      "stars": 4620,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 885,
+      "stars": 886,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
