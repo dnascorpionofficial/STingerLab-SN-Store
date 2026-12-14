@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2999,
+      "stars": 3000,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -642,7 +642,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 549,
+      "stars": 550,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 673,
+      "stars": 674,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13571,
+      "stars": 13572,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
