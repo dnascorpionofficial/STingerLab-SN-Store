@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 357,
+      "stars": 358,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1079,
+      "stars": 1080,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
