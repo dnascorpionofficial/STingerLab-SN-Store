@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2854,
+      "stars": 2855,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13575,
+      "stars": 13576,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
