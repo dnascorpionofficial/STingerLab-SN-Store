@@ -430,7 +430,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 556,
+      "stars": 557,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -465,7 +465,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 556,
+      "stars": 557,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2857,
+      "stars": 2858,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2899,
+      "stars": 2900,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6557,
+      "stars": 6556,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13596,
+      "stars": 13597,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
