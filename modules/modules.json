@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 474,
+      "stars": 475,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 360,
+      "stars": 359,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2858,
+      "stars": 2859,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
