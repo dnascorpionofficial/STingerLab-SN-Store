@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4639,
+      "stars": 4640,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 841,
+      "stars": 842,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 892,
+      "stars": 893,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1133,7 +1133,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 520,
+      "stars": 521,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13596,
+      "stars": 13599,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
