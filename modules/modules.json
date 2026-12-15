@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1115,
+      "stars": 1116,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4642,
+      "stars": 4641,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4795,
+      "stars": 4794,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/ThePedroo/ReLSPosed",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 910,
+      "stars": 909,
       "repo": "ThePedroo/ReLSPosed",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4238,
+      "stars": 4237,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6558,
+      "stars": 6557,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13600,
+      "stars": 13599,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
