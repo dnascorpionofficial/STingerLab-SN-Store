@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 841,
+      "stars": 842,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13589,
+      "stars": 13590,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
