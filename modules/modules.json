@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 357,
+      "stars": 358,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4321,
+      "stars": 4322,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1252,21 +1252,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "v2.4.0-r7-5a75694",
+          "version": "v2.4.0-r8",
           "prerelease": true,
-          "versionCode": 1796222736,
-          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r7/susfs_guard_lkm-module-v2.4.0-r7-arm64.zip",
-          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#253** — the create gate now follows each kernel's real `filename_parentat()` ABI: pointer-returning and consuming the name on failure below 5.15, `int`-returning with call-site ownership from 5.15 on. Before this, 5.15+ kernels answered a 32-bit `-ENOENT` where a `struct filename *` was expected (`putname(0xFFFFFFFE)`, #238 / #239) or returned success without filling the parent (`mnt_want_write(NULL)`, #239).\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
-          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r7",
-          "size": 19852393,
-          "sha256": "5b36c9c7f9e301850bbad5c541cf4119a37775351927ae4ba4a990aab838bb24",
-          "timestamp": 1796223145000,
+          "versionCode": 1797321786,
+          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r8/susfs_guard_lkm-module-v2.4.0-r8-arm64.zip",
+          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#269** — hidden paths now answer the way an absent path in the same parent does: `-ENOTDIR` is translated to `-ENOENT` for hidden non-directories (a trailing slash in `stat`/`open`/`access`, `unlinkat`, `renameat2`, `linkat`, the kstat family); the create gate answers `-EROFS` when the parent is read-only (`mkdir`, `touch`, `O_CREAT`), translates `-EEXIST`/`-ENOENT`/`-EISDIR` on `O_CREAT`, and `-ENOENT` for `linkat`'s old path; the umount gate now covers the Android app_zygote isolated UID range 90000–98999; `/proc/<pid>/fd/<N>` symlinks are hidden like `/proc/<pid>/map_files`, both through inline return hooks.\n- **#263** — `selinux_hide`: the write spoof is gated on KernelSU's allow predicate, and the setprocattr path runs the upstream checks before committing the sid.\n- **#261** — kallrecon: the kallsyms token table is bounds-checked before it is dereferenced.\n- **#258** — the last two inline targets (`avc`, `inode_permission`) are installed as entry stubs, the only inline form left.\n- **#256** — hooks: `generic_shutdown_super` is installed as an entry stub, held inodes are dropped before the VFS checks `s_inodes`, and hk_inline restores every live entry at exit.\n- **`f2642d4`** — kallrecon: a 2 MB-aligned last offsets word no longer ends discovery with `KALLRECON_NO_LAYOUT` (init_module errno 61, #257).\n- **`1ab8e2a`** — `selinux_hide`: setxattr/post_setxattr follow upstream 2.4.0 — the relabel and authorization checks run before the sid update, and the direct `isec->sid` write is gone (with the superblock flags read as u16 and `SBLABEL_MNT` 0x10, `e46341c`/`090688d`).\n- **`63f6e34`** — selinuxfs rule queries are spoofed for app UIDs: `context` and `access` answer from the hidden sid table, the `status` page is a fake page, and selinuxfs slots already owned by KernelSU are chained instead of displaced.\n- **`79e3ad8`** — SELinux inode/superblock/task security layouts are derived from the running kernel's code when BTF is missing (the 5.10 builds) instead of compile-time offsets.\n- **`a5d5d81`** — one inline-stub template expanded per hook from a save-set template.\n- **`162c634`** — RET stubs return the decision's value; **`8a9f288`** the RET save sets cover the slots their decides read; **`156ff35`** the save-set bitmaps are visible to the assembler.\n- **`71504a0`** — `selftest=1` module self-test that checks the RET stub contract on a module-local target.\n- **`ce10f63`** — `lsm_hook` takes every hook layout from the device's own BTF (with a code-scan fallback when BTF is absent) instead of this build's headers.\n- **`367286f`** — `susfs_insmod` binds the probe cache to the slot list (cache version 2, slot count): a cache written before `PROC_FD_LINK` existed is re-probed instead of leaving the new slot on the fallback.\n- **`58e95e2`** — the loader probe uses a private trace instance and never touches the system trace; the packer refuses empty artefacts.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
+          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r8",
+          "size": 21525849,
+          "sha256": "5774d5c5c922e2d70f203bfaae92da8698fec432cc38eac1b49243a5b2287815",
+          "timestamp": 1797321834000,
           "assets": [
             {
-              "name": "susfs_guard_lkm-module-v2.4.0-r7-arm64.zip",
-              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r7/susfs_guard_lkm-module-v2.4.0-r7-arm64.zip",
-              "size": 19852393,
-              "sha256": "5b36c9c7f9e301850bbad5c541cf4119a37775351927ae4ba4a990aab838bb24"
+              "name": "susfs_guard_lkm-module-v2.4.0-r8-arm64.zip",
+              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r8/susfs_guard_lkm-module-v2.4.0-r8-arm64.zip",
+              "size": 21525849,
+              "sha256": "5774d5c5c922e2d70f203bfaae92da8698fec432cc38eac1b49243a5b2287815"
             }
           ]
         }
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6555,
+      "stars": 6556,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
