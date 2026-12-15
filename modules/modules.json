@@ -259,21 +259,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v6.24-vd",
+          "version": "v6.24.1-vd",
           "prerelease": false,
-          "versionCode": 602400,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24-vd/COPG-VD-v6.24-vd.zip",
-          "changelog": "- Fetch Pixel profile now lets you choose a specific build, not only the newest. Pick device, channel and then a build from the recent history (the newest one is marked), and the module fetches exactly that profile. The channel list shows just the channel name (Release, Beta or Canary), with the dates moved into the build list.\n- The selection menus across the WebUI are now themed dropdowns that match the rest of the module, in place of the device's native picker.\n- A device fingerprint stored with escaped slashes is now read and written with clean slashes, so the spoofed fingerprint is always well-formed no matter how the profile was saved.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24-vd",
-          "size": 916552,
-          "sha256": "932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8",
-          "timestamp": 1797360912000,
+          "versionCode": 602401,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip",
+          "changelog": "- Fix the Fetch Pixel profile selectors: the device and build dropdowns could close themselves the moment the list scrolled, so a long list such as the device picker would not stay open. They now open and scroll normally.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24.1-vd",
+          "size": 916568,
+          "sha256": "c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
+          "timestamp": 1797363455000,
           "assets": [
             {
-              "name": "COPG-VD-v6.24-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24-vd/COPG-VD-v6.24-vd.zip",
-              "size": 916552,
-              "sha256": "932317744e4c05cfbadb5de2d6b1b0cb42950bf06d37141f4b8011f14ee67fe8"
+              "name": "COPG-VD-v6.24.1-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip",
+              "size": 916568,
+              "sha256": "c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f"
             }
           ]
         }
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4793,
+      "stars": 4794,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2901,
+      "stars": 2902,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1902,7 +1902,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 453,
+      "stars": 452,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
