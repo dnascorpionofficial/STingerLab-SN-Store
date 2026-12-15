@@ -322,7 +322,7 @@
       "homepage": "https://github.com/VD171/deadhand",
       "license": "MIT",
       "category": "Security",
-      "stars": 13,
+      "stars": 14,
       "repo": "VD171/deadhand",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 842,
+      "stars": 843,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4324,
+      "stars": 4325,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 567,
+      "stars": 568,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
