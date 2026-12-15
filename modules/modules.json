@@ -430,7 +430,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 553,
+      "stars": 554,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -465,7 +465,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 553,
+      "stars": 554,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 889,
+      "stars": 890,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1737,21 +1737,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.7.0-10223",
+          "version": "v0.7.0-10225",
           "prerelease": false,
-          "versionCode": 10223,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49251985500/YukiZygisk-v0.7.0-10223-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10223`\n- Version code: `10223`\n- Ref: `main`\n- Commit: `d80f6088b2531cd5363a25f13858205f5bcebda4`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/49251985500",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-49251985500",
-          "size": 4387727,
-          "sha256": "2574fef3eb7e3d6a780bb3d2177594969ae080f2a36d0ffc9284510893f597dc",
-          "timestamp": 1797239913000,
+          "versionCode": 10225,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49439903309/YukiZygisk-v0.7.0-10225-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10225`\n- Version code: `10225`\n- Ref: `main`\n- Commit: `2646a0bad8089f18931887972aa1f925ae8a3db5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/49439903309",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-49439903309",
+          "size": 4403270,
+          "sha256": "f20f0b77d5a937af9833f66c1ed42b0dce61a483e7a20893f850984b7f87e5be",
+          "timestamp": 1797298924000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.7.0-10223-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49251985500/YukiZygisk-v0.7.0-10223-all-kmi-arm64-v8a.zip",
-              "size": 4387727,
-              "sha256": "2574fef3eb7e3d6a780bb3d2177594969ae080f2a36d0ffc9284510893f597dc"
+              "name": "YukiZygisk-v0.7.0-10225-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49439903309/YukiZygisk-v0.7.0-10225-all-kmi-arm64-v8a.zip",
+              "size": 4403270,
+              "sha256": "f20f0b77d5a937af9833f66c1ed42b0dce61a483e7a20893f850984b7f87e5be"
             }
           ]
         }
