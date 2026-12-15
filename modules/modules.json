@@ -78,7 +78,7 @@
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 20,
+      "stars": 21,
       "repo": "Infiniti151/acc-with-webui",
       "webui": false,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 359,
+      "stars": 360,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 564,
+      "stars": 565,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
