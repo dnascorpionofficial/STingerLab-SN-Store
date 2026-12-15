@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4624,
+      "stars": 4625,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1949,
+      "stars": 1948,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
