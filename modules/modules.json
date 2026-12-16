@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1608,
+      "stars": 1607,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4643,
+      "stars": 4642,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -808,7 +808,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7783,
+      "stars": 7782,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -1530,21 +1530,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.18.1",
+          "version": "v1.19",
           "prerelease": false,
-          "versionCode": 101801,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.18.1/VDGoogle-WebUI-v1.18.1.zip",
-          "changelog": "- The WebUI module now updates itself. A new Updates tab checks a signed feed and applies incremental, flashless updates in place, no reflash needed; each update is verified against a bundled key and a downgrade is refused.\n- With this, VD Google is no longer fully offline: the module reaches the network to fetch its own signed updates. Your readings and the exported report still never leave the device, the app still declares no permissions at all, and there is still no telemetry.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.18.1",
-          "size": 4973999,
-          "sha256": "6e1932ba60f10f4292e82f5e6b552d4fa6332627453a6edd8729b190fb8c5fe0",
-          "timestamp": 1797244480000,
+          "versionCode": 101900,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19/VDGoogle-WebUI-v1.19.zip",
+          "changelog": "- The attestations list in the WebUI now shows each app's real icon and name, matching the native app.\n- The exported report now carries a one-line verdict (rcsConnected, walletAttested), a schema version, and the surface it came from (app or WebUI), so a tool reads the answer without re-deriving it.\n- More robust reads: concurrent refreshes no longer race the database copy into an empty result, large system files are no longer cut off by a transfer size limit, a stuck root call now times out instead of spinning forever, and on a dual-SIM device the RCS provisioning reads the active data SIM.\n- The Wallet attestation reset writes its result more safely (content validated, written in place, ownership and security context preserved), and the local action log now survives a corrupt entry.\n- Privacy wording reconciled with the self-update. The WebUI and the catalog summary now match the app: reads happen on-device, there is zero telemetry, your readings and the export never leave the device, and the module only fetches its own signed updates.\n- The Updates \"trusted\" profile is no longer a one-tap choice in the WebUI, because it disables update signature verification. It stays available only for a configuration that is already trusted.\n- Interface polish: themed dropdowns, no stale version string without root, the RCS number re-hides when you leave the tab, and the Updates tab is reachable by swipe.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.19",
+          "size": 4982972,
+          "sha256": "5640403385f522847e2164d203c57a24ad36488221640847ac9589be6ffdb8b4",
+          "timestamp": 1797396167000,
           "assets": [
             {
-              "name": "VDGoogle-WebUI-v1.18.1.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.18.1/VDGoogle-WebUI-v1.18.1.zip",
-              "size": 4973999,
-              "sha256": "6e1932ba60f10f4292e82f5e6b552d4fa6332627453a6edd8729b190fb8c5fe0"
+              "name": "VDGoogle-WebUI-v1.19.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19/VDGoogle-WebUI-v1.19.zip",
+              "size": 4982972,
+              "sha256": "5640403385f522847e2164d203c57a24ad36488221640847ac9589be6ffdb8b4"
             }
           ]
         }
@@ -1697,7 +1697,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7783,
+      "stars": 7782,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -1732,7 +1732,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 208,
+      "stars": 209,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
