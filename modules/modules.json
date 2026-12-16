@@ -356,7 +356,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 962,
+      "stars": 963,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -430,7 +430,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 561,
+      "stars": 562,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -465,7 +465,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 561,
+      "stars": 562,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 569,
+      "stars": 571,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1133,7 +1133,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 521,
+      "stars": 522,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 174,
+      "stars": 175,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1732,7 +1732,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 209,
+      "stars": 210,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
