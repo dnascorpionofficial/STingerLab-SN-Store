@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2860,
+      "stars": 2859,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6558,
+      "stars": 6557,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
