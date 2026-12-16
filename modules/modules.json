@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 474,
+      "stars": 475,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1126,
+      "stars": 1125,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -356,7 +356,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 963,
+      "stars": 964,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4654,
+      "stars": 4655,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 850,
+      "stars": 851,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2905,
+      "stars": 2906,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
