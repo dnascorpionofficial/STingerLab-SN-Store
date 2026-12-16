@@ -78,7 +78,7 @@
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 21,
+      "stars": 22,
       "repo": "Infiniti151/acc-with-webui",
       "webui": false,
       "versions": [
@@ -293,21 +293,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (298-a733391-release)",
+          "version": "1.4.6 (299-8154d0f-release)",
           "prerelease": false,
-          "versionCode": 298,
-          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-298-a733391/CustomMyKeymint-1.4.6-298-a733391-release.zip",
-          "changelog": "",
-          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-298-a733391",
-          "size": 8144926,
-          "sha256": "2784826e2506102add01ce9e9a55fdd32e28724d7046ec4174b16944c6aea213",
-          "timestamp": 1797435459000,
+          "versionCode": 299,
+          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-299-8154d0f/CustomMyKeymint-1.4.6-299-8154d0f-release.zip",
+          "changelog": "支持导入pif.json指纹",
+          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-299-8154d0f",
+          "size": 8159102,
+          "sha256": "153bc31fa7e96e04e9bfc6ca9a1408a352d2b829ec81b4a0878efc591bc4e72f",
+          "timestamp": 1797441624000,
           "assets": [
             {
-              "name": "CustomMyKeymint-1.4.6-298-a733391-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-298-a733391/CustomMyKeymint-1.4.6-298-a733391-release.zip",
-              "size": 8144926,
-              "sha256": "2784826e2506102add01ce9e9a55fdd32e28724d7046ec4174b16944c6aea213"
+              "name": "CustomMyKeymint-1.4.6-299-8154d0f-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-299-8154d0f/CustomMyKeymint-1.4.6-299-8154d0f-release.zip",
+              "size": 8159102,
+              "sha256": "153bc31fa7e96e04e9bfc6ca9a1408a352d2b829ec81b4a0878efc591bc4e72f"
             }
           ]
         }
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4653,
+      "stars": 4654,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2736,
+      "stars": 2737,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 849,
+      "stars": 850,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 571,
+      "stars": 572,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1031,7 +1031,7 @@
       "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 176,
+      "stars": 177,
       "repo": "OnyxZygisk/OnyxZygisk",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 175,
+      "stars": 176,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13612,
+      "stars": 13613,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
