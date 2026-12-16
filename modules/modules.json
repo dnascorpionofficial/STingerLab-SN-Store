@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 3000,
+      "stars": 3001,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 359,
+      "stars": 358,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 34,
+      "stars": 35,
       "repo": "LyraVoid/NoShot",
       "webui": true,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 567,
+      "stars": 568,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
