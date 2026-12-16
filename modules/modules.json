@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 53,
+      "stars": 54,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4643,
+      "stars": 4644,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -808,7 +808,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7783,
+      "stars": 7782,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 568,
+      "stars": 569,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 172,
+      "stars": 173,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1697,7 +1697,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7783,
+      "stars": 7782,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
