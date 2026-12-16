@@ -293,21 +293,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (291-4cd0ff6-release)",
+          "version": "1.4.6 (298-a733391-release)",
           "prerelease": false,
-          "versionCode": 291,
-          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-291-4cd0ff6/CustomMyKeymint-1.4.6-291-4cd0ff6-release.zip",
-          "changelog": "增强soter功能伪装，优化soter实现方式",
-          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-291-4cd0ff6",
-          "size": 8114779,
-          "sha256": "42adb313ae53d8597274bcba599f36acca90188261ba1cb94ef420b6cb8d8613",
-          "timestamp": 1796629279000,
+          "versionCode": 298,
+          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-298-a733391/CustomMyKeymint-1.4.6-298-a733391-release.zip",
+          "changelog": "",
+          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-298-a733391",
+          "size": 8144926,
+          "sha256": "2784826e2506102add01ce9e9a55fdd32e28724d7046ec4174b16944c6aea213",
+          "timestamp": 1797435459000,
           "assets": [
             {
-              "name": "CustomMyKeymint-1.4.6-291-4cd0ff6-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-291-4cd0ff6/CustomMyKeymint-1.4.6-291-4cd0ff6-release.zip",
-              "size": 8114779,
-              "sha256": "42adb313ae53d8597274bcba599f36acca90188261ba1cb94ef420b6cb8d8613"
+              "name": "CustomMyKeymint-1.4.6-298-a733391-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-298-a733391/CustomMyKeymint-1.4.6-298-a733391-release.zip",
+              "size": 8144926,
+              "sha256": "2784826e2506102add01ce9e9a55fdd32e28724d7046ec4174b16944c6aea213"
             }
           ]
         }
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 847,
+      "stars": 848,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
