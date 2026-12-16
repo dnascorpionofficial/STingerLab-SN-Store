@@ -808,7 +808,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7782,
+      "stars": 7783,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4795,
+      "stars": 4796,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1530,21 +1530,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.19",
+          "version": "v1.19.1",
           "prerelease": false,
-          "versionCode": 101900,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19/VDGoogle-WebUI-v1.19.zip",
-          "changelog": "- The attestations list in the WebUI now shows each app's real icon and name, matching the native app.\n- The exported report now carries a one-line verdict (rcsConnected, walletAttested), a schema version, and the surface it came from (app or WebUI), so a tool reads the answer without re-deriving it.\n- More robust reads: concurrent refreshes no longer race the database copy into an empty result, large system files are no longer cut off by a transfer size limit, a stuck root call now times out instead of spinning forever, and on a dual-SIM device the RCS provisioning reads the active data SIM.\n- The Wallet attestation reset writes its result more safely (content validated, written in place, ownership and security context preserved), and the local action log now survives a corrupt entry.\n- Privacy wording reconciled with the self-update. The WebUI and the catalog summary now match the app: reads happen on-device, there is zero telemetry, your readings and the export never leave the device, and the module only fetches its own signed updates.\n- The Updates \"trusted\" profile is no longer a one-tap choice in the WebUI, because it disables update signature verification. It stays available only for a configuration that is already trusted.\n- Interface polish: themed dropdowns, no stale version string without root, the RCS number re-hides when you leave the tab, and the Updates tab is reachable by swipe.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.19",
-          "size": 4982972,
-          "sha256": "5640403385f522847e2164d203c57a24ad36488221640847ac9589be6ffdb8b4",
-          "timestamp": 1797396167000,
+          "versionCode": 101901,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.1/VDGoogle-WebUI-v1.19.1.zip",
+          "changelog": "- The Updates check now works right after a fresh install, without needing a reboot first. The update settings are now prepared when the module installs, instead of only on the next boot.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.19.1",
+          "size": 4983043,
+          "sha256": "7bfbff17a005f27caeed0c0faf16ab79c926cd96e9f3f7a0a6a6d835b2dc8898",
+          "timestamp": 1797398866000,
           "assets": [
             {
-              "name": "VDGoogle-WebUI-v1.19.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19/VDGoogle-WebUI-v1.19.zip",
-              "size": 4982972,
-              "sha256": "5640403385f522847e2164d203c57a24ad36488221640847ac9589be6ffdb8b4"
+              "name": "VDGoogle-WebUI-v1.19.1.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.19.1/VDGoogle-WebUI-v1.19.1.zip",
+              "size": 4983043,
+              "sha256": "7bfbff17a005f27caeed0c0faf16ab79c926cd96e9f3f7a0a6a6d835b2dc8898"
             }
           ]
         }
@@ -1697,7 +1697,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7782,
+      "stars": 7783,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1081,
+      "stars": 1080,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
