@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1607,
+      "stars": 1605,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 360,
+      "stars": 361,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4652,
+      "stars": 4653,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4795,
+      "stars": 4796,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
