@@ -642,7 +642,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 552,
+      "stars": 551,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2735,
+      "stars": 2736,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 846,
+      "stars": 847,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4331,
+      "stars": 4332,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2861,
+      "stars": 2860,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2904,
+      "stars": 2905,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
