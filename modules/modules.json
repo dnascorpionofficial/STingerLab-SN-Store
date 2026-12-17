@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1634,
+      "stars": 1635,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/VD171/VD-dropbear",
       "license": "Apache-2.0",
       "category": "SSH",
-      "stars": 34,
+      "stars": 35,
       "repo": "VD171/VD-dropbear",
       "webui": true,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1080,
+      "stars": 1079,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
