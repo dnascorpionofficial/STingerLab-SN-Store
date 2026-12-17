@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 476,
+      "stars": 477,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1132,
+      "stars": 1133,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2744,
+      "stars": 2743,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/ThePedroo/ReLSPosed",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 911,
+      "stars": 910,
       "repo": "ThePedroo/ReLSPosed",
       "webui": false,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2862,
+      "stars": 2861,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1766,7 +1766,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 135,
+      "stars": 136,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
