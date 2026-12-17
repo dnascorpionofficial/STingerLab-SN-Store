@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 205,
+      "stars": 206,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 679,
+      "stars": 678,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1632,
+      "stars": 1633,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13616,
+      "stars": 13617,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
