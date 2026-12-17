@@ -390,7 +390,7 @@
       "homepage": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
       "license": "Apache-2.0",
       "category": "RootHide",
-      "stars": 94,
+      "stars": 93,
       "repo": "flipphoneguy/DirtySepolicy_Bypass",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4657,
+      "stars": 4656,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2740,
+      "stars": 2739,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2862,
+      "stars": 2861,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2907,
+      "stars": 2906,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13616,
+      "stars": 13615,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 569,
+      "stars": 568,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
