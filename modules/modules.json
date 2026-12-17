@@ -430,7 +430,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 562,
+      "stars": 563,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -465,7 +465,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 562,
+      "stars": 563,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 539,
+      "stars": 540,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1737,21 +1737,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.7.0-10225",
+          "version": "v0.7.0-10226",
           "prerelease": false,
-          "versionCode": 10225,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49439903309/YukiZygisk-v0.7.0-10225-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10225`\n- Version code: `10225`\n- Ref: `main`\n- Commit: `2646a0bad8089f18931887972aa1f925ae8a3db5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/49439903309",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-49439903309",
-          "size": 4403270,
-          "sha256": "f20f0b77d5a937af9833f66c1ed42b0dce61a483e7a20893f850984b7f87e5be",
-          "timestamp": 1797298924000,
+          "versionCode": 10226,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49970657825/YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10226`\n- Version code: `10226`\n- Ref: `main`\n- Commit: `99f5385d3e22d64c2739760542adebd8f4adb9b5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/49970657825",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-49970657825",
+          "size": 4395517,
+          "sha256": "250d36bfa96fae5a40ba71b276176683d609e6fd622ecf137ca6f955f97947f0",
+          "timestamp": 1797479594000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.7.0-10225-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49439903309/YukiZygisk-v0.7.0-10225-all-kmi-arm64-v8a.zip",
-              "size": 4403270,
-              "sha256": "f20f0b77d5a937af9833f66c1ed42b0dce61a483e7a20893f850984b7f87e5be"
+              "name": "YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49970657825/YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
+              "size": 4395517,
+              "sha256": "250d36bfa96fae5a40ba71b276176683d609e6fd622ecf137ca6f955f97947f0"
             }
           ]
         }
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 568,
+      "stars": 569,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
