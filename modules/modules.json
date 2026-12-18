@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 207,
+      "stars": 208,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 859,
+      "stars": 860,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
