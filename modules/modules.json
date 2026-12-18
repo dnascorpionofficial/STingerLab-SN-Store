@@ -1307,6 +1307,40 @@
       ]
     },
     {
+      "id": "teeforge_cd",
+      "name": "TeeForge-CD",
+      "author": "Git@mcxiaochenn（酷安@辰渊尘）",
+      "description": "⏳ 等待重启... / Waiting for reboot...",
+      "icon": "",
+      "homepage": "https://github.com/mcxiaochenn/TeeForge-CD",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 83,
+      "repo": "mcxiaochenn/TeeForge-CD",
+      "webui": true,
+      "versions": [
+        {
+          "version": "v0.8.2",
+          "prerelease": false,
+          "versionCode": 187,
+          "zipUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/download/v0.8.2/teeforge_cd-v0.8.2.zip",
+          "changelog": "## TeeForge-CD v0.8.2\n\n### 构建信息 Build Info\n- Version: `v0.8.2`\n- Version Code: `187`\n- Commit: `d4a70da8bbc3083e01eb98a4ed65bb2d6c265b25`\n\n### 更新内容 Changes\n- d4a70da release: v0.8.2（Action Keybox 来源顺序）\n- b181356 fix(action): Keybox 来源改为远程公共密钥池优先\n- 1abf524 keybox: sync status 2026-11-16 [auto]\n- d8dba6d keybox: sync status 2026-11-13 [auto]\n- 1e85716 keybox: sync status 2026-11-06 [auto]\n\n### 安装 Installation\n1. 下载 `teeforge_cd-v0.8.2.zip`\n2. 在 Magisk/KernelSU 中安装\n\n### 下载 Download\n| 文件 File | 说明 Description |\n|----------|-----------------|\n| teeforge_cd-v0.8.2.zip | Magisk 模块安装包 |\n| teeforge | 独立二进制（调试用）|",
+          "changelogUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/tag/v0.8.2",
+          "size": 3006709,
+          "sha256": "49834b3d37cd50399a432459a55fd293b1b289b3479ecdd13bd636e37179db48",
+          "timestamp": 1794932589000,
+          "assets": [
+            {
+              "name": "teeforge_cd-v0.8.2.zip",
+              "zipUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/download/v0.8.2/teeforge_cd-v0.8.2.zip",
+              "size": 3006709,
+              "sha256": "49834b3d37cd50399a432459a55fd293b1b289b3479ecdd13bd636e37179db48"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "teesim",
       "name": "TEESimulator",
       "author": "JingMatrix",
