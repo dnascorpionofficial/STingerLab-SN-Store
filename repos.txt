@@ -99,3 +99,4 @@
 50. j-hc/zygisk-detach
 
 51. LSPosed/ZygiskNext | Zygisk
+52. https://github.com/mcxiaochenn/TeeForge-CD
