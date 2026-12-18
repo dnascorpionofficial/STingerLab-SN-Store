@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1611,
+      "stars": 1612,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2744,
+      "stars": 2745,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
