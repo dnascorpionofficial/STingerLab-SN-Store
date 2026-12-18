@@ -1,18 +1,13 @@
 [
   {
     "login": "dnascorpionofficial",
-    "contributions": 117,
+    "contributions": 119,
     "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/contributors/icons/profile__dnascorpionofficial.png"
   },
   {
     "login": "VictorGabriel7Dev",
     "contributions": 3,
     "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/contributors/icons/profile__VictorGabriel7Dev.jpg"
-  },
-  {
-    "login": "Marigo001",
-    "contributions": 1,
-    "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/contributors/icons/profile__Marigo001.jpg"
   },
   {
     "login": "SltyNX",
@@ -23,5 +18,10 @@
     "login": "ZG089",
     "contributions": 1,
     "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/contributors/icons/profile__ZG089.png"
+  },
+  {
+    "login": "Marigo001",
+    "contributions": 1,
+    "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/contributors/icons/profile__Marigo001.jpg"
   }
 ]
