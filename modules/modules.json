@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 206,
+      "stars": 207,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 855,
+      "stars": 856,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6563,
+      "stars": 6564,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
