@@ -146,7 +146,7 @@
       "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 610,
+      "stars": 611,
       "repo": "Pixel-Props/BetterKnownInstalled",
       "webui": false,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 365,
+      "stars": 366,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2908,
+      "stars": 2909,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6564,
+      "stars": 6565,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1636,
+      "stars": 1637,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13627,
+      "stars": 13628,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
