@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1608,
+      "stars": 1609,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 37,
+      "stars": 38,
       "repo": "LyraVoid/NoShot",
       "webui": true,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 580,
+      "stars": 581,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13630,
+      "stars": 13631,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
