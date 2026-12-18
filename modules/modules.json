@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1135,
+      "stars": 1137,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4671,
+      "stars": 4672,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1960,
+      "stars": 1961,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 854,
+      "stars": 856,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4339,
+      "stars": 4340,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6562,
+      "stars": 6563,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1737,21 +1737,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.7.0-10226",
+          "version": "v0.7.0-10228",
           "prerelease": false,
-          "versionCode": 10226,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49970657825/YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10226`\n- Version code: `10226`\n- Ref: `main`\n- Commit: `99f5385d3e22d64c2739760542adebd8f4adb9b5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/49970657825",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-49970657825",
-          "size": 4395517,
-          "sha256": "250d36bfa96fae5a40ba71b276176683d609e6fd622ecf137ca6f955f97947f0",
-          "timestamp": 1797479594000,
+          "versionCode": 10228,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50205328136/YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10228`\n- Version code: `10228`\n- Ref: `main`\n- Commit: `a8c1cf16fea70010bd18138bf1933aa25a398311`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/50205328136",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-50205328136",
+          "size": 4613785,
+          "sha256": "f532e2370e9cf70b2e4e7bd4b45926bfec18535931646b2d8a711cc01da1e712",
+          "timestamp": 1797559480000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-49970657825/YukiZygisk-v0.7.0-10226-all-kmi-arm64-v8a.zip",
-              "size": 4395517,
-              "sha256": "250d36bfa96fae5a40ba71b276176683d609e6fd622ecf137ca6f955f97947f0"
+              "name": "YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50205328136/YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
+              "size": 4613785,
+              "sha256": "f532e2370e9cf70b2e4e7bd4b45926bfec18535931646b2d8a711cc01da1e712"
             }
           ]
         }
