@@ -128,7 +128,8 @@ def request(url, method="GET", extra=None):
 
 def get_json(url):
     with request(url) as r:
-        return json.loads(r.read())
+        body = r.read()
+        return json.loads(body) if body else None
 
 
 def exists(url):
@@ -772,7 +773,14 @@ def write_modules(modules):
 def write_contributors():
     path = f"{CONTRIB_DIR}/contribution.json"
     try:
-        people = sorted((c for c in get_json(f"{API}/repos/{CONTRIB_REPO}/contributors?per_page=100") if c.get("type") == "User"), key=lambda c: -c["contributions"])
+        for _ in range(6):
+            stats = get_json(f"{API}/repos/{CONTRIB_REPO}/stats/contributors")
+            if stats:
+                break
+            time.sleep(5)
+        else:
+            raise RuntimeError("contributor stats not ready")
+        people = sorted(({**s["author"], "contributions": s["total"]} for s in stats if s["author"] and s["author"].get("type") == "User"), key=lambda c: -c["contributions"])
     except Exception as e:
         report([f"Contributors skipped: {one_line(e)}"])
         return []
