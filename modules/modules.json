@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 56,
+      "stars": 57,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 856,
+      "stars": 855,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 36,
+      "stars": 37,
       "repo": "LyraVoid/NoShot",
       "webui": true,
       "versions": [
@@ -1732,7 +1732,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 217,
+      "stars": 216,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
