@@ -1564,51 +1564,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.27",
+          "version": "v1.28",
           "prerelease": false,
-          "versionCode": 102700,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-arm64-v8a-full.zip",
-          "changelog": "New:\n\n- VDBackup now recognises apps that keep their logins behind an Android KeyStore key (AndroidX EncryptedSharedPreferences, flutter_secure_storage, or any app that owns a KeyStore key). Such a backup is marked with a \"KeyStore secrets\" badge, the backup dialog flags it up front, and restoring one tells you plainly that those logins may not come back because the key that unlocks them lives in the device and cannot be backed up. This is a limitation of Android's KeyStore, not a backup failure.\n- KeyStore vault (advanced): back up and restore the device KeyStore itself, the keys behind your app logins, together with the active KeyMint backend's crypto, so those logins can survive a wipe on a software backend (TEESimulator, OhMyKeymint or TrickyStore). The vault is always passphrase-encrypted; a restore refuses if the backend changed (the keys would not decrypt), snapshots the current keystore first so it can be undone, and applies on the next reboot without ever overwriting the live keystore underneath the system.\n- Automatic KeyStore safeguards: a known-good snapshot of the keystore is kept automatically at boot (deduplicated, keep the last few), so a mistake made outside VDBackup, such as switching the KeyMint backend, can be undone by restoring the one from before it. Turn it off in Settings if you prefer.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.27",
-          "size": 61124223,
-          "sha256": "a3b0a92c1aa188475c24fc2a04b9de3ebd2d8165e8bacd51077393ef403e5698",
-          "timestamp": 1797525778000,
+          "versionCode": 102800,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-arm64-v8a-full.zip",
+          "changelog": "Improved:\n\n- The WebUI now uses themed dropdowns everywhere. Every menu matches the app's look in both light and dark themes instead of falling back to the plain system popup.\n\nFixed:\n\n- Language selection now falls back to device detection correctly when the saved language is \"auto\" or an unrecognised code, so the interface no longer risks sticking to the wrong language.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.28",
+          "size": 61128490,
+          "sha256": "b860910248397fea3e56ab6faf6661d493ec13889008f8c4561ceef96ebe2e73",
+          "timestamp": 1797618486000,
           "assets": [
             {
-              "name": "VD-Backup-v1.27-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-arm64-v8a-full.zip",
-              "size": 61124223,
-              "sha256": "a3b0a92c1aa188475c24fc2a04b9de3ebd2d8165e8bacd51077393ef403e5698"
+              "name": "VD-Backup-v1.28-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-arm64-v8a-full.zip",
+              "size": 61128490,
+              "sha256": "b860910248397fea3e56ab6faf6661d493ec13889008f8c4561ceef96ebe2e73"
             },
             {
-              "name": "VD-Backup-v1.27-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-armeabi-v7a-full.zip",
-              "size": 61861516,
-              "sha256": "7a38b94666d2b24923391a42748a5c7a28e2ffc0cf4495066ba62188ab0e85e1"
+              "name": "VD-Backup-v1.28-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-armeabi-v7a-full.zip",
+              "size": 61865786,
+              "sha256": "665a2c9eada8bfe003159e1f6593e6c013010123f6392885fa14011bd39e319b"
             },
             {
-              "name": "VD-Backup-v1.27-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-universal-full.zip",
-              "size": 267059489,
-              "sha256": "9fcc96295da311efeda1933b7497fb0a8829d54720eaf4f1940d8b5608ffdcac"
+              "name": "VD-Backup-v1.28-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-universal-full.zip",
+              "size": 267063768,
+              "sha256": "06e2fcc9acfd9d49fd1a9bb2121c2defb94929c662fbf2f1ee364e11f5c74764"
             },
             {
-              "name": "VD-Backup-v1.27-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-universal-lite.zip",
-              "size": 66793718,
-              "sha256": "8ab37da4629f845f008f5eec15039ce44ff82e300fc527a497054f46f070d7b8"
+              "name": "VD-Backup-v1.28-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-universal-lite.zip",
+              "size": 66797986,
+              "sha256": "6e5b17300f96e3b6d42aaf0b609117842ffea8f12e51bf3516c7735e65bf0582"
             },
             {
-              "name": "VD-Backup-v1.27-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-x86-full.zip",
-              "size": 75011542,
-              "sha256": "538468a533f639c79aa0007b40a5ed7cfa86a2a563ff01094b45c8562be35b74"
+              "name": "VD-Backup-v1.28-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-x86-full.zip",
+              "size": 75015811,
+              "sha256": "61736628bbf5e0d81d4979cca47705aefda2dc97362704336885316fe323596a"
             },
             {
-              "name": "VD-Backup-v1.27-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.27/VD-Backup-v1.27-x86_64-full.zip",
-              "size": 72967763,
-              "sha256": "1a55999f4c3dd0559b380aeb9edde15ae8066ca81f765cf4718af709a34452b3"
+              "name": "VD-Backup-v1.28-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-x86_64-full.zip",
+              "size": 72972036,
+              "sha256": "c41d5bc2f66237e18fe49a07d650e60336a13e2b6b1978a78a1d4615e31a150f"
             }
           ]
         }
