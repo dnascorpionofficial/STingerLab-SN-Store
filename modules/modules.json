@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 863,
+      "stars": 864,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4246,
+      "stars": 4245,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1593,7 +1593,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 139,
+      "stars": 140,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1691,7 +1691,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13635,
+      "stars": 13636,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
