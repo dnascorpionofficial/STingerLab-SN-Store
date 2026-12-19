@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 865,
+      "stars": 866,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4344,
+      "stars": 4345,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 50,
+      "stars": 51,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
