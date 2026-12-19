@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 370,
+      "stars": 371,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-dropbear",
       "license": "Apache-2.0",
       "category": "SSH",
-      "stars": 36,
+      "stars": 37,
       "repo": "VD171/VD-dropbear",
       "webui": true,
       "versions": [
