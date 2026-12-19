@@ -259,21 +259,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v6.24.1-vd",
+          "version": "v6.25-vd",
           "prerelease": false,
-          "versionCode": 602401,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip",
-          "changelog": "- Fix the Fetch Pixel profile selectors: the device and build dropdowns could close themselves the moment the list scrolled, so a long list such as the device picker would not stay open. They now open and scroll normally.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.24.1-vd",
-          "size": 916568,
-          "sha256": "c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f",
-          "timestamp": 1797363455000,
+          "versionCode": 602500,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip",
+          "changelog": "- Fix the English label of the build selector, which showed the raw key instead of \"Build\".\n- Fix inconsistent German umlauts across the translations.\n- An unrecognized or \"auto\" language setting now auto-detects the device language instead of falling back to English.\n- The updater config selects (channel, profile, network) now use the same themed dropdown as the rest of the app.\n- The updater no longer offers the non-hardened signature profile, so manifest verification can no longer be weakened by a tap.\n- Internal consistency fixes to the version-spoofing logic.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.25-vd",
+          "size": 919533,
+          "sha256": "37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
+          "timestamp": 1797652780000,
           "assets": [
             {
-              "name": "COPG-VD-v6.24.1-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.24.1-vd/COPG-VD-v6.24.1-vd.zip",
-              "size": 916568,
-              "sha256": "c005649ba46653f88d19f717f1693d7ffe3a29da5e4bb3e1517fd561ee0d190f"
+              "name": "COPG-VD-v6.25-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip",
+              "size": 919533,
+              "sha256": "37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75"
             }
           ]
         }
@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1145,
+      "stars": 1146,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1966,
+      "stars": 1967,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 678,
+      "stars": 679,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 864,
+      "stars": 865,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2912,
+      "stars": 2913,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
