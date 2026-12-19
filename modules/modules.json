@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 371,
+      "stars": 372,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1766,7 +1766,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 220,
+      "stars": 221,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
