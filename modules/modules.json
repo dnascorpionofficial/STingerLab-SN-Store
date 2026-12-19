@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 367,
+      "stars": 368,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4694,
+      "stars": 4695,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 51,
+      "stars": 52,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
