@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 867,
+      "stars": 868,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 903,
+      "stars": 904,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1691,7 +1691,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13641,
+      "stars": 13643,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
