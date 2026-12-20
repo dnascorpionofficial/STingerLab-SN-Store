@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4813,
+      "stars": 4814,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1252,21 +1252,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "v2.4.0-r8",
+          "version": "v2.4.0-r9",
           "prerelease": true,
-          "versionCode": 1797321786,
-          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r8/susfs_guard_lkm-module-v2.4.0-r8-arm64.zip",
-          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#269** — hidden paths now answer the way an absent path in the same parent does: `-ENOTDIR` is translated to `-ENOENT` for hidden non-directories (a trailing slash in `stat`/`open`/`access`, `unlinkat`, `renameat2`, `linkat`, the kstat family); the create gate answers `-EROFS` when the parent is read-only (`mkdir`, `touch`, `O_CREAT`), translates `-EEXIST`/`-ENOENT`/`-EISDIR` on `O_CREAT`, and `-ENOENT` for `linkat`'s old path; the umount gate now covers the Android app_zygote isolated UID range 90000–98999; `/proc/<pid>/fd/<N>` symlinks are hidden like `/proc/<pid>/map_files`, both through inline return hooks.\n- **#263** — `selinux_hide`: the write spoof is gated on KernelSU's allow predicate, and the setprocattr path runs the upstream checks before committing the sid.\n- **#261** — kallrecon: the kallsyms token table is bounds-checked before it is dereferenced.\n- **#258** — the last two inline targets (`avc`, `inode_permission`) are installed as entry stubs, the only inline form left.\n- **#256** — hooks: `generic_shutdown_super` is installed as an entry stub, held inodes are dropped before the VFS checks `s_inodes`, and hk_inline restores every live entry at exit.\n- **`f2642d4`** — kallrecon: a 2 MB-aligned last offsets word no longer ends discovery with `KALLRECON_NO_LAYOUT` (init_module errno 61, #257).\n- **`1ab8e2a`** — `selinux_hide`: setxattr/post_setxattr follow upstream 2.4.0 — the relabel and authorization checks run before the sid update, and the direct `isec->sid` write is gone (with the superblock flags read as u16 and `SBLABEL_MNT` 0x10, `e46341c`/`090688d`).\n- **`63f6e34`** — selinuxfs rule queries are spoofed for app UIDs: `context` and `access` answer from the hidden sid table, the `status` page is a fake page, and selinuxfs slots already owned by KernelSU are chained instead of displaced.\n- **`79e3ad8`** — SELinux inode/superblock/task security layouts are derived from the running kernel's code when BTF is missing (the 5.10 builds) instead of compile-time offsets.\n- **`a5d5d81`** — one inline-stub template expanded per hook from a save-set template.\n- **`162c634`** — RET stubs return the decision's value; **`8a9f288`** the RET save sets cover the slots their decides read; **`156ff35`** the save-set bitmaps are visible to the assembler.\n- **`71504a0`** — `selftest=1` module self-test that checks the RET stub contract on a module-local target.\n- **`ce10f63`** — `lsm_hook` takes every hook layout from the device's own BTF (with a code-scan fallback when BTF is absent) instead of this build's headers.\n- **`367286f`** — `susfs_insmod` binds the probe cache to the slot list (cache version 2, slot count): a cache written before `PROC_FD_LINK` existed is re-probed instead of leaving the new slot on the fallback.\n- **`58e95e2`** — the loader probe uses a private trace instance and never touches the system trace; the packer refuses empty artefacts.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
-          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r8",
-          "size": 21525849,
-          "sha256": "5774d5c5c922e2d70f203bfaae92da8698fec432cc38eac1b49243a5b2287815",
-          "timestamp": 1797321834000,
+          "versionCode": 1797762805,
+          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r9/susfs_guard_lkm-module-v2.4.0-r9-arm64.zip",
+          "changelog": "# v2.4.0-r9\n\n## Fixes\n\n- **`86a65c9`** — 6.18 cmdline spoof: on 6.18 `saved_command_line` and `saved_boot_config` live in `.data..ro_after_init`; write them through the `ksu_patch_text` fixmap path (with dcache flush) instead of a direct store, roll back on partial failure, and keep the live string if restore fails. Fixes the `Unable to handle kernel write to read-only memory` Oops on the first cmdline supercall.\n- **`d9cb5e1`** — hooks: clear the raw-probe `backend` / `installed` / `probe_mask` state on unregister, so a later enable actually registers the kprobe again instead of returning FALLBACK with no probe installed (`sus_mount` show / statx / fdinfo paths). `/proc/stub_debug` now accepts the documented `echo rm`; `stub_debug` and `stub_selftest` self-hide from apps.\n- **`75eed1c`** — kprobe skip: clear `PSTATE.BTYPE` before rewinding `pc` to `x30` (and in HooKern's skip/return helpers), fixing the `Oops - BTI` in `m_show` when `show_mountinfo` is skipped. `create_gate` no longer requires `done_path_create` on 6.18 when `create_commit` is off (only the opt-in mkdirat commit path needs it), restoring the 6.18 create gate.\n- **`f033154`** — create_gate: pass `LOOKUP_CREATE` without `LOOKUP_EXCL` to `lookup_one_qstr_excl`; on 6.18 `LOOKUP_EXCL` returns `-EEXIST` for an existing hidden target, which let an app `unlink` / `rename` succeed and made `mkdir` answer `EEXIST` instead of `EACCES`.\n- **`a27476e`** — sus_path: always install the name/meta LSM hooks (`unlink`, `rmdir`, `rename`, `link`, `statfs`, `setattr`, the four xattr hooks, `path_notify`, `readlink`) even when an inline lookup/open face is active. The inline faces do not cover those operations, so an app could otherwise unlink or rename a hidden path.\n- **`e006cc5`** — maps: probe the `show_map` and `show_smap` callbacks instead of `show_map_vma`; 6.18 full-LTO inlines `show_map_vma` into both, so the kretprobe registered but never fired. Fixes the `sus_kstat` maps dev:ino spoof and open_redirect's reverse maps dev:ino / smaps face.\n- **`417e3b1`** — selinux_query: when the kernel's module-visible BTF lacks `file_operations` (5.10), locate the `open` slot in `sel_handle_status_ops` by scanning for the unique `sel_open_handle_status` / CFI landing-pad pointer; the fake status page now arms on both 5.10 KMIs.\n- **#272** — `susfs_q_name_has()` / `lsm_hook`: size the buffer passed to `ksu_symbol_name_of()` → `kallsyms_lookup()` to `KSYM_SYMBOL_LEN`. On kernels with `KSYM_NAME_LEN=512` (6.1/6.6/6.12/6.18), `module_address_lookup()` zero-pads up to 511 bytes when a KernelSU module owns the selinuxfs slot; the old 128-byte buffer overwrote the stack canary and panicked in `susfs_q_slot_matches`. Fixes #271.\n- **#270** — `hk_inline`: clear the BTI guard bit with break-before-make; fixes the BTI panic / bootloop on uname spoofing.\n- **`599d7aa`** — stub: fix ENTRY allow-path LR handling and DENY_IMM ordering.\n- **`af87ccd`** — selftest: resolve both CFI thunk shapes and call the asm stub through C instead of through hk.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
+          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r9",
+          "size": 21621709,
+          "sha256": "d9061b64b7f4e99e36bb1690d24b8252372fd14c40cc6dea8ed4ac223f12d126",
+          "timestamp": 1797762859000,
           "assets": [
             {
-              "name": "susfs_guard_lkm-module-v2.4.0-r8-arm64.zip",
-              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r8/susfs_guard_lkm-module-v2.4.0-r8-arm64.zip",
-              "size": 21525849,
-              "sha256": "5774d5c5c922e2d70f203bfaae92da8698fec432cc38eac1b49243a5b2287815"
+              "name": "susfs_guard_lkm-module-v2.4.0-r9-arm64.zip",
+              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r9/susfs_guard_lkm-module-v2.4.0-r9-arm64.zip",
+              "size": 21621709,
+              "sha256": "d9061b64b7f4e99e36bb1690d24b8252372fd14c40cc6dea8ed4ac223f12d126"
             }
           ]
         }
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1640,
+      "stars": 1641,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
