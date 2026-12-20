@@ -146,7 +146,7 @@
       "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 613,
+      "stars": 614,
       "repo": "Pixel-Props/BetterKnownInstalled",
       "webui": false,
       "versions": [
@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 209,
+      "stars": 210,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 868,
+      "stars": 869,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6562,
+      "stars": 6561,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
