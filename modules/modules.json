@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 374,
+      "stars": 375,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4719,
+      "stars": 4718,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 551,
+      "stars": 552,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1766,7 +1766,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 224,
+      "stars": 225,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
