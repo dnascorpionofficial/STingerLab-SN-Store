@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1639,
+      "stars": 1640,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1766,7 +1766,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 224,
+      "stars": 225,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
