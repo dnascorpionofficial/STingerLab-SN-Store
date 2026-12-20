@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1174,
+      "stars": 1175,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -356,7 +356,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 970,
+      "stars": 971,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 871,
+      "stars": 870,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
