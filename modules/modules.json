@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 3002,
+      "stars": 3003,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4719,
+      "stars": 4720,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1973,
+      "stars": 1975,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 39,
+      "stars": 40,
       "repo": "LyraVoid/NoShot",
       "webui": true,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 589,
+      "stars": 590,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4349,
+      "stars": 4350,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4248,
+      "stars": 4249,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 552,
+      "stars": 553,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3593,
+      "stars": 3594,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6564,
+      "stars": 6563,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1691,7 +1691,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13649,
+      "stars": 13650,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1771,21 +1771,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.7.0-10228",
+          "version": "v0.7.0-10235",
           "prerelease": false,
-          "versionCode": 10228,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50205328136/YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10228`\n- Version code: `10228`\n- Ref: `main`\n- Commit: `a8c1cf16fea70010bd18138bf1933aa25a398311`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/50205328136",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-50205328136",
-          "size": 4613785,
-          "sha256": "f532e2370e9cf70b2e4e7bd4b45926bfec18535931646b2d8a711cc01da1e712",
-          "timestamp": 1797559480000,
+          "versionCode": 10235,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50646751168/YukiZygisk-v0.7.0-10235-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10235`\n- Version code: `10235`\n- Ref: `main`\n- Commit: `e2fd1872a9cd16f0f61f1c4af3185bc792387151`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/50646751168",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-50646751168",
+          "size": 4746493,
+          "sha256": "25ae5a71e81e785a0b33332b632e3907fd3fdbe6020252ddc8b5f8ff4fdafe85",
+          "timestamp": 1797782524000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50205328136/YukiZygisk-v0.7.0-10228-all-kmi-arm64-v8a.zip",
-              "size": 4613785,
-              "sha256": "f532e2370e9cf70b2e4e7bd4b45926bfec18535931646b2d8a711cc01da1e712"
+              "name": "YukiZygisk-v0.7.0-10235-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-50646751168/YukiZygisk-v0.7.0-10235-all-kmi-arm64-v8a.zip",
+              "size": 4746493,
+              "sha256": "25ae5a71e81e785a0b33332b632e3907fd3fdbe6020252ddc8b5f8ff4fdafe85"
             }
           ]
         }
