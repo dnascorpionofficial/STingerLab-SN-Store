@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1617,
+      "stars": 1618,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/vincentng295/Magic_V2Ray",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 101,
+      "stars": 102,
       "repo": "vincentng295/Magic_V2Ray",
       "webui": false,
       "versions": [
