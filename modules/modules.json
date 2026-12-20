@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4247,
+      "stars": 4248,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1766,7 +1766,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 223,
+      "stars": 224,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
