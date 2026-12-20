@@ -943,10 +943,9 @@ def report_usage(start):
     end = rate_limit()
     lines = []
     if start and end:
-        lines += [
-            f"API calls used this run: {start['remaining'] - end['remaining']}",
-            f"API calls left: {end['remaining']} of {end['limit']}",
-        ]
+        if start["reset"] == end["reset"]:
+            lines.append(f"API calls used this run: {start['remaining'] - end['remaining']}")
+        lines.append(f"API calls left: {end['remaining']} of {end['limit']}")
     lines.append(f"Total downloaded: {fmt_size(STATS['fast_bytes'] + STATS['full_bytes'])}")
     lines.append(f"Fast read: {STATS['fast_ok']} zips, {fmt_size(STATS['fast_bytes'])}")
     lines.append(f"Full download: {STATS['full_ok']} zips, {fmt_size(STATS['full_bytes'])}")
