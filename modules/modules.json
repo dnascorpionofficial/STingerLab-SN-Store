@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1615,
+      "stars": 1616,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1165,
+      "stars": 1166,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4713,
+      "stars": 4714,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2748,
+      "stars": 2747,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -962,21 +962,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v2.7 (439-1bb0d70-release)",
+          "version": "v2.7.0 (461-a74c768-release)",
           "prerelease": false,
-          "versionCode": 439,
-          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-439-release.zip",
-          "changelog": "Changes since v2.6:\n\n### Init Lifecycle Bridge & Native Service Injection\n\n* **Resident PLT/GOT `init` lifecycle bridge (`init_agent=1`, default on):** replaces persistent PID 1 `ptrace` attachment with a lightweight resident bridge (`libsys_bridge.so`, depending only on `libc.so`) across `arm64-v8a`, `armeabi-v7a`, `x86_64`, and `riscv64` that patches ELF GOT/PLT relocation slots (`exec*` and `wait*`) without modifying `libc.so` `.text` pages. Streams lifecycle events over a credential-authenticated abstract `u:r:init:s0` UNIX datagram socket (zero custom SELinux types), keeping PID 1 untraced (`TracerPid: 0`) during normal operation while catching Zygote, `hyos_spawner`, and native service restarts, with bounded 2-tick `ZygoteRecovery` and automatic `ptrace` fallback when `init` is statically linked or `init_agent=0`.\n* **On-demand `zn_modules.txt` native service injection (`artd`, lazy HALs, system daemons):** supports `name=` and `path=` targets (including canonical APEX symlink resolution) for non-Zygote `init`-spawned services in both bridge and `ptrace` modes, delivering `system_file`-labeled module FDs and pre-brokered ZN companion sockets in a single `SCM_RIGHTS` bootstrap hand-off without requiring `/data/system_de/nyazygisk`, `cp64.sock`, or `memfd` access from restricted domains.\n\n### Zygisk Next (ZN), HyperOS & Trace Hiding\n\n* **Neutral `memfd` labels & `hyos_spawner` trace scrubbing:** replaces identifiable `memfd` names with neutral labels, scrubs linker, `libc`, and `/proc/self/maps` traces inside `hyos_spawner`, and restores spawner specialization hooks in forked HyperOS app children.\n* **PLT hook engine hardening & memory savings:** switches the `bhook` submodule to `HSSkyBoy/bhook` (16 KB page alignment, static-only build), updates YukiPLT and LSPlt, defers PLT stub slab allocation until multi-module chaining is needed, preserves PLT backend ownership across single-to-multi-hook upgrades, hardens COW page discard, and rolls back partial `hook_entry` PLT hooks cleanly on failure.\n* **Isolated cached mount namespaces:** unshares `CLONE_NEWNS` with `MS_SLAVE | MS_REC` for both `Root` and `Clean` cached mount namespaces with synchronous `CacheMountNamespace` acknowledgement, preventing Zygote unmounts from stripping Magisk binaries or propagating across `MS_SHARED` mounts, with safe per-app `Clean` `setns` fallback on older Android releases.\n\n### Daemon, Boot Stages & Stability\n\n* **Event-driven config & fast boot IPC:** watches `config.prop`, `packages.list`, and `magisk.db` via `inotify` with in-memory caching and a 32-thread worker pool in `zygiskd`, eliminating per-UID `pm` / `magisk --sqlite` subprocess bottlenecks and boot IPC timeouts.\n* **Native C++ boot stages & standalone BusyBox script runner (#81):** migrates shell stage scripts into native `stage` subcommands, prefers root-bundled standalone `busybox sh` (`ASH_STANDALONE=1`) when fanning out module scripts (fixing `unshare --propagation slave` for modules such as LSPosed under Magisk and manual `late-load`), and aligns 64-bit ELF segments to 16 KB pages.\n* **Soft-reboot, install & rearm race fixes (#80):** ignores inherited `ZYGISK_ENABLED=1` from manager apps under KernelSU/APatch, hardens soft-reboot teardown and `init_monitor.lock` ownership, limits hot-install strictly to fresh temp-root (`KSU_LATE_LOAD=1`) installs, skips redundant `service` rearms on KSU/APatch, requires bare untraced Zygotes before refreshing module/companion snapshots, and never sends `SIGCONT` to externally traced processes.\n\n### WebUI & Build\n\n* **Redesigned 3-tab Material Slate WebUI:** overhauls the offline WebUI (`Overview`, `App exclusion`, `Settings`) with `Bridge` / `Tracing` monitor status, `init_agent` switch, live `/proc/<pid>/stat` tick tracking and `[hidden]` fix (#86) for accurate pending-restart badges, ColorOS ROM detection, one-tap diagnostic summary copy, and English / Traditional Chinese / Simplified Chinese localization.\n* **Smaller release package & domain migration:** shrinks `zygiskd` via Rust `build-std` + immediate-abort panic, tightens C++ `lld` release linker flags, drops unused `proc-maps` and `libbytehook.so` dependencies, and migrates `updateJson` / `banner` URLs to `https://nkbe.top/nyazygisk/`.",
-          "changelogUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/tag/v2.7",
-          "size": 2035835,
-          "sha256": "4272e1cba81b6445f90803368695c908e8d925f3c11ed18d3cc10e23e45473ee",
-          "timestamp": 1796574339000,
+          "versionCode": 461,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.0/NyaZygisk-v2.7.0-461-release.zip",
+          "changelog": "Changes since v2.7:\n\n### Mount Isolation Subsystem (`v2.7.0` Highlight, #99)\n\n* **CleanNs-only mount isolation (zero `umount2()` in Zygote):** removes direct `umount2()` execution inside Zygote (`unmount.cpp`, `abort_zygote_unmount()`, and `MountNamespace::Root` deleted), leaving zero `mount`/`umount`/`umount2` imports, relocations, or raw syscalls in `libzygisk.so` across all 4 ABIs (`arm64-v8a`, `armeabi-v7a`, `x86_64`, `riscv64`).\n* **Persistent `nsdaemon` with non-blocking auto-respawn:** replaces on-demand `/proc/1/mountinfo` diffing and per-refresh fork helpers with a persistent `nsdaemon` watching `/proc/self/mountinfo` (`POLLERR|POLLPRI`) to continuously detach propagated root and module mounts inside the pinned `Clean` namespace. If `nsdaemon` exits unexpectedly, `zygiskd` continues serving the pinned `Clean` FD immediately and triggers a single-flight, rate-limited background respawn directly into that pinned `Clean` namespace via `execveat(AT_EMPTY_PATH)` on a pre-opened executable FD (working even after `/data/adb/modules` is detached).\n* **Full mount propagation, overlayfs & loop-device coverage:** enforces explicit `MS_SLAVE | MS_REC` propagation isolation inside `Clean`/`nsdaemon`, parses Linux 6.8+ overlayfs super-options (`lowerdir+`/`datadir+` with octal path unescaping), tracks `/data/adb` loop mounts across both `/dev/block/loop*` and `/dev/loop*`, and maintains KernelSU `kernel_umount` takeover (`managedFeatures=kernel_umount`).\n* **Daemon-side child-zygote FD guard & cross-zygote `UnshareLock`:** moves child-zygote open-FD conflict detection to `zygiskd` (reading `/proc/<pid>/task/<pid>/mountinfo` to prevent `ENOENT` in subsequent `ForkCommon()` calls without touching tgid-level `mountinfo`) and adds `AcquireUnshareLock` (`flock` on `<TMP_PATH>/.ul`) to serialize early `zygote64`/`zygote32` `unshare(CLONE_NEWNS)` calls.\n* **Dual `unshare`/`setresgid` PLT hooks & early mount-init JNI hooks:** pairs a soft-required `setresgid` PLT hook with `unshare` so `webview_zygote` (UID 1053), isolated processes (UID 99000–99999), and `MOUNT_EXTERNAL_NONE` switch into `Clean` before dropping privileges, adds Zygote early mount-init JNI hooks (`nativeUnmountStorageOnInit`/`nativeInitNativeState`), scrubs Bionic's per-thread `mntbuf` (`mntent_strings[BUFSIZ]`) via portable `fmemopen` + `getmntent`, honors `FORCE_DENYLIST_UNMOUNT` even for root/manager apps, and modernizes loader mount IPC and guards with C++23 RAII.\n\n### Stealth & Hardening\n\n* **Restricted workdir & zero-path abstract IPC sockets:** relocates the runtime work directory and WebUI configuration from `/data/system_de/nyazygisk` to `/data/system_de/0/.nz` (`0700 root:root system_file`) with single-file legacy cleanup (`cleanup.sh`) on install and uninstall. Configuration is read solely by root daemon/ptracer and forwarded to `libzygisk.so` as config bits, while daemon (`cp32`/`cp64`) and monitor control IPC move to workdir-hash-named abstract UNIX sockets (`nz_cp32_<hash>`, `nz_cp64_<hash>`, `nz_mo_<hash>`) with no socket paths exposed in `/proc/net/unix`.\n* **In-memory trace scrubbing & daemon cmdline hiding:** stores the workdir XOR-folded in memory, decodes into stack buffers wiped immediately after use, removes plaintext `libzygisk.so` and config-path literals from `.rodata` via compile-time `ObfuscatedString`, renames internal abstract sockets to neutral identifiers, and hides `zygiskd` arguments using `PR_SET_MM_ARG_START`/`ARG_END`.\n\n### Rust Monitor, Init Lifecycle Bridge & Compatibility\n\n* **Single-threaded Rust `zygiskd` monitor & boot stages:** migrates boot stages and monitor control (`monitor`, `stage`, `ctl`, `status`) into single-threaded Rust `zygiskd`, slimming `zygisk-ptrace` into a trace-only injector and dropping legacy v2.6 `ctl` detach and `execv` shim paths.\n* **Rewritten PLT/GOT `init` bridge & cooperative bootstrap deadline (#89, #91):** rewrites the resident `init_agent=1` bridge with Android APS2 (`DT_ANDROID_REL`/`RELA`) SLEB128 decoding, full `exec*` family coverage, `pidfd_open` + `epoll` Zygote exit tracking (removing PID 1 `wait*` hooks, with `kill(pid, 0)` fallback on pre-5.3 kernels), `MissedZygoteWatch` automatic `ptrace` fallback, and a 4-second cooperative `BOOTSTRAP_DEADLINE` with `RemoteMutationGuard` to safely restore PID 1 state if arming stalls.\n* **Linux 3.4–3.16 kernel compatibility (#93):** adds unlinked `system_file`-labeled file fallback when `memfd_create` is unavailable (including `spoof_module_maps()` anonymization), gracefully handles `EINVAL` for `PTRACE_O_EXITKILL` and `PTRACE_O_TRACESECCOMP`, and falls back from `process_vm_readv`/`writev` to `/proc/<pid>/mem` and `PTRACE_PEEKDATA`/`POKEDATA`.\n* **Android 16/17 `solist`, GrapheneOS 17 QPR2 & ZN/linker fixes:** fixes `solist` heuristic offset resolution on Android 16+ devices without vDSO and 32-bit layouts with transactional initialization and guarded `munmap`, adds GrapheneOS 17 QPR2 Zygote JNI hook variants, fixes `ZN_OTHER` FD passing payload alignment / target default linker namespace / race-free staged FDs, fixes custom linker `dl_iterate_phdr` ordering (emitting system phdrs before custom images and reporting real ZN module paths), drops the `www.` subdomain from `nkbe.top` URLs, and removes the unreferenced standalone linker test harness.",
+          "changelogUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/tag/v2.7.0",
+          "size": 2154342,
+          "sha256": "a58e36fe935845aabe7fd8e54afe112f47045a160f7a31b061ae68e22a0de1b9",
+          "timestamp": 1797759674000,
           "assets": [
             {
-              "name": "NyaZygisk-v2.7-439-release.zip",
-              "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-439-release.zip",
-              "size": 2035835,
-              "sha256": "4272e1cba81b6445f90803368695c908e8d925f3c11ed18d3cc10e23e45473ee"
+              "name": "NyaZygisk-v2.7.0-461-release.zip",
+              "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7.0/NyaZygisk-v2.7.0-461-release.zip",
+              "size": 2154342,
+              "sha256": "a58e36fe935845aabe7fd8e54afe112f47045a160f7a31b061ae68e22a0de1b9"
             }
           ]
         }
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2913,
+      "stars": 2912,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1766,7 +1766,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 225,
+      "stars": 224,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -1868,7 +1868,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1083,
+      "stars": 1084,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
