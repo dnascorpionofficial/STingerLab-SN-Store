@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2867,
+      "stars": 2868,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 585,
+      "stars": 586,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
