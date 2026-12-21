@@ -44,7 +44,7 @@
 
 23. https://github.com/LSPosed/LSPosed
 
-24. https://github.com/LSPosed/ZygiskNext | Zygisk
+24. archived - https://github.com/LSPosed/ZygiskNext | Zygisk
 
 25. https://github.com/LyraVoid/Cofflon
 
@@ -82,7 +82,7 @@
 
 42. https://github.com/sms1sis/WiFi-Config-Tuner
 
-43. https://github.com/ThePedroo/ReLSPosed | LSPosed
+43. archived - https://github.com/ThePedroo/ReLSPosed | LSPosed
 
 44. https://github.com/Tools-cx-app/meta-magic_mount-rs | MetaModule
 
