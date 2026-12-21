@@ -2,6 +2,8 @@
 
 [English](../README.md) | [العربية](README.ar.md) | [Français](README.fr.md) | [日本語](README.ja.md) | [Polski](README.pl.md) | **Português (Brasil)** | [简体中文](README.zh-CN.md)
 
+📋 [Versões monitoradas](Tracked_Release.md)
+
 O `modules.json` é gerado pelo GitHub Actions a partir do `repos.txt`. Adicione este link no app uma única vez:
 
 `https://github.com/dnascorpionofficial/STingerLab-Store`

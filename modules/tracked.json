@@ -1,0 +1,275 @@
+{
+  "note": "DON'T EDIT THIS FILE MANUALLY. Use repos.txt to add or remove repos.",
+  "repos": [
+    {
+      "repo": "5ec1cff/TrickyStore",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "aerath-stuff/fgetpriority",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "AlirezaParsi/COPG",
+      "category": "Spoofs",
+      "state": ""
+    },
+    {
+      "repo": "beakthoven/TrickyStoreOSS",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "bindhosts/bindhosts",
+      "category": "Adblocker",
+      "state": ""
+    },
+    {
+      "repo": "chenxiaolong/BCR",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "Dr-TSNG/ZygiskNext",
+      "category": "Zygisk",
+      "state": ""
+    },
+    {
+      "repo": "eltavine/Duck-ToolBox",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "flipphoneguy/DirtySepolicy_Bypass",
+      "category": "RootHide",
+      "state": ""
+    },
+    {
+      "repo": "frknkrc44/HMA-OSS",
+      "category": "RootHide",
+      "state": ""
+    },
+    {
+      "repo": "HSSkyBoy/NyaZygisk",
+      "category": "Zygisk",
+      "state": ""
+    },
+    {
+      "repo": "Hybrid-Mount/meta-hybrid_mount",
+      "category": "MetaModule",
+      "state": ""
+    },
+    {
+      "repo": "Infiniti151/acc-with-webui",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "inforcqb/susfs4ksu-for-lkm",
+      "category": "SuSFS",
+      "state": ""
+    },
+    {
+      "repo": "ITxiao6666/CustomMyKeymint",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "j-hc/revanced-magisk-module",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "j-hc/zygisk-detach",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "JingMatrix/NeoZygisk",
+      "category": "Zygisk",
+      "state": ""
+    },
+    {
+      "repo": "JingMatrix/TEESimulator",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "JingMatrix/Vector",
+      "category": "LSPosed",
+      "state": ""
+    },
+    {
+      "repo": "KernelSU-Next/KPatch-Next-Module",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "KOWX712/PlayIntegrityFix",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "KOWX712/Tricky-Addon-Update-Target-List",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "LSPosed/LSPosed",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "LyraVoid/Cofflon",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "LyraVoid/NoShot",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "maxsteeel/nomount",
+      "category": "MetaModule",
+      "state": ""
+    },
+    {
+      "repo": "mcxiaochenn/TeeForge-CD",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "OnyxZygisk/OnyxZygisk",
+      "category": "Zygisk",
+      "state": ""
+    },
+    {
+      "repo": "osm0sis/PlayIntegrityFork",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "PerformanC/ReZygisk",
+      "category": "Zygisk",
+      "state": ""
+    },
+    {
+      "repo": "PerformanC/Treat-Wheel-Zygisk",
+      "category": "RootHide",
+      "state": ""
+    },
+    {
+      "repo": "Pixel-Props/BetterKnownInstalled",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "qwq233/OhMyKeymint",
+      "category": "Integrity",
+      "state": ""
+    },
+    {
+      "repo": "Rem01Gaming/encore",
+      "category": "Gaming",
+      "state": ""
+    },
+    {
+      "repo": "Rouyashiki/YukiZygisk",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "rrr333nnn333/BRENE",
+      "category": "SuSFS",
+      "state": ""
+    },
+    {
+      "repo": "Seyud/device_faker",
+      "category": "Spoofs",
+      "state": ""
+    },
+    {
+      "repo": "Shuos118/ADB-Disabler",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "sidex15/susfs4ksu-module",
+      "category": "SuSFS",
+      "state": ""
+    },
+    {
+      "repo": "silvzr/LSP-IrenaX",
+      "category": "LSPosed",
+      "state": ""
+    },
+    {
+      "repo": "sms1sis/WiFi-Config-Tuner",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "ThePedroo/ReLSPosed",
+      "category": "LSPosed",
+      "state": "archived"
+    },
+    {
+      "repo": "Tools-cx-app/meta-magic_mount-rs",
+      "category": "MetaModule",
+      "state": ""
+    },
+    {
+      "repo": "VD171/COPG-VD",
+      "category": "Spoofs",
+      "state": ""
+    },
+    {
+      "repo": "VD171/deadhand",
+      "category": "Security",
+      "state": ""
+    },
+    {
+      "repo": "VD171/VD-Backup",
+      "category": "Backup",
+      "state": ""
+    },
+    {
+      "repo": "VD171/VD-dropbear",
+      "category": "SSH",
+      "state": ""
+    },
+    {
+      "repo": "VD171/VD-Google",
+      "category": "Google",
+      "state": ""
+    },
+    {
+      "repo": "VD171/VD-Installer",
+      "category": "Installer",
+      "state": ""
+    },
+    {
+      "repo": "VeryBaaad/ZNNext",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "vincentng295/Magic_V2Ray",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "XiaoTong6666/FuseHide",
+      "category": "",
+      "state": ""
+    },
+    {
+      "repo": "ZG089/Re-Malwack",
+      "category": "Adblocker",
+      "state": ""
+    }
+  ]
+}

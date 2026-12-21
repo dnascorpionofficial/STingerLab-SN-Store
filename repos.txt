@@ -1,107 +1,14 @@
-1. https://github.com/5ec1cff/TrickyStore | Integrity
+STingerLab-SN Store by dnascorpionofficial
 
-2. https://github.com/aerath-stuff/fgetpriority
+# Add your repos to track
+# examples
+# owner/name | Category
+# https://github.com/owner/name
 
-3. https://github.com/AlirezaParsi/COPG | Spoofs
+ADD_REPOS BELOW 👇
+1.
+2.
 
-4. https://github.com/beakthoven/TrickyStoreOSS | Integrity
-
-5. https://github.com/bindhosts/bindhosts | Adblocker
-
-6. https://github.com/chenxiaolong/BCR
-
-7. https://github.com/Dr-TSNG/ZygiskNext | Zygisk
-
-8. https://github.com/eltavine/Duck-ToolBox | Integrity
-
-9. https://github.com/flipphoneguy/DirtySepolicy_Bypass | RootHide
-
-10. https://github.com/frknkrc44/HMA-OSS | RootHide
-
-11. https://github.com/HSSkyBoy/NyaZygisk | Zygisk
-
-12. https://github.com/Hybrid-Mount/meta-hybrid_mount | MetaModule
-
-13. https://github.com/Infiniti151/acc-with-webui
-
-14. https://github.com/inforcqb/susfs4ksu-for-lkm | SuSFS
-
-15. https://github.com/ITxiao6666/CustomMyKeymint | Integrity
-
-16. https://github.com/j-hc/revanced-magisk-module
-
-17. https://github.com/j-hc/zygisk-detach
-
-18. https://github.com/JingMatrix/NeoZygisk | Zygisk
-
-19. https://github.com/JingMatrix/TEESimulator | Integrity
-
-20. https://github.com/JingMatrix/Vector | LSPosed
-
-21. https://github.com/KernelSU-Next/KPatch-Next-Module
-
-22. https://github.com/KOWX712/PlayIntegrityFix | Integrity
-
-23. https://github.com/KOWX712/Tricky-Addon-Update-Target-List
-
-24. https://github.com/LSPosed/LSPosed
-
-25. https://github.com/LyraVoid/Cofflon
-
-26. https://github.com/LyraVoid/NoShot
-
-27. https://github.com/maxsteeel/nomount | MetaModule
-
-28. https://github.com/mcxiaochenn/TeeForge-CD
-
-29. https://github.com/OnyxZygisk/OnyxZygisk | Zygisk
-
-30. https://github.com/osm0sis/PlayIntegrityFork | Integrity
-
-31. https://github.com/PerformanC/ReZygisk | Zygisk
-
-32. https://github.com/PerformanC/Treat-Wheel-Zygisk | RootHide
-
-33. https://github.com/Pixel-Props/BetterKnownInstalled
-
-34. https://github.com/qwq233/OhMyKeymint | Integrity
-
-35. https://github.com/Rem01Gaming/encore | Gaming
-
-36. https://github.com/Rouyashiki/YukiZygisk
-
-37. https://github.com/rrr333nnn333/BRENE | SuSFS
-
-38. https://github.com/Seyud/device_faker | Spoofs
-
-39. https://github.com/Shuos118/ADB-Disabler
-
-40. https://github.com/sidex15/susfs4ksu-module | SuSFS
-
-41. https://github.com/silvzr/LSP-IrenaX | LSPosed
-
-42. https://github.com/sms1sis/WiFi-Config-Tuner
-
-43. archived - https://github.com/ThePedroo/ReLSPosed | LSPosed
-
-44. https://github.com/Tools-cx-app/meta-magic_mount-rs | MetaModule
-
-45. https://github.com/VD171/COPG-VD | Spoofs
-
-46. https://github.com/VD171/deadhand | Security
-
-47. https://github.com/VD171/VD-Backup | Backup
-
-48. https://github.com/VD171/VD-dropbear | SSH
-
-49. https://github.com/VD171/VD-Google | Google
-
-50. https://github.com/VD171/VD-Installer | Installer
-
-51. https://github.com/VeryBaaad/ZNNext
-
-52. https://github.com/vincentng295/Magic_V2Ray
-
-53. https://github.com/XiaoTong6666/FuseHide
-
-54. https://github.com/ZG089/Re-Malwack | Adblocker
+REMOVE_REPOS BELOW 👇
+1.
+2.

@@ -28,6 +28,8 @@ MAX_ICON_BYTES = 1536 * 1024
 MODULES_DIR = "modules"
 MODULES_FILE = MODULES_DIR + "/modules.json"
 SKIPPED_FILE = MODULES_DIR + "/skipped.json"
+TRACKED_FILE = "docs/Tracked_Release.md"
+TAG_ICONS = {"archived": "🗄️", "frozen": "❄️"}
 SKIPPED = set()
 SKIPPED_SEEN = {}
 READ_MEMO = {}
@@ -730,12 +732,42 @@ def ensure_files():
         write_modules([])
 
 
+LIST_FILE = "modules/tracked.json"
+LIST_NOTE = "DON'T EDIT THIS FILE MANUALLY. Use repos.txt to add or remove repos."
+HEADER = """STingerLab-SN Store by dnascorpionofficial
+
+# Add your repos to track
+# examples
+# owner/name | Category
+# https://github.com/owner/name
+
+ADD_REPOS BELOW 👇
+1.
+2.
+
+REMOVE_REPOS BELOW 👇
+1.
+2.
+"""
+
+
 def read_entries():
     entries = []
+    removed = set()
+    if os.path.isfile(LIST_FILE):
+        with open(LIST_FILE, encoding="utf-8") as f:
+            for row in json.load(f)["repos"]:
+                if row["state"]:
+                    TAGS[row["repo"].lower()] = row["state"]
+                entries.append((row["repo"], row["category"]))
+    removing = False
     with open("repos.txt", encoding="utf-8") as f:
         for line in f:
             line = line.strip()
             if not line or line.startswith("#"):
+                continue
+            if line.startswith(("ADD_REPOS", "REMOVE_REPOS", "TRACKED_REPOS")):
+                removing = line.startswith("REMOVE_REPOS")
                 continue
             line = NUMBER.sub("", line)
             tag = STATE_TAG.match(line)
@@ -743,11 +775,17 @@ def read_entries():
                 line = line[tag.end():]
             repo, _, category = line.partition("|")
             repo = clean(repo)
-            if repo:
-                if tag:
-                    TAGS[repo.lower()] = tag.group(1).lower()
-                entries.append((repo, category.strip()))
-    return entries
+            if not repo:
+                continue
+            if removing:
+                removed.add(repo.lower())
+                continue
+            if tag:
+                TAGS[repo.lower()] = tag.group(1).lower()
+            elif TAGS.get(repo.lower()) == "frozen":
+                del TAGS[repo.lower()]
+            entries.append((repo, category.strip()))
+    return [e for e in entries if e[0].lower() not in removed]
 
 
 def sort_entries(entries):
@@ -760,12 +798,12 @@ def sort_entries(entries):
 
 def write_entries(entries):
     entries = sort_entries(entries)
-    lines = [
-        f"{i}. " + (f"{TAGS[repo.lower()]} - " if repo.lower() in TAGS else "") + f"https://github.com/{repo}" + (f" | {category}" if category else "")
-        for i, (repo, category) in enumerate(entries, 1)
-    ]
+    rows = [{"repo": repo, "category": category, "state": TAGS.get(repo.lower(), "")} for repo, category in entries]
+    with open(LIST_FILE, "w", encoding="utf-8") as f:
+        json.dump({"note": LIST_NOTE, "repos": rows}, f, indent=2, ensure_ascii=False)
+        f.write("\n")
     with open("repos.txt", "w", encoding="utf-8") as f:
-        f.write("\n\n".join(lines) + ("\n" if lines else ""))
+        f.write(HEADER)
     return entries
 
 
@@ -799,6 +837,36 @@ def write_modules(modules):
     with open(MODULES_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write("\n")
+
+
+def write_tracked(entries, modules, failed):
+    broken = {repo for repo, _ in failed}
+    names = {}
+    for m in modules:
+        names.setdefault(m["repo"].lower(), []).append(m["name"].replace("|", "\\|"))
+    rows = []
+    for repo, category in entries:
+        found = names.get(repo.lower(), [])
+        state = "⚠️" if repo in broken or not found else TAG_ICONS.get(TAGS.get(repo.lower()), "✅")
+        for name in found or [repo.split("/")[1]]:
+            row = f"| {name} | [{repo}](https://github.com/{repo}) | {category or '—'} | {state} |"
+            rows.append((not category, category.lower(), name.lower(), row))
+    lines = [
+        "# StingerLab Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)",
+        "",
+        f"**{plural(len(entries), 'repo')}** · **{plural(len(modules), 'module')}**",
+        "",
+        "Auto-generated, don't edit. Add or remove in `repos.txt`.",
+        "",
+        "<sub>✅ Active · 🗄️ Archived · ❄️ Frozen · ⚠️ Failed or no release</sub>",
+        "",
+        "| Module | Repo | Category | Status |",
+        "|---|---|---|---|",
+        *(row for *_, row in sorted(rows)),
+    ]
+    os.makedirs(os.path.dirname(TRACKED_FILE), exist_ok=True)
+    with open(TRACKED_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
 
 
 def write_contributors():
@@ -1045,6 +1113,7 @@ def main():
         prune_icons(entries)
     modules.sort(key=lambda m: m["name"].lower())
     write_modules(modules)
+    write_tracked(entries, modules, failed)
     skips = save_skipped(skipped_rows, entries, ok_repos)
     people = write_contributors()
     report_usage(start)
