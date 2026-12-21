@@ -29,7 +29,7 @@
 - 其最新发布（包含预发布，草稿会被跳过）附带模块 `.zip`。
 - `module.prop` 位于该 zip 的根目录。
 - 如果一个发布包含多个 zip，名称类似 source、src、symbols、mapping 或 sample 的会被跳过。
-- 可选：在 zip 根目录放置 `icon.png`（或 `.jpg` / `.webp`，最大 512 KB），或在 `module.prop` 中设置 `icon=`，即可在商店中显示图标。
+- 可选：在 zip 根目录放置 `icon.png`（或 `.jpg` / `.webp`，最大 1.5 MB），或在 `module.prop` 中设置 `icon=`，即可在商店中显示图标。
 
 ## 停止检查模块
 

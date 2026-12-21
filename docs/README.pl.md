@@ -29,7 +29,7 @@ Po scaleniu GitHub Actions automatycznie odbuduje `modules.json` i ikonę. Nie e
 - Jego najnowsze wydanie (pre-release są uwzględniane, wersje robocze pomijane) ma dołączony plik `.zip` modułu.
 - `module.prop` znajduje się w katalogu głównym tego pliku zip.
 - Jeśli wydanie zawiera kilka plików zip, te o nazwach przypominających source, src, symbols, mapping lub sample są pomijane.
-- Opcjonalnie: dodaj `icon.png` (lub `.jpg` / `.webp`, do 512 KB) do katalogu głównego pliku zip albo ustaw `icon=` w `module.prop`, aby w sklepie pojawiła się ikona.
+- Opcjonalnie: dodaj `icon.png` (lub `.jpg` / `.webp`, do 1,5 MB) do katalogu głównego pliku zip albo ustaw `icon=` w `module.prop`, aby w sklepie pojawiła się ikona.
 
 ## Wyłączanie sprawdzania modułu
 

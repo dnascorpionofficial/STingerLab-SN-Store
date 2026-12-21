@@ -29,7 +29,7 @@ After it is merged, GitHub Actions rebuilds `modules.json` and the icon automati
 - Its latest release (pre-releases included, drafts are skipped) has a module `.zip` attached.
 - `module.prop` sits at the root of that zip.
 - If a release has several zips, those named like source, src, symbols, mapping or sample are skipped.
-- Optional: add an `icon.png` (or `.jpg` / `.webp`, up to 512 KB) to the zip root, or set `icon=` in `module.prop`, to show an icon in the store.
+- Optional: add an `icon.png` (or `.jpg` / `.webp`, up to 1.5 MB) to the zip root, or set `icon=` in `module.prop`, to show an icon in the store.
 
 ## Stop checking a module
 

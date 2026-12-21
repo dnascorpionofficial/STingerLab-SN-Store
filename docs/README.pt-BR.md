@@ -29,7 +29,7 @@ Depois que for mesclado, o GitHub Actions reconstrói o `modules.json` e o ícon
 - A versão mais recente (pré-versões incluídas, rascunhos ignorados) tem um `.zip` do módulo anexado.
 - O `module.prop` fica na raiz desse zip.
 - Se uma versão tiver vários zips, os que têm nomes como source, src, symbols, mapping ou sample são ignorados.
-- Opcional: adicione um `icon.png` (ou `.jpg` / `.webp`, até 512 KB) à raiz do zip, ou defina `icon=` no `module.prop`, para mostrar um ícone na loja.
+- Opcional: adicione um `icon.png` (ou `.jpg` / `.webp`, até 1,5 MB) à raiz do zip, ou defina `icon=` no `module.prop`, para mostrar um ícone na loja.
 
 ## Parar de verificar um módulo
 

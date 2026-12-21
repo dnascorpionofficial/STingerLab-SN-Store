@@ -29,7 +29,7 @@ Une fois la pull request fusionnée, GitHub Actions reconstruit automatiquement 
 - Sa dernière version (préversions incluses, brouillons ignorés) comporte un `.zip` de module en pièce jointe.
 - `module.prop` se trouve à la racine de ce zip.
 - Si une version contient plusieurs zips, ceux dont le nom ressemble à source, src, symbols, mapping ou sample sont ignorés.
-- Facultatif : ajoutez un `icon.png` (ou `.jpg` / `.webp`, jusqu'à 512 Ko) à la racine du zip, ou définissez `icon=` dans `module.prop`, pour afficher une icône dans le store.
+- Facultatif : ajoutez un `icon.png` (ou `.jpg` / `.webp`, jusqu'à 1,5 Mo) à la racine du zip, ou définissez `icon=` dans `module.prop`, pour afficher une icône dans le store.
 
 ## Arrêter la vérification d'un module
 

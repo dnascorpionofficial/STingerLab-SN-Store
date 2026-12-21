@@ -29,7 +29,7 @@
 - 最新のリリース（プレリリースを含み、下書きは除外）にモジュールの `.zip` が添付されていること。
 - その zip のルートに `module.prop` があること。
 - リリースに複数の zip がある場合、名前が source、src、symbols、mapping、sample に似たものは除外されます。
-- 任意: zip のルートに `icon.png`（または `.jpg` / `.webp`、512 KB まで）を入れるか、`module.prop` に `icon=` を指定すると、ストアにアイコンが表示されます。
+- 任意: zip のルートに `icon.png`（または `.jpg` / `.webp`、1.5 MB まで）を入れるか、`module.prop` に `icon=` を指定すると、ストアにアイコンが表示されます。
 
 ## モジュールの確認を止める
 
