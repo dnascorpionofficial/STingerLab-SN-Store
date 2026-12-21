@@ -685,14 +685,21 @@ def build_split(repo, category, info, releases, olds):
     return [split_module(repo, info, category, rel, group) for group in groups]
 
 
-def build_repo(repo, category, olds):
+def build_repo(repo, category, olds, seen):
     info = get_json(f"{API}/repos/{repo}")
+    current = info.get("full_name") or repo
+    if current != repo:
+        print(f"  renamed {repo} -> {current}")
+        repo, olds = current, []
+    if repo.lower() in seen:
+        print(f"  duplicate {repo}, skipped")
+        return repo, []
     releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
     built = build_split(repo, category, info, releases, olds)
     if built:
-        return built
+        return repo, built
     old = olds[0] if len(olds) == 1 and not olds[0].get("split") else None
-    return [build_module(repo, category, old, info, releases)]
+    return repo, [build_module(repo, category, old, info, releases)]
 
 
 def clean(name):
@@ -734,12 +741,12 @@ def sort_entries(entries):
     for repo, category in entries:
         old = unique.get(repo.lower())
         unique[repo.lower()] = (old[0] if old else repo, category or (old[1] if old else ""))
-    return sorted(unique.values(), key=lambda e: (e[0].split("/")[1].lower(), e[0].split("/")[0].lower()))
+    return sorted(unique.values(), key=lambda e: tuple(e[0].lower().split("/")))
 
 
 def write_entries(entries):
     entries = sort_entries(entries)
-    lines = [f"{i}. {repo}" + (f" | {category}" if category else "") for i, (repo, category) in enumerate(entries, 1)]
+    lines = [f"{i}. https://github.com/{repo}" + (f" | {category}" if category else "") for i, (repo, category) in enumerate(entries, 1)]
     with open("repos.txt", "w", encoding="utf-8") as f:
         f.write("\n\n".join(lines) + ("\n" if lines else ""))
     return entries
@@ -983,13 +990,18 @@ def main():
     modules = []
     failed = []
     ok_repos = set()
+    renamed = {}
+    seen = set()
     for index, (repo, category) in enumerate(entries):
         if index:
             time.sleep(1 + random.uniform(0.1, 0.6))
         position = f"[{index + 1}/{len(entries)}]"
         try:
-            built = build_repo(repo, category, previous_by_repo.get(repo, []))
-            ok_repos.add(repo)
+            current, built = build_repo(repo, category, previous_by_repo.get(repo, []), seen)
+            seen.add(current.lower())
+            ok_repos.add(current)
+            if current != repo:
+                renamed[repo] = current
         except Exception as e:
             print(f"{position} failed {repo}: {e}")
             failed.append((repo, e))
@@ -1001,6 +1013,9 @@ def main():
             status = describe_change(previous.get(key), module)
             print(f"{position} ok {key} {latest(module).get('version', '')} ({status})")
 
+    if renamed:
+        entries = write_entries([(renamed.get(repo, repo), category) for repo, category in entries])
+        prune_icons(entries)
     modules.sort(key=lambda m: m["name"].lower())
     write_modules(modules)
     skips = save_skipped(skipped_rows, entries, ok_repos)
