@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 3003,
+      "stars": 3004,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4352,
+      "stars": 4353,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1598,51 +1598,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.28",
+          "version": "v1.28.1",
           "prerelease": false,
-          "versionCode": 102800,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-arm64-v8a-full.zip",
-          "changelog": "Improved:\n\n- The WebUI now uses themed dropdowns everywhere. Every menu matches the app's look in both light and dark themes instead of falling back to the plain system popup.\n\nFixed:\n\n- Language selection now falls back to device detection correctly when the saved language is \"auto\" or an unrecognised code, so the interface no longer risks sticking to the wrong language.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.28",
-          "size": 61128490,
-          "sha256": "b860910248397fea3e56ab6faf6661d493ec13889008f8c4561ceef96ebe2e73",
-          "timestamp": 1797618486000,
+          "versionCode": 102801,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-arm64-v8a-full.zip",
+          "changelog": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.28.1",
+          "size": 61137515,
+          "sha256": "f1958810adb787fee4aae1717cd5d7ef5716e3d05fc4d8c23be9620fa3ba05d0",
+          "timestamp": 1797854454000,
           "assets": [
             {
-              "name": "VD-Backup-v1.28-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-arm64-v8a-full.zip",
-              "size": 61128490,
-              "sha256": "b860910248397fea3e56ab6faf6661d493ec13889008f8c4561ceef96ebe2e73"
+              "name": "VD-Backup-v1.28.1-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-arm64-v8a-full.zip",
+              "size": 61137515,
+              "sha256": "f1958810adb787fee4aae1717cd5d7ef5716e3d05fc4d8c23be9620fa3ba05d0"
             },
             {
-              "name": "VD-Backup-v1.28-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-armeabi-v7a-full.zip",
-              "size": 61865786,
-              "sha256": "665a2c9eada8bfe003159e1f6593e6c013010123f6392885fa14011bd39e319b"
+              "name": "VD-Backup-v1.28.1-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-armeabi-v7a-full.zip",
+              "size": 61874394,
+              "sha256": "18155a1e278ca67d279ee17cedacc4e00479e7a922ef264932f17c19ea341fd0"
             },
             {
-              "name": "VD-Backup-v1.28-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-universal-full.zip",
-              "size": 267063768,
-              "sha256": "06e2fcc9acfd9d49fd1a9bb2121c2defb94929c662fbf2f1ee364e11f5c74764"
+              "name": "VD-Backup-v1.28.1-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-universal-full.zip",
+              "size": 267101616,
+              "sha256": "cebea1216de06c0c5dc9502722a2b9d3eb6c61292fb53f2786fd4c4b209677af"
             },
             {
-              "name": "VD-Backup-v1.28-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-universal-lite.zip",
-              "size": 66797986,
-              "sha256": "6e5b17300f96e3b6d42aaf0b609117842ffea8f12e51bf3516c7735e65bf0582"
+              "name": "VD-Backup-v1.28.1-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-universal-lite.zip",
+              "size": 66835836,
+              "sha256": "4df4ef32e71ad1c39304fc2884800dce84a94b643c9e1d1814e9f0c5073d10ee"
             },
             {
-              "name": "VD-Backup-v1.28-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-x86-full.zip",
-              "size": 75015811,
-              "sha256": "61736628bbf5e0d81d4979cca47705aefda2dc97362704336885316fe323596a"
+              "name": "VD-Backup-v1.28.1-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-x86-full.zip",
+              "size": 75026436,
+              "sha256": "926a417eea86c47b0c5754f27a9f963488c91c5b00cbd37df13942c24b74a727"
             },
             {
-              "name": "VD-Backup-v1.28-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28/VD-Backup-v1.28-x86_64-full.zip",
-              "size": 72972036,
-              "sha256": "c41d5bc2f66237e18fe49a07d650e60336a13e2b6b1978a78a1d4615e31a150f"
+              "name": "VD-Backup-v1.28.1-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-x86_64-full.zip",
+              "size": 72981407,
+              "sha256": "ad4fd0d380646cc73621bc0985afda7fd9ae54bcf3abad92fb86805eb42fab28"
             }
           ]
         }
