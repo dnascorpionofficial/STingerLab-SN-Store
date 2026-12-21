@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2754,
+      "stars": 2755,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11652,
+      "stars": 11653,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
