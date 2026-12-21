@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 481,
+      "stars": 482,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2753,
+      "stars": 2754,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2869,
+      "stars": 2870,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3598,
+      "stars": 3599,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13659,
+      "stars": 13660,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 229,
+      "stars": 230,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -1970,7 +1970,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2251,
+      "stars": 2252,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
