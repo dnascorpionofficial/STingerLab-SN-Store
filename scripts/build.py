@@ -850,7 +850,7 @@ def write_tracked(entries, modules, failed):
         state = "⚠️" if repo in broken or not found else TAG_ICONS.get(TAGS.get(repo.lower()), "✅")
         for name in found or [repo.split("/")[1]]:
             row = f"| {name} | [{repo}](https://github.com/{repo}) | {category or '—'} | {state} |"
-            rows.append((not category, category.lower(), name.lower(), row))
+            rows.append((re.sub(r"^\W+", "", name).lower(), row))
     lines = [
         "# StingerLab Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)",
         "",
@@ -862,7 +862,7 @@ def write_tracked(entries, modules, failed):
         "",
         "| Module | Repo | Category | Status |",
         "|---|---|---|---|",
-        *(row for *_, row in sorted(rows)),
+        *(row for _, row in sorted(rows)),
     ]
     os.makedirs(os.path.dirname(TRACKED_FILE), exist_ok=True)
     with open(TRACKED_FILE, "w", encoding="utf-8") as f:
