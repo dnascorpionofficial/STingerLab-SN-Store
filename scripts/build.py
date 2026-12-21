@@ -733,14 +733,14 @@ def ensure_files():
 
 
 LIST_FILE = "modules/tracked.json"
-LIST_NOTE = "DON'T EDIT THIS FILE MANUALLY. Use repos.txt to add or remove repos."
+LIST_NOTE = "ONLY EDIT CATEGORY. Use repos.txt to add or remove repos."
 HEADER = """STingerLab-SN Store by dnascorpionofficial
 
 # Add your repos to track
 # examples
 # owner/name | Category
 # https://github.com/owner/name
-# https://github.com/owner/name | Category
+# https://github.com/owner/name | Catagory
 # https://github.com/owner/name.git
 
 ADD_REPOS BELOW 👇

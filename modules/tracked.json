@@ -1,5 +1,5 @@
 {
-  "note": "DON'T EDIT THIS FILE MANUALLY. Use repos.txt to add or remove repos.",
+  "note": "ONLY EDIT CATEGORY. Use repos.txt to add or remove repos.",
   "repos": [
     {
       "repo": "5ec1cff/TrickyStore",
