@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1984,
+      "stars": 1985,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26238,
+      "stars": 26239,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 919,
+      "stars": 920,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
