@@ -740,7 +740,7 @@ HEADER = """STingerLab-SN Store by dnascorpionofficial
 # examples
 # owner/name | Category
 # https://github.com/owner/name
-# https://github.com/owner/name | Catagory
+# https://github.com/owner/name | Category
 # https://github.com/owner/name.git
 
 ADD_REPOS BELOW 👇
