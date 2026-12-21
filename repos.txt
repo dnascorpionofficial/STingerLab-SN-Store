@@ -10,7 +10,7 @@
 
 6. https://github.com/chenxiaolong/BCR
 
-7. https://github.com/Dr-TSNG/ZygiskNext
+7. https://github.com/Dr-TSNG/ZygiskNext | Zygisk
 
 8. https://github.com/eltavine/Duck-ToolBox | Integrity
 
