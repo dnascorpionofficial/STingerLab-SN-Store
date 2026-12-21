@@ -289,7 +289,7 @@
       "license": "",
       "category": "Integrity",
       "stars": 1183,
-      "repo": "ITxiao6666/OhMyKeymint",
+      "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
         {
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6565,
+      "stars": 6566,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
