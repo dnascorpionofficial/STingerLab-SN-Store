@@ -44,7 +44,7 @@
 
 23. https://github.com/LSPosed/LSPosed
 
-24. archived - https://github.com/LSPosed/ZygiskNext | Zygisk
+24. https://github.com/Dr-TSNG/ZygiskNext
 
 25. https://github.com/LyraVoid/Cofflon
 
