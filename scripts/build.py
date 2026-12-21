@@ -44,6 +44,8 @@ AVATAR_EXTS = {"image/png": ".png", "image/jpeg": ".jpg", "image/webp": ".webp"}
 
 NAME_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 NUMBER = re.compile(r"^\s*\d+[.)]\s+")
+STATE_TAG = re.compile(r"^(frozen|archived)\s+-\s+", re.I)
+TAGS = {}
 NOT_A_MODULE = re.compile(r"(^|[-_.\s])(source|sources|src|symbols?|mapping|samples?)([-_.\s]|$)", re.I)
 ARM64 = re.compile(r"arm64|aarch64", re.I)
 DEBUG = re.compile(r"debug", re.I)
@@ -694,6 +696,12 @@ def build_repo(repo, category, olds, seen):
     if repo.lower() in seen:
         print(f"  duplicate {repo}, skipped")
         return repo, []
+    if info.get("archived"):
+        TAGS.setdefault(repo.lower(), "archived")
+    elif TAGS.get(repo.lower()) == "archived":
+        del TAGS[repo.lower()]
+    if info.get("archived") and olds:
+        return repo, None
     releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
     built = build_split(repo, category, info, releases, olds)
     if built:
@@ -729,9 +737,15 @@ def read_entries():
             line = line.strip()
             if not line or line.startswith("#"):
                 continue
-            repo, _, category = NUMBER.sub("", line).partition("|")
+            line = NUMBER.sub("", line)
+            tag = STATE_TAG.match(line)
+            if tag:
+                line = line[tag.end():]
+            repo, _, category = line.partition("|")
             repo = clean(repo)
             if repo:
+                if tag:
+                    TAGS[repo.lower()] = tag.group(1).lower()
                 entries.append((repo, category.strip()))
     return entries
 
@@ -746,7 +760,10 @@ def sort_entries(entries):
 
 def write_entries(entries):
     entries = sort_entries(entries)
-    lines = [f"{i}. https://github.com/{repo}" + (f" | {category}" if category else "") for i, (repo, category) in enumerate(entries, 1)]
+    lines = [
+        f"{i}. " + (f"{TAGS[repo.lower()]} - " if repo.lower() in TAGS else "") + f"https://github.com/{repo}" + (f" | {category}" if category else "")
+        for i, (repo, category) in enumerate(entries, 1)
+    ]
     with open("repos.txt", "w", encoding="utf-8") as f:
         f.write("\n\n".join(lines) + ("\n" if lines else ""))
     return entries
@@ -986,6 +1003,7 @@ def main():
     SKIPPED.update((r["repo"], r["sha256"]) for r in skipped_rows)
     start = report_limits()
     entries = write_entries(read_entries())
+    tags = dict(TAGS)
     prune_icons(entries)
     modules = []
     failed = []
@@ -993,12 +1011,21 @@ def main():
     renamed = {}
     seen = set()
     for index, (repo, category) in enumerate(entries):
+        if TAGS.get(repo.lower()) == "frozen" and previous_by_repo.get(repo):
+            print(f"[{index + 1}/{len(entries)}] frozen {repo}")
+            seen.add(repo.lower())
+            modules.extend(previous_by_repo[repo])
+            continue
         if index:
             time.sleep(1 + random.uniform(0.1, 0.6))
         position = f"[{index + 1}/{len(entries)}]"
         try:
             current, built = build_repo(repo, category, previous_by_repo.get(repo, []), seen)
             seen.add(current.lower())
+            if built is None:
+                print(f"{position} archived {repo}, kept")
+                modules.extend(previous_by_repo[repo])
+                continue
             ok_repos.add(current)
             if current != repo:
                 renamed[repo] = current
@@ -1013,7 +1040,7 @@ def main():
             status = describe_change(previous.get(key), module)
             print(f"{position} ok {key} {latest(module).get('version', '')} ({status})")
 
-    if renamed:
+    if renamed or TAGS != tags:
         entries = write_entries([(renamed.get(repo, repo), category) for repo, category in entries])
         prune_icons(entries)
     modules.sort(key=lambda m: m["name"].lower())

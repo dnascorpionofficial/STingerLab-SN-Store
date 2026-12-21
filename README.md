@@ -31,6 +31,12 @@ After it is merged, GitHub Actions rebuilds `modules.json` and the icon automati
 - If a release has several zips, those named like source, src, symbols, mapping or sample are skipped.
 - Optional: add an `icon.png` (or `.jpg` / `.webp`, up to 512 KB) to the zip root, or set `icon=` in `module.prop`, to show an icon in the store.
 
+## Stop checking a module
+
+- Add `frozen - ` before the link in `repos.txt`, for example `12. frozen - https://github.com/owner/name | Category`. The store keeps the module as it is and no longer asks GitHub about it, so new releases, star counts and renames are not picked up until you remove `frozen`. A module that is not in the store yet is built once first.
+- Repositories that GitHub marks as archived get `archived - ` in `repos.txt` automatically and are kept as they are. Only the repository itself is checked, so if it is unarchived the tag is removed and the module is updated again. Do not add this tag by hand, it always follows GitHub.
+- The number is added automatically, so `frozen - owner/name` is enough.
+
 ## Multiple zips per release
 
 If a release ships several `.zip` files (arm64 / arm7, lite / stable, ...) every one of them is listed

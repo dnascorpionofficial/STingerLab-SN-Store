@@ -31,6 +31,12 @@ Po scaleniu GitHub Actions automatycznie odbuduje `modules.json` i ikonę. Nie e
 - Jeśli wydanie zawiera kilka plików zip, te o nazwach przypominających source, src, symbols, mapping lub sample są pomijane.
 - Opcjonalnie: dodaj `icon.png` (lub `.jpg` / `.webp`, do 512 KB) do katalogu głównego pliku zip albo ustaw `icon=` w `module.prop`, aby w sklepie pojawiła się ikona.
 
+## Wyłączanie sprawdzania modułu
+
+- Dodaj `frozen - ` przed linkiem w `repos.txt`, na przykład `12. frozen - https://github.com/owner/name | Category`. Sklep zachowuje moduł bez zmian i przestaje o niego pytać GitHub, więc nowe wydania, liczba gwiazdek i zmiany nazw nie są uwzględniane, dopóki nie usuniesz `frozen`. Moduł, którego jeszcze nie ma w sklepie, jest najpierw zbudowany jeden raz.
+- Repozytoria oznaczone przez GitHub jako zarchiwizowane automatycznie dostają `archived - ` w `repos.txt` i są zachowywane bez zmian. Sprawdzane jest tylko samo repozytorium, więc po cofnięciu archiwizacji znacznik znika, a moduł jest znów aktualizowany. Nie dodawaj tego znacznika ręcznie, zawsze odzwierciedla stan z GitHuba.
+- Numer jest dodawany automatycznie, więc wystarczy `frozen - owner/name`.
+
 ## Wiele plików zip w jednym wydaniu
 
 Jeśli wydanie zawiera kilka plików `.zip` (arm64 / arm7, lite / stable, ...), każdy z nich jest wymieniony

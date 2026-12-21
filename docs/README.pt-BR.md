@@ -31,6 +31,12 @@ Depois que for mesclado, o GitHub Actions reconstrói o `modules.json` e o ícon
 - Se uma versão tiver vários zips, os que têm nomes como source, src, symbols, mapping ou sample são ignorados.
 - Opcional: adicione um `icon.png` (ou `.jpg` / `.webp`, até 512 KB) à raiz do zip, ou defina `icon=` no `module.prop`, para mostrar um ícone na loja.
 
+## Parar de verificar um módulo
+
+- Adicione `frozen - ` antes do link em `repos.txt`, por exemplo `12. frozen - https://github.com/owner/name | Category`. A loja mantém o módulo como está e deixa de consultar o GitHub sobre ele, então novas versões, contagem de estrelas e mudanças de nome não são detectadas até você remover `frozen`. Um módulo que ainda não está na loja é construído uma vez primeiro.
+- Repositórios que o GitHub marca como arquivados recebem `archived - ` automaticamente em `repos.txt` e são mantidos como estão. Apenas o próprio repositório é verificado, então, se for desarquivado, a etiqueta é removida e o módulo volta a ser atualizado. Não adicione essa etiqueta manualmente, ela sempre segue o GitHub.
+- O número é adicionado automaticamente, então `frozen - owner/name` basta.
+
 ## Vários zips por versão
 
 Se uma versão traz vários arquivos `.zip` (arm64 / arm7, lite / stable, ...), todos eles são listados
