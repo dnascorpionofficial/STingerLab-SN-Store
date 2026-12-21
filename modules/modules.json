@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4728,
+      "stars": 4729,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2913,
+      "stars": 2914,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
