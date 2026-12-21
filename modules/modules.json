@@ -78,7 +78,7 @@
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 26,
+      "stars": 27,
       "repo": "Infiniti151/acc-with-webui",
       "webui": false,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "",
-      "stars": 26231,
+      "stars": 26232,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1133,7 +1133,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4818,
+      "stars": 4819,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13657,
+      "stars": 13658,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
