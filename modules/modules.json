@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "",
-      "stars": 26232,
+      "stars": 26233,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2751,
+      "stars": 2752,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 873,
+      "stars": 874,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 918,
+      "stars": 919,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4253,
+      "stars": 4254,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6567,
+      "stars": 6568,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13658,
+      "stars": 13659,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11646,
+      "stars": 11648,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
