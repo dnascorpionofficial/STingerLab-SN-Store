@@ -10,7 +10,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 |---|---|---|---|
 | ADB Disabler | [Shuos118/ADB-Disabler](https://github.com/Shuos118/ADB-Disabler) | — | ✅ |
 | Advanced Charging Controller (ACC) with WebUI | [Infiniti151/acc-with-webui](https://github.com/Infiniti151/acc-with-webui) | — | ✅ |
-| BCR | [chenxiaolong/BCR](https://github.com/chenxiaolong/BCR) | — | ✅ |
+| BCR | [chenxiaolong/BCR](https://github.com/chenxiaolong/BCR) | CallRecorder | ✅ |
 | BetterKnownInstalled (BKI) | [Pixel-Props/BetterKnownInstalled](https://github.com/Pixel-Props/BetterKnownInstalled) | — | ✅ |
 | bindhosts | [bindhosts/bindhosts](https://github.com/bindhosts/bindhosts) | Adblocker | ✅ |
 | .BRENE - SUSFS | [rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE) | SuSFS | ✅ |
@@ -28,7 +28,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | HMA-OSS Zygisk | [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) | RootHide | ✅ |
 | Hybrid Mount | [Hybrid-Mount/meta-hybrid_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) | MetaModule | ✅ |
 | KPatch-Next | [KernelSU-Next/KPatch-Next-Module](https://github.com/KernelSU-Next/KPatch-Next-Module) | — | ✅ |
-| LSPosed | [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) | — | ✅ |
+| LSPosed | [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) | LSPosed | ✅ |
 | LSPosed - Irena X | [silvzr/LSP-IrenaX](https://github.com/silvzr/LSP-IrenaX) | LSPosed | ✅ |
 | Magic Mount-rs | [Tools-cx-app/meta-magic_mount-rs](https://github.com/Tools-cx-app/meta-magic_mount-rs) | MetaModule | ✅ |
 | Magic V2Ray | [vincentng295/Magic_V2Ray](https://github.com/vincentng295/Magic_V2Ray) | — | ✅ |
