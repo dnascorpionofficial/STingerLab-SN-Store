@@ -101,3 +101,6 @@
 51. j-hc/zygisk-detach
 
 52. LSPosed/ZygiskNext | Zygisk
+https://github.com/sms1sis/WiFi-Config-Tuner
+https://github.com/LSPosed/LSPosed.git
+
