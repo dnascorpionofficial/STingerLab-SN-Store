@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4734,
+      "stars": 4736,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1982,
+      "stars": 1984,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -1868,7 +1868,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1083,
+      "stars": 1082,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
