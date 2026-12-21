@@ -10,41 +10,41 @@
 
 6. https://github.com/chenxiaolong/BCR
 
-7. https://github.com/eltavine/Duck-ToolBox | Integrity
+7. https://github.com/Dr-TSNG/ZygiskNext
 
-8. https://github.com/flipphoneguy/DirtySepolicy_Bypass | RootHide
+8. https://github.com/eltavine/Duck-ToolBox | Integrity
 
-9. https://github.com/frknkrc44/HMA-OSS | RootHide
+9. https://github.com/flipphoneguy/DirtySepolicy_Bypass | RootHide
 
-10. https://github.com/HSSkyBoy/NyaZygisk | Zygisk
+10. https://github.com/frknkrc44/HMA-OSS | RootHide
 
-11. https://github.com/Hybrid-Mount/meta-hybrid_mount | MetaModule
+11. https://github.com/HSSkyBoy/NyaZygisk | Zygisk
 
-12. https://github.com/Infiniti151/acc-with-webui
+12. https://github.com/Hybrid-Mount/meta-hybrid_mount | MetaModule
 
-13. https://github.com/inforcqb/susfs4ksu-for-lkm | SuSFS
+13. https://github.com/Infiniti151/acc-with-webui
 
-14. https://github.com/ITxiao6666/CustomMyKeymint | Integrity
+14. https://github.com/inforcqb/susfs4ksu-for-lkm | SuSFS
 
-15. https://github.com/j-hc/revanced-magisk-module
+15. https://github.com/ITxiao6666/CustomMyKeymint | Integrity
 
-16. https://github.com/j-hc/zygisk-detach
+16. https://github.com/j-hc/revanced-magisk-module
 
-17. https://github.com/JingMatrix/NeoZygisk | Zygisk
+17. https://github.com/j-hc/zygisk-detach
 
-18. https://github.com/JingMatrix/TEESimulator | Integrity
+18. https://github.com/JingMatrix/NeoZygisk | Zygisk
 
-19. https://github.com/JingMatrix/Vector | LSPosed
+19. https://github.com/JingMatrix/TEESimulator | Integrity
 
-20. https://github.com/KernelSU-Next/KPatch-Next-Module
+20. https://github.com/JingMatrix/Vector | LSPosed
 
-21. https://github.com/KOWX712/PlayIntegrityFix | Integrity
+21. https://github.com/KernelSU-Next/KPatch-Next-Module
 
-22. https://github.com/KOWX712/Tricky-Addon-Update-Target-List
+22. https://github.com/KOWX712/PlayIntegrityFix | Integrity
 
-23. https://github.com/LSPosed/LSPosed
+23. https://github.com/KOWX712/Tricky-Addon-Update-Target-List
 
-24. https://github.com/Dr-TSNG/ZygiskNext
+24. https://github.com/LSPosed/LSPosed
 
 25. https://github.com/LyraVoid/Cofflon
 

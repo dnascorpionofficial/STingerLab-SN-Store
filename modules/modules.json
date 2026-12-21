@@ -1933,29 +1933,29 @@
       "author": "LSPosed Developers",
       "description": "Standalone implementation of Zygisk.",
       "icon": "",
-      "homepage": "https://github.com/LSPosed/ZygiskNext",
+      "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
-      "category": "Zygisk",
-      "stars": 1082,
-      "repo": "LSPosed/ZygiskNext",
+      "category": "",
+      "stars": 11645,
+      "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
         {
-          "version": "1.5.3 (880-22a1bf5-release)",
-          "prerelease": false,
-          "versionCode": 880,
-          "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-          "changelog": "---\n\n- 适配 Android 17 QPR3\n- 修复一些死锁问题\n- 修复 16KB 页面兼容问题\n- 修复其他问题\n\n---\n\n- Added support for Android 17 QPR3\n- Fixed some deadlock issues\n- Fixed compatibility with 16 KB page sizes\n- Fixed some other issues\n\n---\n\nSHA256: 186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
-          "changelogUrl": "https://github.com/LSPosed/ZygiskNext/releases/tag/v1.5.3",
-          "size": 6638473,
-          "sha256": "186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67",
-          "timestamp": 1794069352000,
+          "version": "1.5.3 (894-9738ac2-release)",
+          "prerelease": true,
+          "versionCode": 894,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-894/Zygisk-Next-1.5.3-894-9738ac2-release.zip",
+          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-21 15:52 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-894-9738ac2-release.zip` | 6.57 MiB | `8cb560a175b7699680623738480c261e50fe51c163de3ba551e9ca951148dadc` |",
+          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-894",
+          "size": 6893148,
+          "sha256": "8cb560a175b7699680623738480c261e50fe51c163de3ba551e9ca951148dadc",
+          "timestamp": 1797868384000,
           "assets": [
             {
-              "name": "Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-              "zipUrl": "https://github.com/LSPosed/ZygiskNext/releases/download/v1.5.3/Zygisk-Next-1.5.3-880-22a1bf5-release.zip",
-              "size": 6638473,
-              "sha256": "186a0a26c9fcb895af1954b42de831433c23d72d1bd0758b986069154359db67"
+              "name": "Zygisk-Next-1.5.3-894-9738ac2-release.zip",
+              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-894/Zygisk-Next-1.5.3-894-9738ac2-release.zip",
+              "size": 6893148,
+              "sha256": "8cb560a175b7699680623738480c261e50fe51c163de3ba551e9ca951148dadc"
             }
           ]
         }
