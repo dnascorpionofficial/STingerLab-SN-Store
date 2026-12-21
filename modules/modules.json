@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 3005,
+      "stars": 3006,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1618,
+      "stars": 1619,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4738,
+      "stars": 4739,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "",
-      "stars": 26233,
+      "stars": 26234,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2752,
+      "stars": 2753,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
