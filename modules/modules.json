@@ -78,7 +78,7 @@
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 25,
+      "stars": 26,
       "repo": "Infiniti151/acc-with-webui",
       "webui": false,
       "versions": [
@@ -662,6 +662,40 @@
               "zipUrl": "https://github.com/KernelSU-Next/KPatch-Next-Module/releases/download/v0.0.1/KPatch-Next-Module.zip",
               "size": 1042014,
               "sha256": "ad4802ef34dd564d3935f07f5d4c8298535ffe2dd8b64dfd30e2036709995039"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zygisk_lsposed",
+      "name": "LSPosed",
+      "author": "LSPosed Developers",
+      "description": "Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.",
+      "icon": "https://raw.githubusercontent.com/LSPosed/LSPosed/HEAD/icon.png",
+      "homepage": "https://github.com/LSPosed/LSPosed",
+      "license": "",
+      "category": "",
+      "stars": 26229,
+      "repo": "LSPosed/LSPosed",
+      "webui": false,
+      "versions": [
+        {
+          "version": "v2.2.3 (7982)",
+          "prerelease": false,
+          "versionCode": 7982,
+          "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.3/LSPosed-v2.2.3-7982-release.zip",
+          "changelog": "**新增**\n+ 支持 Android 18 Beta 2\n+ 新增导航栏角标显示开关\n+ 新增大屏侧边导航栏，支持展开与收起\n\n**改进**\n+ 一系列视觉与交互改进\n+ Miuix 主题切换至 HyperOS 4 风格\n+ 降低系统界面触发安全模式的连续崩溃阈值\n+ 优化 Hook 性能及运行稳定性\n\n**修复**\n+ 修复从最近任务恢复寄生管理器时可能无法正常打开的问题\n+ 修复管理器失去焦点时寄生管理器被系统回收并意外退出的问题\n+ 修复模块热重载时可能导致应用崩溃的问题\n+ 修复两种主题下模块描述无法正常展开的问题\n+ 修复 Miuix 主题下首次长按时弹出菜单内容为空的问题\n\n---\n\n**Added**\n+ Support for Android 18 Beta 2\n+ Added a toggle for displaying badge icons on the navigation bar\n+ Added a side navigation bar for large screens, with expand and collapse functionality\n\n**Improved**\n+ A series of visual and interactive improvements\n+ MIUI theme switched to HyperOS 4 style\n+ Lowered the threshold for consecutive crashes that trigger safe mode in the system interface\n+ Optimised Hook performance and operational stability\n\n**Fixed**\n+ Fixed an issue where the Parasite Manager might not open correctly when restored from recent tasks\n+ Fixed an issue where the Parasite Manager could be reclaimed by the system and exit unexpectedly when the Manager loses focus\n+ Fixed an issue where hot-reloading modules might cause the app to crash\n+ Fixed an issue where module descriptions could not be expanded correctly under two themes\n+ Fixed an issue where the context menu was empty upon the first long press under the MIUI theme",
+          "changelogUrl": "https://github.com/LSPosed/LSPosed/releases/tag/v2.2.3",
+          "size": 6155062,
+          "sha256": "1851c6e7a7decdb08620ee51377c2afc7051facfcd9a31d385bc7f8097190d31",
+          "timestamp": 1797601997000,
+          "assets": [
+            {
+              "name": "LSPosed-v2.2.3-7982-release.zip",
+              "zipUrl": "https://github.com/LSPosed/LSPosed/releases/download/v2.2.3/LSPosed-v2.2.3-7982-release.zip",
+              "size": 6155062,
+              "sha256": "1851c6e7a7decdb08620ee51377c2afc7051facfcd9a31d385bc7f8097190d31"
             }
           ]
         }
@@ -1717,6 +1751,40 @@
               "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Debug.zip",
               "size": 35029906,
               "sha256": "a736f49293b1cf7f1879115ba8c47adf27db27feddf8c923737ef2956b612e20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wifi_config_tuner",
+      "name": "WiFi Config Tuner",
+      "author": "sms1sis",
+      "description": "Rust-powered Qualcomm Wi-Fi tuning module with WebUI. Patch-based, driver-aware.",
+      "icon": "",
+      "homepage": "https://github.com/sms1sis/WiFi-Config-Tuner",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 1,
+      "repo": "sms1sis/WiFi-Config-Tuner",
+      "webui": true,
+      "versions": [
+        {
+          "version": "v7.3.3",
+          "prerelease": false,
+          "versionCode": 147,
+          "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.3.3/WiFi-Config-Tuner.zip",
+          "changelog": "**Full Changelog**: https://github.com/sms1sis/WiFi-Config-Tuner/compare/v7.3.2...v7.3.3",
+          "changelogUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/tag/v7.3.3",
+          "size": 842155,
+          "sha256": "0c69a1cecba660cb062e49977b6a60232cd04ec59e97b5209bbe19ef415b99ce",
+          "timestamp": 1797832018000,
+          "assets": [
+            {
+              "name": "WiFi-Config-Tuner.zip",
+              "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.3.3/WiFi-Config-Tuner.zip",
+              "size": 842155,
+              "sha256": "0c69a1cecba660cb062e49977b6a60232cd04ec59e97b5209bbe19ef415b99ce"
             }
           ]
         }
