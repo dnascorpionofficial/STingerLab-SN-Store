@@ -15,21 +15,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.0.78",
+          "version": "v0.0.79",
           "prerelease": false,
-          "versionCode": 78,
-          "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.78/BRENE-v0.0.78.zip",
-          "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\n\n⚫ webui: drop dead modules\n⚫ add: post-boot.sh stage and move some features to it\n⚫ improve: add support for SUSFS 2.5.0\n⚫ webui: drop Re-Malwack module (outdated and detectable)\n⚫ improve: move more features to post-boot stage\n⚫ improve: new module description\n⚫ drop: Spoof verified boot hash property\n⚫ improve: wait 1s instead of 3s in post-boot stage\n⚫ refactor: Hide Vector Injection\n⚫ improve: add update_module_description wrapper\n⚫ webui: add detection vectors\n\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.77...v0.0.78",
-          "changelogUrl": "https://github.com/rrr333nnn333/BRENE/releases/tag/v0.0.78",
-          "size": 122202,
-          "sha256": "db54e42df8f300d2ab9e3d4b02746af7612abac2717f260b7b4a87918ec9c072",
-          "timestamp": 1797218000000,
+          "versionCode": 79,
+          "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip",
+          "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\n\n⚫ Revert \"drop: Spoof verified boot hash property\"\n⚫ improve: move Verified Boot Hash Property spoofing to post-fs-data stage\n⚫ add: BreZygisk Unmount toggle\n⚫ disable: Hide third party apps\n⚫ webui: fix: BreZygisk Unmount file not being created\n⚫ add: Hide ADB socket\n⚫ improve: Hide KernelSU directories: add com.resukisu.resukisu.dev package name\n⚫ webui: add BetterKnownInstalled (BKI) module (detectable module)\n⚫ webui: update the Integrity Box module id\n⚫ webui: minor changes\n\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.78...v0.0.79",
+          "changelogUrl": "https://github.com/rrr333nnn333/BRENE/releases/tag/v0.0.79",
+          "size": 122813,
+          "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc",
+          "timestamp": 1797863830000,
           "assets": [
             {
-              "name": "BRENE-v0.0.78.zip",
-              "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.78/BRENE-v0.0.78.zip",
-              "size": 122202,
-              "sha256": "db54e42df8f300d2ab9e3d4b02746af7612abac2717f260b7b4a87918ec9c072"
+              "name": "BRENE-v0.0.79.zip",
+              "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip",
+              "size": 122813,
+              "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc"
             }
           ]
         }
@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1181,
+      "stars": 1182,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4732,
+      "stars": 4733,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
