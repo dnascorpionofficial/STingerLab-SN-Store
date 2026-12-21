@@ -429,6 +429,13 @@ def release_zips(rel):
     return [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
 
 
+def release_stamp(rel, assets):
+    urls = {a["zipUrl"] for a in assets}
+    times = [rel.get("published_at") or ""]
+    times += [a.get("created_at") or "" for a in release_zips(rel) if a["browser_download_url"] in urls]
+    return timestamp_ms(max(times))
+
+
 def changelog(rel):
     text = (rel.get("body") or "").replace("\r\n", "\n").strip()
     if len(text) <= MAX_CHANGELOG:
@@ -461,7 +468,7 @@ def make_version(rel, asset, sha256, props, assets):
         "changelogUrl": rel.get("html_url", ""),
         "size": asset.get("size", 0),
         "sha256": sha256,
-        "timestamp": timestamp_ms(rel.get("published_at") or ""),
+        "timestamp": release_stamp(rel, assets),
         "assets": assets,
     }
 
@@ -633,7 +640,6 @@ def reusable_split(olds, zips, repo):
 
 
 def refresh_split(olds, rel, info, category):
-    published = timestamp_ms(rel.get("published_at") or "")
     refreshed = []
     for old in olds:
         version = {
@@ -642,8 +648,9 @@ def refresh_split(olds, rel, info, category):
             "changelog": changelog(rel),
             "changelogUrl": rel.get("html_url", ""),
         }
-        if published:
-            version["timestamp"] = published
+        stamp = release_stamp(rel, version.get("assets", []))
+        if stamp:
+            version["timestamp"] = stamp
         refreshed.append({
             **old,
             "homepage": info.get("html_url", ""),
