@@ -1,4 +1,4 @@
-# STingerLab Store
+# STingerLab-SN Store
 
 [English](../README.md) | [العربية](README.ar.md) | [Français](README.fr.md) | **日本語** | [Polski](README.pl.md) | [Português (Brasil)](README.pt-BR.md) | [简体中文](README.zh-CN.md)
 
@@ -6,7 +6,7 @@
 
 `modules.json` は `repos.txt` から GitHub Actions によって生成されます。アプリに次のリンクを一度だけ追加してください:
 
-`https://github.com/dnascorpionofficial/STingerLab-Store`
+`https://github.com/dnascorpionofficial/STingerLab-SN-Store`
 
 ## モジュールを追加
 

@@ -1,4 +1,4 @@
-# STingerLab Store
+# STingerLab-SN Store
 
 [English](../README.md) | [العربية](README.ar.md) | [Français](README.fr.md) | [日本語](README.ja.md) | **Polski** | [Português (Brasil)](README.pt-BR.md) | [简体中文](README.zh-CN.md)
 
@@ -6,7 +6,7 @@
 
 `modules.json` jest generowany przez GitHub Actions na podstawie `repos.txt`. Dodaj ten link w aplikacji tylko raz:
 
-`https://github.com/dnascorpionofficial/STingerLab-Store`
+`https://github.com/dnascorpionofficial/STingerLab-SN-Store`
 
 ## Dodawanie modułu
 

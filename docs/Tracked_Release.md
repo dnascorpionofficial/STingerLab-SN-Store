@@ -1,4 +1,4 @@
-# StingerLab Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
+# STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
 **54 repos** · **56 modules**
 

@@ -16,8 +16,8 @@ sys.stdout.reconfigure(line_buffering=True)
 API = "https://api.github.com"
 RAW = "https://raw.githubusercontent.com"
 TOKEN = os.environ.get("API_TOKEN", "")
-STORE_NAME = os.environ.get("STORE_NAME", "STingerLab Store")
-STORE_REPO = os.environ.get("GITHUB_REPOSITORY", "dnascorpionofficial/STingerLab-Store")
+STORE_NAME = os.environ.get("STORE_NAME", "STingerLab-SN Store")
+STORE_REPO = os.environ.get("GITHUB_REPOSITORY", "dnascorpionofficial/STingerLab-SN-Store")
 
 MAX_HASH_BYTES = 300 * 1024 * 1024
 MAX_CHANGELOG = 8000
@@ -122,7 +122,7 @@ def license_id(info):
 
 
 def request(url, method="GET", extra=None):
-    headers = {"User-Agent": "stingerlab-store", **(extra or {})}
+    headers = {"User-Agent": "stingerlab-sn-store", **(extra or {})}
     if url.startswith(API):
         headers["Accept"] = "application/vnd.github+json"
         if TOKEN:
@@ -854,7 +854,7 @@ def write_tracked(entries, modules, failed):
             row = f"| {name} | [{repo}](https://github.com/{repo}) | {category or '—'} | {state} |"
             rows.append((re.sub(r"^\W+", "", name).lower(), row))
     lines = [
-        "# StingerLab Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)",
+        "# STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)",
         "",
         f"**{plural(len(entries), 'repo')}** · **{plural(len(modules), 'module')}**",
         "",
