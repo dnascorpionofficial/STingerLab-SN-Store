@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4740,
+      "stars": 4741,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 920,
+      "stars": 921,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1133,7 +1133,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4819,
+      "stars": 4820,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1383,7 +1383,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2914,
+      "stars": 2915,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1644,
+      "stars": 1645,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
