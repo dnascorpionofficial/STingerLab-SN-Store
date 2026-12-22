@@ -923,7 +923,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 874,
+      "stars": 875,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11668,
+      "stars": 11669,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
