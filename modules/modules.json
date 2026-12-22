@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1619,
+      "stars": 1620,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -1627,7 +1627,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 140,
+      "stars": 141,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
