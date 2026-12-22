@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26251,
+      "stars": 26252,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 601,
+      "stars": 602,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 526,
+      "stars": 527,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1941,21 +1941,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.5.3 (894-9738ac2-release)",
+          "version": "1.5.3 (895-52818d9-release)",
           "prerelease": true,
-          "versionCode": 894,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-894/Zygisk-Next-1.5.3-894-9738ac2-release.zip",
-          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-21 15:52 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-894-9738ac2-release.zip` | 6.57 MiB | `8cb560a175b7699680623738480c261e50fe51c163de3ba551e9ca951148dadc` |",
-          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-894",
-          "size": 6893148,
-          "sha256": "8cb560a175b7699680623738480c261e50fe51c163de3ba551e9ca951148dadc",
-          "timestamp": 1797868384000,
+          "versionCode": 895,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-895/Zygisk-Next-1.5.3-895-52818d9-release.zip",
+          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-22 11:48 UTC).\n\n## Build Notes\n\nOpen the action to view status; re-enter within 30 seconds to collect bugreport. / 打开 action 显示工作状态，30 秒内重进可收集 bugreport\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-895-52818d9-release.zip` | 6.81 MiB | `1a09975c26c4e1f425143631411472f6bfd7b3fb6cc095d784985305a7154c2d` |",
+          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-895",
+          "size": 7141712,
+          "sha256": "1a09975c26c4e1f425143631411472f6bfd7b3fb6cc095d784985305a7154c2d",
+          "timestamp": 1797940126000,
           "assets": [
             {
-              "name": "Zygisk-Next-1.5.3-894-9738ac2-release.zip",
-              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-894/Zygisk-Next-1.5.3-894-9738ac2-release.zip",
-              "size": 6893148,
-              "sha256": "8cb560a175b7699680623738480c261e50fe51c163de3ba551e9ca951148dadc"
+              "name": "Zygisk-Next-1.5.3-895-52818d9-release.zip",
+              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-895/Zygisk-Next-1.5.3-895-52818d9-release.zip",
+              "size": 7141712,
+              "sha256": "1a09975c26c4e1f425143631411472f6bfd7b3fb6cc095d784985305a7154c2d"
             }
           ]
         }
