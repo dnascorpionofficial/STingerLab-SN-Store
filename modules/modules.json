@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26264,
+      "stars": 26265,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1691,7 +1691,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 54,
+      "stars": 55,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13667,
+      "stars": 13668,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
