@@ -991,7 +991,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 600,
+      "stars": 601,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13661,
+      "stars": 13662,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
