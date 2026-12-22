@@ -48,6 +48,9 @@ NAME_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 NUMBER = re.compile(r"^\s*\d+[.)]\s+")
 STATE_TAG = re.compile(r"^(frozen|archived)\s+-\s+", re.I)
 TAGS = {}
+MISSING = {}
+GONE_CODES = (404, 451)
+GONE_AFTER = 24 * 60 * 60
 NOT_A_MODULE = re.compile(r"(^|[-_.\s])(source|sources|src|symbols?|mapping|samples?)([-_.\s]|$)", re.I)
 ARM64 = re.compile(r"arm64|aarch64", re.I)
 DEBUG = re.compile(r"debug", re.I)
@@ -245,11 +248,11 @@ def save_icon(repo, icon):
     return f"{RAW}/{STORE_REPO}/HEAD/{ICON_DIR}/{name}"
 
 
-def prune_icons(entries):
+def prune_icons(modules):
     if not os.path.isdir(ICON_DIR):
         return
-    keep = {icon_key(repo) for repo, _ in entries}
-    prefixes = tuple(icon_key(repo) + "__" for repo, _ in entries)
+    keep = {icon_key(m["repo"]) for m in modules}
+    prefixes = tuple(key + "__" for key in keep)
     for old in os.listdir(ICON_DIR):
         stem = os.path.splitext(old)[0]
         if stem not in keep and not stem.startswith(prefixes):
@@ -691,6 +694,7 @@ def build_split(repo, category, info, releases, olds):
 
 def build_repo(repo, category, olds, seen):
     info = get_json(f"{API}/repos/{repo}")
+    MISSING.pop(repo.lower(), None)
     current = info.get("full_name") or repo
     if current != repo:
         print(f"  renamed {repo} -> {current}")
@@ -711,6 +715,11 @@ def build_repo(repo, category, olds, seen):
         return repo, built
     old = olds[0] if len(olds) == 1 and not olds[0].get("split") else None
     return repo, [build_module(repo, category, old, info, releases)]
+
+
+def expired(repo):
+    now = int(time.time())
+    return now - MISSING.setdefault(repo.lower(), now) >= GONE_AFTER
 
 
 def clean(name):
@@ -760,6 +769,8 @@ def read_entries():
     if os.path.isfile(LIST_FILE):
         with open(LIST_FILE, encoding="utf-8") as f:
             for row in json.load(f)["repos"]:
+                if "missing" in row:
+                    MISSING[row["repo"].lower()] = row["missing"]
                 if row["state"]:
                     TAGS[row["repo"].lower()] = row["state"]
                 entries.append((row["repo"], row["category"]))
@@ -802,12 +813,14 @@ def sort_entries(entries):
 def write_entries(entries):
     entries = sort_entries(entries)
     rows = [{"repo": repo, "category": category, "state": TAGS.get(repo.lower(), "")} for repo, category in entries]
+    for row in rows:
+        if row["repo"].lower() in MISSING:
+            row["missing"] = MISSING[row["repo"].lower()]
     with open(LIST_FILE, "w", encoding="utf-8") as f:
         json.dump({"note": LIST_NOTE, "repos": rows}, f, indent=2, ensure_ascii=False)
         f.write("\n")
     with open("repos.txt", "w", encoding="utf-8") as f:
         f.write(HEADER)
-    return entries
 
 
 def add_entries(text):
@@ -1073,9 +1086,7 @@ def main():
     skipped_rows = load_skipped()
     SKIPPED.update((r["repo"], r["sha256"]) for r in skipped_rows)
     start = report_limits()
-    entries = write_entries(read_entries())
-    tags = dict(TAGS)
-    prune_icons(entries)
+    entries = sort_entries(read_entries())
     modules = []
     failed = []
     ok_repos = set()
@@ -1101,9 +1112,11 @@ def main():
             if current != repo:
                 renamed[repo] = current
         except Exception as e:
-            print(f"{position} failed {repo}: {e}")
+            drop = getattr(e, "code", None) in GONE_CODES and expired(repo)
+            print(f"{position} {'removed' if drop else 'failed'} {repo}: {e}")
             failed.append((repo, e))
-            modules.extend(previous_by_repo.get(repo, []))
+            if not drop:
+                modules.extend(previous_by_repo.get(repo, []))
             continue
         modules.extend(built)
         for module in built:
@@ -1111,9 +1124,9 @@ def main():
             status = describe_change(previous.get(key), module)
             print(f"{position} ok {key} {latest(module).get('version', '')} ({status})")
 
-    if renamed or TAGS != tags:
-        entries = write_entries([(renamed.get(repo, repo), category) for repo, category in entries])
-        prune_icons(entries)
+    entries = [(renamed.get(repo, repo), category) for repo, category in entries]
+    write_entries(entries)
+    prune_icons(modules)
     modules.sort(key=lambda m: m["name"].lower())
     write_modules(modules)
     write_tracked(entries, modules, failed)
