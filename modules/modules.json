@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3602,
+      "stars": 3603,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1632,51 +1632,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.28.1",
+          "version": "v1.29",
           "prerelease": false,
-          "versionCode": 102801,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-arm64-v8a-full.zip",
-          "changelog": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.28.1",
-          "size": 61137515,
-          "sha256": "f1958810adb787fee4aae1717cd5d7ef5716e3d05fc4d8c23be9620fa3ba05d0",
-          "timestamp": 1797854454000,
+          "versionCode": 102900,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-arm64-v8a-full.zip",
+          "changelog": "Fixed:\n\n- The update check no longer freezes the WebUI. When the app checks for an update as it opens, that check now runs in the background, so the interface stays responsive instead of blocking until it returns.\n- The update status no longer gets stuck after a check finds nothing to apply. A check on a device that is already current now clears its working state instead of leaving the WebUI showing a lingering progress status.\n\nImproved:\n\n- The update engine never re-applies a build the device already has, so a device on the current version is left untouched instead of being needlessly re-synced.\n\nHardened:\n\n- Full local backups work even on a ROM whose only tar lacks incremental-snapshot support, instead of failing. The incremental snapshot is simply skipped when the tool cannot make one.\n- Decrypted KeyStore vault staging is no longer left behind when a vault restore is superseded or interrupted before the reboot that applies it, so no key material lingers on disk.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.29",
+          "size": 61139338,
+          "sha256": "651cd0e14ed0c2281e953b22a2b5436f105fedf153c9cc6805b67ea1bff05867",
+          "timestamp": 1797975709000,
           "assets": [
             {
-              "name": "VD-Backup-v1.28.1-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-arm64-v8a-full.zip",
-              "size": 61137515,
-              "sha256": "f1958810adb787fee4aae1717cd5d7ef5716e3d05fc4d8c23be9620fa3ba05d0"
+              "name": "VD-Backup-v1.29-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-arm64-v8a-full.zip",
+              "size": 61139338,
+              "sha256": "651cd0e14ed0c2281e953b22a2b5436f105fedf153c9cc6805b67ea1bff05867"
             },
             {
-              "name": "VD-Backup-v1.28.1-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-armeabi-v7a-full.zip",
-              "size": 61874394,
-              "sha256": "18155a1e278ca67d279ee17cedacc4e00479e7a922ef264932f17c19ea341fd0"
+              "name": "VD-Backup-v1.29-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-armeabi-v7a-full.zip",
+              "size": 61872011,
+              "sha256": "37bd930c9d3fb9ba5f51c1056d254c602a4d0283c7d02f36b4e89a493b07f630"
             },
             {
-              "name": "VD-Backup-v1.28.1-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-universal-full.zip",
-              "size": 267101616,
-              "sha256": "cebea1216de06c0c5dc9502722a2b9d3eb6c61292fb53f2786fd4c4b209677af"
+              "name": "VD-Backup-v1.29-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-full.zip",
+              "size": 267104591,
+              "sha256": "5494a944c9cb6dce19a7475a00905ac05a5929e82f5bf3a921aa8ec1bcdaab2e"
             },
             {
-              "name": "VD-Backup-v1.28.1-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-universal-lite.zip",
-              "size": 66835836,
-              "sha256": "4df4ef32e71ad1c39304fc2884800dce84a94b643c9e1d1814e9f0c5073d10ee"
+              "name": "VD-Backup-v1.29-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-lite.zip",
+              "size": 66838805,
+              "sha256": "662dad49190ebf4adb3a4286c41f732e1b44ccaa9373e0fbc9af4dbd26db3e32"
             },
             {
-              "name": "VD-Backup-v1.28.1-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-x86-full.zip",
-              "size": 75026436,
-              "sha256": "926a417eea86c47b0c5754f27a9f963488c91c5b00cbd37df13942c24b74a727"
+              "name": "VD-Backup-v1.29-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-x86-full.zip",
+              "size": 75025527,
+              "sha256": "b2f2443dd61fd921934282577c9fe424acb737c5a579adc4c96006491d890b2e"
             },
             {
-              "name": "VD-Backup-v1.28.1-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.28.1/VD-Backup-v1.28.1-x86_64-full.zip",
-              "size": 72981407,
-              "sha256": "ad4fd0d380646cc73621bc0985afda7fd9ae54bcf3abad92fb86805eb42fab28"
+              "name": "VD-Backup-v1.29-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-x86_64-full.zip",
+              "size": 72981237,
+              "sha256": "3b3745b1a562f279fa68d92c9168d2fd4fbc146fbbc799399fd3d171cc86dd2e"
             }
           ]
         }
