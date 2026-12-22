@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 378,
+      "stars": 379,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11664,
+      "stars": 11665,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
@@ -1970,7 +1970,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2252,
+      "stars": 2253,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
