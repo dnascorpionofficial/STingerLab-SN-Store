@@ -10,22 +10,22 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 |---|---|---|---|
 | ADB Disabler | [Shuos118/ADB-Disabler](https://github.com/Shuos118/ADB-Disabler) | — | ✅ |
 | Advanced Charging Controller (ACC) with WebUI | [Infiniti151/acc-with-webui](https://github.com/Infiniti151/acc-with-webui) | — | ✅ |
-| BCR | [chenxiaolong/BCR](https://github.com/chenxiaolong/BCR) | CallRecorder | ✅ |
+| BCR | [chenxiaolong/BCR](https://github.com/chenxiaolong/BCR) | CallRecorder | ⚠️ |
 | BetterKnownInstalled (BKI) | [Pixel-Props/BetterKnownInstalled](https://github.com/Pixel-Props/BetterKnownInstalled) | — | ✅ |
-| bindhosts | [bindhosts/bindhosts](https://github.com/bindhosts/bindhosts) | Adblocker | ✅ |
+| bindhosts | [bindhosts/bindhosts](https://github.com/bindhosts/bindhosts) | Adblocker | ⚠️ |
 | .BRENE - SUSFS | [rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE) | SuSFS | ✅ |
 | Cofflon | [LyraVoid/Cofflon](https://github.com/LyraVoid/Cofflon) | — | ✅ |
-| ✨ COPG SPOOF ✨ | [AlirezaParsi/COPG](https://github.com/AlirezaParsi/COPG) | Spoofs | ✅ |
+| ✨ COPG SPOOF ✨ | [AlirezaParsi/COPG](https://github.com/AlirezaParsi/COPG) | Spoofs | ⚠️ |
 | COPG-VD | [VD171/COPG-VD](https://github.com/VD171/COPG-VD) | Spoofs | ✅ |
 | CustomMyKeymint | [ITxiao6666/CustomMyKeymint](https://github.com/ITxiao6666/CustomMyKeymint) | Integrity | ✅ |
 | deadhand (panic wipe) | [VD171/deadhand](https://github.com/VD171/deadhand) | Security | ✅ |
 | Device Faker | [Seyud/device_faker](https://github.com/Seyud/device_faker) | Spoofs | ✅ |
-| DirtySepolicy Bypass | [flipphoneguy/DirtySepolicy_Bypass](https://github.com/flipphoneguy/DirtySepolicy_Bypass) | RootHide | ✅ |
-| Duck ToolBox | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
-| Duck ToolBox Lite | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
+| DirtySepolicy Bypass | [flipphoneguy/DirtySepolicy_Bypass](https://github.com/flipphoneguy/DirtySepolicy_Bypass) | RootHide | ⚠️ |
+| Duck ToolBox | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ⚠️ |
+| Duck ToolBox Lite | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ⚠️ |
 | Encore Tweaks | [Rem01Gaming/encore](https://github.com/Rem01Gaming/encore) | Gaming | ✅ |
-| fgetpriority | [aerath-stuff/fgetpriority](https://github.com/aerath-stuff/fgetpriority) | — | ✅ |
-| HMA-OSS Zygisk | [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) | RootHide | ✅ |
+| fgetpriority | [aerath-stuff/fgetpriority](https://github.com/aerath-stuff/fgetpriority) | — | ⚠️ |
+| HMA-OSS Zygisk | [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) | RootHide | ⚠️ |
 | Hybrid Mount | [Hybrid-Mount/meta-hybrid_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) | MetaModule | ✅ |
 | KPatch-Next | [KernelSU-Next/KPatch-Next-Module](https://github.com/KernelSU-Next/KPatch-Next-Module) | — | ✅ |
 | LSPosed | [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) | LSPosed | ✅ |
@@ -50,8 +50,8 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | TEESimulator | [JingMatrix/TEESimulator](https://github.com/JingMatrix/TEESimulator) | Integrity | ✅ |
 | Treat Wheel | [PerformanC/Treat-Wheel-Zygisk](https://github.com/PerformanC/Treat-Wheel-Zygisk) | RootHide | ✅ |
 | Tricky Addon - Update Target List | [KOWX712/Tricky-Addon-Update-Target-List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) | — | ✅ |
-| Tricky Store | [5ec1cff/TrickyStore](https://github.com/5ec1cff/TrickyStore) | Integrity | ✅ |
-| Tricky Store OSS | [beakthoven/TrickyStoreOSS](https://github.com/beakthoven/TrickyStoreOSS) | Integrity | ✅ |
+| Tricky Store | [5ec1cff/TrickyStore](https://github.com/5ec1cff/TrickyStore) | Integrity | ⚠️ |
+| Tricky Store OSS | [beakthoven/TrickyStoreOSS](https://github.com/beakthoven/TrickyStoreOSS) | Integrity | ⚠️ |
 | VD Dropbear | [VD171/VD-dropbear](https://github.com/VD171/VD-dropbear) | SSH | ✅ |
 | VD Google | [VD171/VD-Google](https://github.com/VD171/VD-Google) | Google | ✅ |
 | VDBackup | [VD171/VD-Backup](https://github.com/VD171/VD-Backup) | Backup | ✅ |
@@ -62,5 +62,5 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | YukiZygisk | [Rouyashiki/YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | Zygisk | ✅ |
 | ZNNext | [VeryBaaad/ZNNext](https://github.com/VeryBaaad/ZNNext) | — | ✅ |
 | Zygisk - FuseHide | [XiaoTong6666/FuseHide](https://github.com/XiaoTong6666/FuseHide) | — | ✅ |
-| Zygisk Next | [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) | Zygisk | ✅ |
+| Zygisk Next | [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) | Zygisk | ⚠️ |
 | zygisk-detach | [j-hc/zygisk-detach](https://github.com/j-hc/zygisk-detach) | — | ✅ |
