@@ -59,7 +59,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Vector | [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | LSPosed | ✅ |
 | WiFi Config Tuner | [sms1sis/WiFi-Config-Tuner](https://github.com/sms1sis/WiFi-Config-Tuner) | — | ✅ |
 | YouTube Morphe | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ✅ |
-| YukiZygisk | [Rouyashiki/YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | — | ✅ |
+| YukiZygisk | [Rouyashiki/YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | Zygisk | ✅ |
 | ZNNext | [VeryBaaad/ZNNext](https://github.com/VeryBaaad/ZNNext) | — | ✅ |
 | Zygisk - FuseHide | [XiaoTong6666/FuseHide](https://github.com/XiaoTong6666/FuseHide) | — | ✅ |
 | Zygisk Next | [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) | Zygisk | ✅ |
