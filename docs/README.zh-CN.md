@@ -36,7 +36,7 @@
 ## 停止检查模块
 
 - 在 `repos.txt` 中的链接前加上 `frozen - `，例如 `12. frozen - https://github.com/owner/name | Category`。商店会原样保留该模块，不再向 GitHub 查询它，因此在移除 `frozen` 之前，新版本、星标数和名称变更都不会被获取。尚未收录到商店的模块会先构建一次。
-- GitHub 标记为已归档的仓库会在 `repos.txt` 中自动加上 `archived - ` 并原样保留。只会检查仓库本身，因此如果取消归档，标签会被移除，模块会重新更新。请不要手动添加此标签，它始终以 GitHub 的状态为准。
+- GitHub 标记为已归档的仓库会在 `modules/tracked.json` 中自动加上 `archived - ` 并原样保留，但星标数仍会更新。只会检查仓库本身，因此如果取消归档，标签会被移除，模块会重新更新。请不要手动添加此标签，它始终以 GitHub 的状态为准。
 - 编号会自动添加，所以只写 `frozen - owner/name` 即可。
 
 ## 每个发布包含多个 zip

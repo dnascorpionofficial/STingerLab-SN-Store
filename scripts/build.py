@@ -703,6 +703,7 @@ def build_repo(repo, category, olds, seen):
     elif TAGS.get(repo.lower()) == "archived":
         del TAGS[repo.lower()]
     if info.get("archived") and olds:
+        olds[:] = [{**m, "stars": info.get("stargazers_count", 0)} for m in olds]
         return repo, None
     releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
     built = build_split(repo, category, info, releases, olds)

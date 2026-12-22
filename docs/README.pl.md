@@ -36,7 +36,7 @@ Po scaleniu GitHub Actions automatycznie odbuduje `modules.json` i ikonę. Nie e
 ## Wyłączanie sprawdzania modułu
 
 - Dodaj `frozen - ` przed linkiem w `repos.txt`, na przykład `12. frozen - https://github.com/owner/name | Category`. Sklep zachowuje moduł bez zmian i przestaje o niego pytać GitHub, więc nowe wydania, liczba gwiazdek i zmiany nazw nie są uwzględniane, dopóki nie usuniesz `frozen`. Moduł, którego jeszcze nie ma w sklepie, jest najpierw zbudowany jeden raz.
-- Repozytoria oznaczone przez GitHub jako zarchiwizowane automatycznie dostają `archived - ` w `repos.txt` i są zachowywane bez zmian. Sprawdzane jest tylko samo repozytorium, więc po cofnięciu archiwizacji znacznik znika, a moduł jest znów aktualizowany. Nie dodawaj tego znacznika ręcznie, zawsze odzwierciedla stan z GitHuba.
+- Repozytoria oznaczone przez GitHub jako zarchiwizowane automatycznie dostają `archived - ` w `modules/tracked.json` i są zachowywane bez zmian, z wyjątkiem liczby gwiazdek, która nadal jest aktualizowana. Sprawdzane jest tylko samo repozytorium, więc po cofnięciu archiwizacji znacznik znika, a moduł jest znów aktualizowany. Nie dodawaj tego znacznika ręcznie, zawsze odzwierciedla stan z GitHuba.
 - Numer jest dodawany automatycznie, więc wystarczy `frozen - owner/name`.
 
 ## Wiele plików zip w jednym wydaniu

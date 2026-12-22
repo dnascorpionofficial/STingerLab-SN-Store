@@ -36,7 +36,7 @@ Une fois la pull request fusionnée, GitHub Actions reconstruit automatiquement 
 ## Arrêter la vérification d'un module
 
 - Ajoutez `frozen - ` devant le lien dans `repos.txt`, par exemple `12. frozen - https://github.com/owner/name | Category`. Le store garde le module tel quel et n'interroge plus GitHub à son sujet : les nouvelles versions, le nombre d'étoiles et les changements de nom ne sont pas pris en compte tant que vous ne retirez pas `frozen`. Un module qui n'est pas encore dans le store est d'abord construit une fois.
-- Les dépôts que GitHub marque comme archivés reçoivent automatiquement `archived - ` dans `repos.txt` et sont conservés tels quels. Seul le dépôt lui-même est vérifié : s'il est désarchivé, l'étiquette est retirée et le module est de nouveau mis à jour. N'ajoutez pas cette étiquette à la main, elle suit toujours GitHub.
+- Les dépôts que GitHub marque comme archivés reçoivent automatiquement `archived - ` dans `modules/tracked.json` et sont conservés tels quels, à l'exception du nombre d'étoiles, qui reste à jour. Seul le dépôt lui-même est vérifié : s'il est désarchivé, l'étiquette est retirée et le module est de nouveau mis à jour. N'ajoutez pas cette étiquette à la main, elle suit toujours GitHub.
 - Le numéro est ajouté automatiquement : `frozen - owner/name` suffit.
 
 ## Plusieurs zips par version

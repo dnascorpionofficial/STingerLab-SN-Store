@@ -36,7 +36,7 @@ After it is merged, GitHub Actions rebuilds `modules.json` and the icon automati
 ## Stop checking a module
 
 - Add `frozen - ` before the link under `ADD_REPOS` in `repos.txt`, for example `1. frozen - https://github.com/owner/name | Category`. The store keeps the module as it is and no longer asks GitHub about it, so new releases, star counts and renames are not picked up until you add it again under `ADD_REPOS` without `frozen`. A module that is not in the store yet is built once first.
-- Repositories that GitHub marks as archived get `archived - ` in `modules/tracked.json` automatically and are kept as they are. Only the repository itself is checked, so if it is unarchived the tag is removed and the module is updated again. Do not add this tag by hand, it always follows GitHub.
+- Repositories that GitHub marks as archived get `archived - ` in `modules/tracked.json` automatically and are kept as they are, except for the star count, which stays up to date. Only the repository itself is checked, so if it is unarchived the tag is removed and the module is updated again. Do not add this tag by hand, it always follows GitHub.
 - The number is added automatically, so `frozen - owner/name` is enough.
 
 ## Multiple zips per release
