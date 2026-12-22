@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1189,
+      "stars": 1190,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4758,
+      "stars": 4759,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -808,7 +808,7 @@
       "homepage": "https://github.com/vincentng295/Magic_V2Ray",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 107,
+      "stars": 108,
       "repo": "vincentng295/Magic_V2Ray",
       "webui": false,
       "versions": [
@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 923,
+      "stars": 924,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1383,7 +1383,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2918,
+      "stars": 2919,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6568,
+      "stars": 6569,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13661,
+      "stars": 13662,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11676,
+      "stars": 11677,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
@@ -1970,7 +1970,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2253,
+      "stars": 2254,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
@@ -2004,7 +2004,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 457,
+      "stars": 458,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
