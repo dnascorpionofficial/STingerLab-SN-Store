@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2757,
+      "stars": 2756,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4254,
+      "stars": 4255,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 392,
+      "stars": 393,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11673,
+      "stars": 11674,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
