@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4759,
+      "stars": 4761,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2758,
+      "stars": 2759,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4356,
+      "stars": 4357,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11681,
+      "stars": 11682,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
