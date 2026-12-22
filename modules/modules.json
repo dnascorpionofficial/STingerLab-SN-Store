@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26256,
+      "stars": 26257,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2757,
+      "stars": 2758,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 875,
+      "stars": 876,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1868,7 +1868,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 139,
+      "stars": 140,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
@@ -1936,26 +1936,26 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11678,
+      "stars": 11680,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
         {
-          "version": "1.5.3 (895-52818d9-release)",
+          "version": "1.5.3 (897-3b2ff17-release)",
           "prerelease": true,
-          "versionCode": 895,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-895/Zygisk-Next-1.5.3-895-52818d9-release.zip",
-          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-22 11:48 UTC).\n\n## Build Notes\n\nOpen the action to view status; re-enter within 30 seconds to collect bugreport. / 打开 action 显示工作状态，30 秒内重进可收集 bugreport\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-895-52818d9-release.zip` | 6.81 MiB | `1a09975c26c4e1f425143631411472f6bfd7b3fb6cc095d784985305a7154c2d` |",
-          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-895",
-          "size": 7141712,
-          "sha256": "1a09975c26c4e1f425143631411472f6bfd7b3fb6cc095d784985305a7154c2d",
-          "timestamp": 1797940126000,
+          "versionCode": 897,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-897/Zygisk-Next-1.5.3-897-3b2ff17-release.zip",
+          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-22 13:54 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-897-3b2ff17-release.zip` | 6.82 MiB | `73a22bd84d8f0206263ac11b3bdf4caed84cbc19cc3f8467ce31a45632b2402e` |",
+          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-897",
+          "size": 7146709,
+          "sha256": "73a22bd84d8f0206263ac11b3bdf4caed84cbc19cc3f8467ce31a45632b2402e",
+          "timestamp": 1797947731000,
           "assets": [
             {
-              "name": "Zygisk-Next-1.5.3-895-52818d9-release.zip",
-              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-895/Zygisk-Next-1.5.3-895-52818d9-release.zip",
-              "size": 7141712,
-              "sha256": "1a09975c26c4e1f425143631411472f6bfd7b3fb6cc095d784985305a7154c2d"
+              "name": "Zygisk-Next-1.5.3-897-3b2ff17-release.zip",
+              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-897/Zygisk-Next-1.5.3-897-3b2ff17-release.zip",
+              "size": 7146709,
+              "sha256": "73a22bd84d8f0206263ac11b3bdf4caed84cbc19cc3f8467ce31a45632b2402e"
             }
           ]
         }
