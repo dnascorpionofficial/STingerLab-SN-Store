@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13665,
+      "stars": 13666,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1970,7 +1970,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2254,
+      "stars": 2255,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
