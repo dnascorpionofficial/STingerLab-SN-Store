@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2755,
+      "stars": 2756,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6568,
+      "stars": 6567,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11672,
+      "stars": 11673,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
