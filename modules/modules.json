@@ -259,21 +259,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v6.25-vd",
+          "version": "v6.26-vd",
           "prerelease": false,
-          "versionCode": 602500,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip",
-          "changelog": "- Fix the English label of the build selector, which showed the raw key instead of \"Build\".\n- Fix inconsistent German umlauts across the translations.\n- An unrecognized or \"auto\" language setting now auto-detects the device language instead of falling back to English.\n- The updater config selects (channel, profile, network) now use the same themed dropdown as the rest of the app.\n- The updater no longer offers the non-hardened signature profile, so manifest verification can no longer be weakened by a tap.\n- Internal consistency fixes to the version-spoofing logic.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.25-vd",
-          "size": 919533,
-          "sha256": "37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75",
-          "timestamp": 1797652780000,
+          "versionCode": 602600,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip",
+          "changelog": "- The Settings scale control now shows a live percentage as you drag the slider.\n- The themed dropdowns are fully keyboard-navigable (arrow keys and Enter) with a visible focus style.\n- The Updates tab is more reliable: it no longer stalls while checking for updates, and the in-app updater can reach its feed.\n- Fetch Pixel profile classifies the release, beta, or canary channel by the build itself, not the product name.\n- The About tab lists the full contact chain.\n- Internal robustness and build-tooling fixes.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26-vd",
+          "size": 927290,
+          "sha256": "fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
+          "timestamp": 1798017200000,
           "assets": [
             {
-              "name": "COPG-VD-v6.25-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.25-vd/COPG-VD-v6.25-vd.zip",
-              "size": 919533,
-              "sha256": "37b38c4502cd8c25d3cfbfb73e2d36d24fd323660708cbb4ee03b574f37c0f75"
+              "name": "COPG-VD-v6.26-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip",
+              "size": 927290,
+              "sha256": "fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3"
             }
           ]
         }
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 563,
+      "stars": 564,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1902,7 +1902,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 592,
+      "stars": 593,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11708,
+      "stars": 11710,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
