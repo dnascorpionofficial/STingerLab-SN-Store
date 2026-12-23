@@ -710,7 +710,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26302,
+      "stars": 26303,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1376,7 +1376,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2923,
+      "stars": 2924,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1484,7 +1484,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6569,
+      "stars": 6570,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
