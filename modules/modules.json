@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26284,
+      "stars": 26285,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 682,
+      "stars": 683,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
