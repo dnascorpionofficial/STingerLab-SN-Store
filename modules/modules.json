@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1205,
+      "stars": 1206,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -1967,21 +1967,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "7.9.5",
+          "version": "7.9.6",
           "prerelease": false,
-          "versionCode": 795,
-          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.5/COPG-v7.9.5.zip",
-          "changelog": "## COPG v7.9.5\n\n*Record the sound of apps that block it, a stealth GPU mode with a lower ban risk, spoof templates you can apply to any app, a CPU and GPU spoof for apps that skip the normal checks, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*\n\n### New\n*   **Record Internal Audio** (global, FREE). Lets a screen recorder capture the sound of apps that normally block it, like Discord, AI voice chats and Spotify. Normal phone calls are not covered. To record your own voice at the same time, also turn on Concurrent Mic. On some phones it adds about 20-40 ms of playback delay in voice apps and can change the call volume while it is on; it all goes back when you turn it off. In Settings, no reboot.\n*   **Stealth GPU mode.** GPU Spoof now has two modes. **Stealth** changes the GPU name the app sees and is made for a lower ban risk. It works on phones with a Qualcomm Adreno GPU, with plain Adreno names like Adreno 830, and is the default there. **Full** is the old mode with every GPU value; it can be detected and keeps its warning. Stealth lowers the ban risk, it does not remove it. PRO.\n*   **/sys CPU + GPU** (`sysfs`). For apps that still show your real CPU or GPU with the spoofs on. It follows your CPU and GPU spoofs, so turn those on too. PRO, behind the \"use at your own risk\" warning.\n*   **Spoof templates.** Save an app's spoof settings under a name, then long-press apps in the Library and apply the template to all of them. Pinned IDs are not saved, so each app still gets its own. Templates survive updates.\n*   **More chip details in device profiles.** The Advanced group has more chip fields, so fewer apps see your real chip. They apply to apps with COW Prop Spoof or getprop Consistency on.\n\n### Per-app proxy\n*   **HTTP and SOCKS4 proxies resolve names again.** These proxy types cannot carry normal DNS traffic, so lookups failed while one was in use. This is fixed. Your proxy must allow port 53; if sites still do not open, use SOCKS5.\n*   **Any username and password works.** A login with a space, a quote or a backslash was cut short or stopped the proxy from starting, and a username without a password was sent wrong. If you already have a proxy like that, open it and save it once after updating.\n*   **Works on phones with an old kernel.** On a Linux 3.18 kernel, for example the Pixel 1 on Android 10, the proxy never started and apps kept using the real connection.\n*   **No real-IP leak while the proxy restarts.** If the proxy engine crashed, apps could go out on your real connection until it was back. They now wait for the proxy.\n\n### Fixes\n*   **DRM spoof.** A Widevine read that fails on your phone now still fails, instead of returning a made-up value, and the fake ID is more consistent.\n*   **Add SIM works on Android 14 and newer.** Apps that refuse to open without a SIM card could still see the slot as empty. They now see a ready SIM.\n*   **MAC and Boot ID spoofs** could break apps that create temporary files. Fixed.\n*   **Keep Overlay Windows** could turn itself off when you changed another global option. Fixed.\n*   **Edit together** now says clearly that it replaces the spoof settings of every selected app.\n\n### WebUI\n*   **Much faster start.** Opening the WebUI now runs 12 root commands instead of 117, and slow checks run in the background, so older phones no longer freeze.\n*   **Every option explains itself.** Global options on the Device tab have a (!) that says what they do and whether they need a reboot.\n*   **New COPG icon**, and the selection bar no longer runs off narrow screens.\n\n### Under the hood\n*   Early support for Android 18 Beta 2.\n*   Bug reports now include the audio and DRM system files needed to fix ROM-specific problems.\n\n---\n---\n**Build Date**: 2026-12-23 12:09:39 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)",
-          "changelogUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.5",
-          "size": 12398456,
-          "sha256": "fbe2709727b2b3ac75dd24749cf7750932ebf4e2b3316975212f15b03073e2e9",
-          "timestamp": 1798027783000,
+          "versionCode": 796,
+          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip",
+          "changelog": "## COPG v7.9.6\n\n*Important update if you are on v7.9.5: many options did nothing in that version. This one fixes them, makes proxies entered by name work, and lets apps see your spoofed phone's name.*\n\n### Fixes\n*   **Options that did nothing in v7.9.5 work again.** This affected most System-Server Spoofs and several per-app options, for example screenshot unlock, Keep Overlay Windows, CorePatch and the in-app VPN hide. Device profiles, props, CPU and GPU were not affected. Reboot once after updating.\n*   **Per-app proxy: a proxy entered by name works.** Before, only a proxy entered as an IP address could connect on many phones.\n*   **Tweaks** (Do Not Disturb, auto-brightness, keep screen on, stop logging). Saving in the WebUI could crash the service behind them, and it now uses less power.\n*   **Uninstalling COPG** puts your own brightness, screen timeout, Do Not Disturb and DPI back first.\n*   **Canvas fingerprint.** A randomized seed was ignored. If you already have one, open that app and save it once after updating.\n\n### New\n*   **Phone name.** Apps on a device profile now see that phone's name instead of yours, both the device name and the Bluetooth name. The Bluetooth name needs System-Server Spoofs on. Apps on the Random profile still see your real Bluetooth name. FREE.\n*   **Spoof templates can keep exact IDs.** When you save a template you can now keep that app's IDs, instead of each app getting its own. Apps that share IDs can be linked to each other.\n\n---\n---\n**Build Date**: 2026-12-23 21:17:24 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)",
+          "changelogUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.6",
+          "size": 12389592,
+          "sha256": "8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
+          "timestamp": 1798060647000,
           "assets": [
             {
-              "name": "COPG-v7.9.5.zip",
-              "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.5/COPG-v7.9.5.zip",
-              "size": 12398456,
-              "sha256": "fbe2709727b2b3ac75dd24749cf7750932ebf4e2b3316975212f15b03073e2e9"
+              "name": "COPG-v7.9.6.zip",
+              "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip",
+              "size": 12389592,
+              "sha256": "8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd"
             }
           ]
         }
