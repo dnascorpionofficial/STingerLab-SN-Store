@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4765,
+      "stars": 4766,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1990,
+      "stars": 1991,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26276,
+      "stars": 26277,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1696,21 +1696,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.11",
+          "version": "v1.12",
           "prerelease": false,
-          "versionCode": 101100,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.11/VD-Installer-v1.11-universal.zip",
-          "changelog": "- The WebUI follows the device language again. It was falling back to English on non-English devices because the saved automatic-language setting was never resolved to a detected language.\n- The mount-collision prompt now shows which tool already mounted the app, instead of a literal placeholder.\n- Hardened the backend against malformed or crafted APKs and path-unsafe input: the binary-manifest reader is bounded against a corrupt string table, a package name read from an APK is validated before it is used in a file path, and the system-app delete rejects path-traversal names.\n- Installing an app as a system app now releases its mount lock promptly and clears a leftover store install-source, so a mounted system app never looks store-installed.\n- The pre-A12 ABX fallback is required at build time, a failed fetch now fails the build instead of shipping a partial module.\n- The Theme and Target user selectors use a custom dropdown that follows the theme and matches the rest of the fleet WebUI.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.11",
-          "size": 4159866,
-          "sha256": "3534350becb8ca640130e33bf646a0e81d624570c296cb44283834594b459b28",
-          "timestamp": 1797617688000,
+          "versionCode": 101200,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip",
+          "changelog": "- The Theme and Target user selectors now render as the themed dropdown instead of falling back to the plain native control.\n- The Theme and Target user dropdowns are now fully keyboard-navigable and screen-reader friendly (ARIA listbox, arrow keys, typeahead, Escape).\n- The self-updater no longer re-applies the current version over an already up-to-date install, so a redundant check never re-hashes or rewrites the live module tree.\n- The self-updater no longer stalls while comparing a large update journal.\n- Opening the Updates panel no longer blocks the WebUI while an automatic check runs, the check now runs in the background and the panel stays responsive.\n- Changing the theme or the interface scale no longer rewrites the saved install options.\n- Further hardened the backend against a crafted APK manifest on the update path.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.12",
+          "size": 4165333,
+          "sha256": "7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f",
+          "timestamp": 1798010487000,
           "assets": [
             {
-              "name": "VD-Installer-v1.11-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.11/VD-Installer-v1.11-universal.zip",
-              "size": 4159866,
-              "sha256": "3534350becb8ca640130e33bf646a0e81d624570c296cb44283834594b459b28"
+              "name": "VD-Installer-v1.12-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip",
+              "size": 4165333,
+              "sha256": "7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f"
             }
           ]
         }
