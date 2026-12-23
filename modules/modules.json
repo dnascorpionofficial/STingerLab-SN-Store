@@ -883,7 +883,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2759,
+      "stars": 2758,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4257,
+      "stars": 4258,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2874,
+      "stars": 2875,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13673,
+      "stars": 13674,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11706,
+      "stars": 11708,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
