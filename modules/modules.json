@@ -254,26 +254,26 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 212,
+      "stars": 211,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
         {
-          "version": "v6.26-vd",
+          "version": "v6.26.1-vd",
           "prerelease": false,
-          "versionCode": 602600,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip",
-          "changelog": "- The Settings scale control now shows a live percentage as you drag the slider.\n- The themed dropdowns are fully keyboard-navigable (arrow keys and Enter) with a visible focus style.\n- The Updates tab is more reliable: it no longer stalls while checking for updates, and the in-app updater can reach its feed.\n- Fetch Pixel profile classifies the release, beta, or canary channel by the build itself, not the product name.\n- The About tab lists the full contact chain.\n- Internal robustness and build-tooling fixes.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26-vd",
-          "size": 927290,
-          "sha256": "fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3",
-          "timestamp": 1798017200000,
+          "versionCode": 602601,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip",
+          "changelog": "- Packaging: the signed update baseline now matches the shipped build, so a fresh install no longer performs a one-time redundant self-update.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26.1-vd",
+          "size": 927299,
+          "sha256": "e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
+          "timestamp": 1798018288000,
           "assets": [
             {
-              "name": "COPG-VD-v6.26-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26-vd/COPG-VD-v6.26-vd.zip",
-              "size": 927290,
-              "sha256": "fec66fc7fbd8e2f1244479b888d7f813244e1949ac6dfc0e58775f7865f4e6b3"
+              "name": "COPG-VD-v6.26.1-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip",
+              "size": 927299,
+              "sha256": "e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27"
             }
           ]
         }
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26279,
+      "stars": 26280,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 928,
+      "stars": 927,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1691,7 +1691,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 55,
+      "stars": 56,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11710,
+      "stars": 11711,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
