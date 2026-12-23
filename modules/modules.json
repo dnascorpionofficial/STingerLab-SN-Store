@@ -710,7 +710,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26298,
+      "stars": 26299,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1234,7 +1234,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4258,
+      "stars": 4259,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1416,7 +1416,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 394,
+      "stars": 395,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -1894,7 +1894,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11719,
+      "stars": 11721,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
