@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 926,
+      "stars": 927,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11690,
+      "stars": 11689,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
