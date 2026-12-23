@@ -1,6 +1,6 @@
 # STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
-**54 repos** · **56 modules**
+**54 repos** · **55 modules**
 
 Auto-generated, don't edit. Add or remove in `repos.txt`.
 
@@ -25,6 +25,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Duck ToolBox Lite | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
 | Encore Tweaks | [Rem01Gaming/encore](https://github.com/Rem01Gaming/encore) | Gaming | ✅ |
 | fgetpriority | [aerath-stuff/fgetpriority](https://github.com/aerath-stuff/fgetpriority) | — | ✅ |
+| GooglePhotos DeVanced | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ✅ |
 | HMA-OSS Zygisk | [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) | RootHide | ✅ |
 | Hybrid Mount | [Hybrid-Mount/meta-hybrid_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) | MetaModule | ✅ |
 | KPatch-Next | [KernelSU-Next/KPatch-Next-Module](https://github.com/KernelSU-Next/KPatch-Next-Module) | — | ✅ |
@@ -32,7 +33,6 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | LSPosed - Irena X | [silvzr/LSP-IrenaX](https://github.com/silvzr/LSP-IrenaX) | LSPosed | ✅ |
 | Magic Mount-rs | [Tools-cx-app/meta-magic_mount-rs](https://github.com/Tools-cx-app/meta-magic_mount-rs) | MetaModule | ✅ |
 | Magic V2Ray | [vincentng295/Magic_V2Ray](https://github.com/vincentng295/Magic_V2Ray) | — | ✅ |
-| Music Morphe | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ✅ |
 | NeoZygisk | [JingMatrix/NeoZygisk](https://github.com/JingMatrix/NeoZygisk) | Zygisk | ✅ |
 | NoMount | [maxsteeel/nomount](https://github.com/maxsteeel/nomount) | MetaModule | ✅ |
 | NoShot Zygisk | [LyraVoid/NoShot](https://github.com/LyraVoid/NoShot) | — | ✅ |
@@ -58,7 +58,6 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | VDInstaller | [VD171/VD-Installer](https://github.com/VD171/VD-Installer) | Installer | ✅ |
 | Vector | [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | LSPosed | ✅ |
 | WiFi Config Tuner | [sms1sis/WiFi-Config-Tuner](https://github.com/sms1sis/WiFi-Config-Tuner) | — | ✅ |
-| YouTube Morphe | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ✅ |
 | YukiZygisk | [Rouyashiki/YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | Zygisk | ✅ |
 | ZNNext | [VeryBaaad/ZNNext](https://github.com/VeryBaaad/ZNNext) | — | ✅ |
 | Zygisk - FuseHide | [XiaoTong6666/FuseHide](https://github.com/XiaoTong6666/FuseHide) | — | ✅ |
