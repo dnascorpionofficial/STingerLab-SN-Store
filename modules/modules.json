@@ -356,7 +356,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 971,
+      "stars": 972,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -1725,7 +1725,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13668,
+      "stars": 13669,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
