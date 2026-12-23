@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1196,
+      "stars": 1197,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4762,
+      "stars": 4761,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26274,
+      "stars": 26273,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 876,
+      "stars": 877,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1133,7 +1133,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4823,
+      "stars": 4822,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2873,
+      "stars": 2872,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1383,7 +1383,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2921,
+      "stars": 2919,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3603,
+      "stars": 3602,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6570,
+      "stars": 6569,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
