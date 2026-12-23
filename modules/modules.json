@@ -676,7 +676,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26280,
+      "stars": 26281,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4361,
+      "stars": 4362,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1383,7 +1383,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2921,
+      "stars": 2920,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1936,7 +1936,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11711,
+      "stars": 11712,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
