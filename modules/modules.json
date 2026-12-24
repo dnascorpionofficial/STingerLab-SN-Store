@@ -602,7 +602,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4794,
+      "stars": 4796,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4365,
+      "stars": 4366,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1240,7 +1240,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4261,
+      "stars": 4262,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1456,7 +1456,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3603,
+      "stars": 3604,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
