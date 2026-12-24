@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26315,
+      "stars": 26316,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1626,7 +1626,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 142,
+      "stars": 143,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11735,
+      "stars": 11736,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
