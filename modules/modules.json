@@ -647,21 +647,27 @@
       "webui": true,
       "versions": [
         {
-          "version": "6.2.6",
+          "version": "6.3.0",
           "prerelease": false,
-          "versionCode": 602006999,
-          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
-          "changelog": "## v6.2.6\n\n\n\n### <!-- 1 --> Features\n\n- `vfs` Support NoMount v23 and per-rule UID exclusions Refs #514\n\n- `magic-mount` Support upstream boot-time Lua hooks\n\n\n\n### <!-- 2 --> Fixes\n\n- `lkm` Sync Mountify ext4 modules and support Android 17\n\n- `overlayfs` Restore native child mounts on overlay failure\n\n\n\n### <!-- 5 --> Miscellaneous\n\n- Remove upstream Magic Mount custom mount hooks",
-          "changelogUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/tag/v6.2.6",
-          "size": 5453903,
-          "sha256": "c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172",
-          "timestamp": 1794656373000,
+          "versionCode": 603000999,
+          "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.3.0/Hybrid-Mount-6.3.0-2209.zip",
+          "changelog": "## v6.3.0\n\n\n\n### <!-- 1 --> Features\n\n- `vfs` Port upstream kernel fixes and add Android 17 LKM target\n\n- `webui` Add a Wear OS layout and improve module scan feedback\n\n- `wear` Publish dedicated ARM Wear package alongside normal releases\n\n- `wear` Include x86_64 in build and installation\n\n- `mount` Add Lua 5.5.1 custom mount hooks Load scripts from /data/adb/hybrid-mount/lua/ at boot. API 1 lets before() and after() queue bind_mount, overlay_mount and vfs_mount requests around the regular module mounts. Let API 2 scripts skip modules, block or remove paths, replace sources and use change_mount(path, mode) to route a module file or subtree to VFS, OverlayFS or Magic Mount. Save these edits in the boot ledger so VFS hot load and reload apply the same path rules. Thanks to the meta-magic_mount-rs contributors for the versioned Lua script headers and boot callbacks that inspired this implementation. https://github.com/Tools-cx-app/meta-magic_mount-rs/commit/f01a8a9dafc8cea3c9af38edaac51fa993cea629\n\n- `vfs` Support NoMount 24 and sync VFS fixes through 06873ee3 Negotiate multi-page batches with a read-only probe. Preserve the hm1 ABI while correcting directory iteration, proxy sizes and rule materialization. Refresh all eight arm64 modules and their digests.\n\n\n\n### <!-- 2 --> Fixes\n\n- `xtask` Avoid string allocations in ZIP assertions\n\n- `vfs` Harden rule registration, runtime status and prebuilt packaging Defer xattr table reclamation, reject virtual backing sources and rebuild all eight GKI targets. Verify shipped modules before packaging, correct hot-operation eligibility and stale module state, and streamline the project documentation.\n\n- `ci` Run Cargo dependency audit without Checks API\n\n- `webui` Detect Wear devices through Android shell\n\n- `deps` Remove vulnerable minimatch from WebUI tooling\n\n- `deps` Update url to address RUSTSEC-2026-0592\n\n- `module` Use getevent -qlc 1 for volume key detection (#529) This PR fixes an issue where volume key selection during fresh installation does not respond on Android 9 and earlier, causing the setup prompt to always time out and fall back to the default OverlayFS mode. On Android 9 and below, `getevent` buffers its stdout when redirected to a pipe, so terminating `getevent -l` via `timeout` drops pending key events before the script can capture them. Updating the call to `getevent -qlc 1` allows `getevent` to exit cleanly and flush its output immediately upon receiving an event, enabling the existing polling loop to reliably detect volume key presses across Android versions. Tested and verified working on Android 8.1.\n\n\n[Full release notes](https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/tag/v6.3.0)",
+          "changelogUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/tag/v6.3.0",
+          "size": 6750144,
+          "sha256": "44273b05dc8ee4cbc09e5722f300141778edc95d74412b139f0c742892c57367",
+          "timestamp": 1798069876000,
           "assets": [
             {
-              "name": "Hybrid-Mount-6.2.6-2168.zip",
-              "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.2.6/Hybrid-Mount-6.2.6-2168.zip",
-              "size": 5453903,
-              "sha256": "c2c91d098bf8f502ba9429b41dbb8b93e1e3685452d78fda204f837e2b2a7172"
+              "name": "Hybrid-Mount-6.3.0-2209.zip",
+              "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.3.0/Hybrid-Mount-6.3.0-2209.zip",
+              "size": 6750144,
+              "sha256": "44273b05dc8ee4cbc09e5722f300141778edc95d74412b139f0c742892c57367"
+            },
+            {
+              "name": "Hybrid-Mount_Wear-6.3.0-2209.zip",
+              "zipUrl": "https://github.com/Hybrid-Mount/meta-hybrid_mount/releases/download/v6.3.0/Hybrid-Mount_Wear-6.3.0-2209.zip",
+              "size": 5200315,
+              "sha256": "9c02deb86fdfb0bbb603a03e00ddbd1e9bc34f46ebc6797146116b3856067ceb"
             }
           ]
         }
@@ -1160,7 +1166,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 527,
+      "stars": 528,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
