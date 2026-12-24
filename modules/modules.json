@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1213,
+      "stars": 1214,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -602,7 +602,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4796,
+      "stars": 4798,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26322,
+      "stars": 26324,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 616,
+      "stars": 617,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
