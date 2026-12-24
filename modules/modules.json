@@ -568,7 +568,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7804,
+      "stars": 7805,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26313,
+      "stars": 26314,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -922,7 +922,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 881,
+      "stars": 882,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
