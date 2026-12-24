@@ -602,7 +602,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4784,
+      "stars": 4785,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26310,
+      "stars": 26311,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -922,7 +922,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 880,
+      "stars": 881,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11730,
+      "stars": 11731,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
