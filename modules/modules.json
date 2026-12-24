@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26333,
+      "stars": 26334,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1200,7 +1200,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 529,
+      "stars": 528,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
