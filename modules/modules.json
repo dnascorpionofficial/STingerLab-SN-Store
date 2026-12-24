@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3009,
+      "stars": 3011,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7805,
+      "stars": 7806,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26316,
+      "stars": 26317,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 932,
+      "stars": 933,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1200,7 +1200,7 @@
       "homepage": "https://github.com/ThePedroo/ReLSPosed",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 908,
+      "stars": 909,
       "repo": "ThePedroo/ReLSPosed",
       "webui": false,
       "versions": [
