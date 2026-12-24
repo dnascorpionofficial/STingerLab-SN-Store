@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4824,
+      "stars": 4825,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1456,7 +1456,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3604,
+      "stars": 3603,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1490,7 +1490,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6571,
+      "stars": 6572,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1798,7 +1798,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 230,
+      "stars": 231,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11732,
+      "stars": 11733,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
