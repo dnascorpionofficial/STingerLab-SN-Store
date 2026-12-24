@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26331,
+      "stars": 26332,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1274,7 +1274,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4262,
+      "stars": 4263,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1348,7 +1348,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2879,
+      "stars": 2880,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
