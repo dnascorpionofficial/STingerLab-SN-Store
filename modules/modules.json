@@ -602,7 +602,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4788,
+      "stars": 4789,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -882,7 +882,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2760,
+      "stars": 2761,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 614,
+      "stars": 615,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1968,7 +1968,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 459,
+      "stars": 458,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
