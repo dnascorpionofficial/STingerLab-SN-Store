@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4366,
+      "stars": 4367,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1626,7 +1626,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 144,
+      "stars": 145,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1798,7 +1798,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 232,
+      "stars": 233,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
