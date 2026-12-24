@@ -1,6 +1,6 @@
 # STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
-**54 repos** · **55 modules**
+**55 repos** · **56 modules**
 
 Auto-generated, don't edit. Add or remove in `repos.txt`.
 
@@ -10,6 +10,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 |---|---|---|---|
 | ADB Disabler | [Shuos118/ADB-Disabler](https://github.com/Shuos118/ADB-Disabler) | — | ✅ |
 | Advanced Charging Controller (ACC) with WebUI | [Infiniti151/acc-with-webui](https://github.com/Infiniti151/acc-with-webui) | — | ✅ |
+| AK3-Sync | [fatalcoder524/AK3-Sync](https://github.com/fatalcoder524/AK3-Sync) | — | ✅ |
 | BCR | [chenxiaolong/BCR](https://github.com/chenxiaolong/BCR) | CallRecorder | ✅ |
 | BetterKnownInstalled (BKI) | [Pixel-Props/BetterKnownInstalled](https://github.com/Pixel-Props/BetterKnownInstalled) | — | ✅ |
 | bindhosts | [bindhosts/bindhosts](https://github.com/bindhosts/bindhosts) | Adblocker | ✅ |

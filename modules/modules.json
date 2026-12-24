@@ -104,6 +104,40 @@
       ]
     },
     {
+      "id": "ak3-sync",
+      "name": "AK3-Sync",
+      "author": "fatalcoder524",
+      "description": "Sync AnyKernel3 builds straight from GitHub Releases and Actions CI to your boot slot. Browse, cache, download and install AK3 zips, manager APKs and modules from a KernelSU WebUI.",
+      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/fatalcoder524__AK3-Sync.png",
+      "homepage": "https://github.com/fatalcoder524/AK3-Sync",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 3,
+      "repo": "fatalcoder524/AK3-Sync",
+      "webui": true,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "versionCode": 2,
+          "zipUrl": "https://github.com/fatalcoder524/AK3-Sync/releases/download/v1.0.0/AK3-Sync-v1.0.0-2.zip",
+          "changelog": "# AK3-Sync v1.0.0\n\n## Browse\n- Releases browser: search by tag or commit, filter stable vs pre-release, pagination\n- CI browser: workflow runs per branch, search by commit / `#run` / workflow name\n- Per-run artifact list with an artifact filter, \"has files\" and \"building\" states\n\n## Repositories\n- Follow any number of repositories — `owner/repo` or a pasted GitHub URL\n- Per-repository filename filters for AK3 zips, manager APKs and modules\n- Private repositories, fetched with your own GitHub API key\n\n## Keys & privacy\n- API key kept out of `config.json`, stored encrypted in `secrets/github_token` (owner-only)\n- Session-only option: the key is never written to disk\n- The app tells you when a key is missing instead of failing silently\n\n## Flash & install\n- Install an AK3 zip straight to `slot_a` / `slot_b` — the slot is resolved from the device **and** the zip's `anykernel.sh`\n- Single-slot devices written to the unsuffixed partition, `SLOT_SELECT` rewrite when the zip hardcodes a slot\n- CAUTION confirm, live flash log by stage, change-active-slot and reboot actions\n- Manager APKs and modules install too — every entry marked Installed / Failed / Not installed yet\n\n## Speed & storage\n- Shell and UI paint before the cache is read — no false \"empty\" flash, no language flash\n- One cache file per repository, compressed once it passes 1 MiB\n- Storage backends: KernelSU `io`, OPFS, `localStorage` — auto-selected with a visible fallback\n- Downloads through shell `curl` with sha256 verification when GitHub reports one\n\n## Phone-friendly\n- 15 languages, including every error message\n- Fixed 412px layout built for a KernelSU WebView, AMOLED black option\n- All assets local — no CDN, no remote fonts\n- Links leave the WebView and open in your browser\n\n## Build & release\n- Every branch and pull request builds; CI publishes artifacts only, never a release\n- `versionCode` comes from the commit count at build time; the release repacks the artifact and never commits back\n- Published releases update `update.json` + `CHANGELOG.md` on a `manifest` branch",
+          "changelogUrl": "https://github.com/fatalcoder524/AK3-Sync/releases/tag/v1.0.0",
+          "size": 619880,
+          "sha256": "94e49b277f2fd2052c3e5425ad1fe72c4343d6f5d138ce2ffedc3ef2800a66ee",
+          "timestamp": 1798121173000,
+          "assets": [
+            {
+              "name": "AK3-Sync-v1.0.0-2.zip",
+              "zipUrl": "https://github.com/fatalcoder524/AK3-Sync/releases/download/v1.0.0/AK3-Sync-v1.0.0-2.zip",
+              "size": 619880,
+              "sha256": "94e49b277f2fd2052c3e5425ad1fe72c4343d6f5d138ce2ffedc3ef2800a66ee"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "com.chiller3.bcr",
       "name": "BCR",
       "author": "chenxiaolong",
