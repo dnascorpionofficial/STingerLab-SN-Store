@@ -78,7 +78,7 @@
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 28,
+      "stars": 29,
       "repo": "Infiniti151/acc-with-webui",
       "webui": false,
       "versions": [
@@ -356,7 +356,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 972,
+      "stars": 973,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26317,
+      "stars": 26318,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1422,7 +1422,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 395,
+      "stars": 396,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -1626,7 +1626,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 143,
+      "stars": 144,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1724,7 +1724,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13680,
+      "stars": 13681,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11736,
+      "stars": 11737,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
