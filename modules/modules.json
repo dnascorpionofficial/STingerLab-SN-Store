@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4363,
+      "stars": 4364,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 528,
+      "stars": 529,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1280,7 +1280,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 562,
+      "stars": 563,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
