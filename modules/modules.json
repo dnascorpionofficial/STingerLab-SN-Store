@@ -602,7 +602,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4787,
+      "stars": 4788,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26314,
+      "stars": 26315,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -922,7 +922,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 882,
+      "stars": 883,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 613,
+      "stars": 614,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1724,7 +1724,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13679,
+      "stars": 13680,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11734,
+      "stars": 11735,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
