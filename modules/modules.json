@@ -430,7 +430,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 566,
+      "stars": 565,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -465,7 +465,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 566,
+      "stars": 565,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26319,
+      "stars": 26320,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -922,7 +922,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 883,
+      "stars": 884,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4825,
+      "stars": 4826,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1314,7 +1314,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2878,
+      "stars": 2879,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11738,
+      "stars": 11739,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
