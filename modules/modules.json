@@ -602,7 +602,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4783,
+      "stars": 4784,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -716,7 +716,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26306,
+      "stars": 26308,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 930,
+      "stars": 931,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11728,
+      "stars": 11729,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
