@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26334,
+      "stars": 26335,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1934,7 +1934,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11750,
+      "stars": 11751,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
