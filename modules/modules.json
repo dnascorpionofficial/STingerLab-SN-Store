@@ -78,7 +78,7 @@
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 29,
+      "stars": 30,
       "repo": "Infiniti151/acc-with-webui",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26339,
+      "stars": 26340,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2762,
+      "stars": 2763,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1934,7 +1934,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11751,
+      "stars": 11752,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
