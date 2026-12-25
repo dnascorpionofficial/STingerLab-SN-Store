@@ -637,7 +637,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4819,
+      "stars": 4821,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -677,7 +677,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2003,
+      "stars": 2004,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -958,7 +958,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2765,
+      "stars": 2766,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1356,7 +1356,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 567,
+      "stars": 568,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13694,
+      "stars": 13696,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -2011,7 +2011,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11774,
+      "stars": 11775,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
