@@ -112,7 +112,7 @@
       "homepage": "https://github.com/fatalcoder524/AK3-Sync",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7,
+      "stars": 8,
       "repo": "fatalcoder524/AK3-Sync",
       "webui": true,
       "versions": [
@@ -146,7 +146,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3012,
+      "stars": 3013,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26364,
+      "stars": 26365,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1758,7 +1758,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13691,
+      "stars": 13692,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
