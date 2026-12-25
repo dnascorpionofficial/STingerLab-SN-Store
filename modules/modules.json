@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1218,
+      "stars": 1219,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26354,
+      "stars": 26355,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1997,7 +1997,7 @@
       "id": "COPG",
       "name": "✨ COPG SPOOF ✨",
       "author": "AlirezaParsi",
-      "description": "Spoof your device for games/apps to unlock new features. Website: https://vendors.copg.my",
+      "description": "Advanced Android Customization & Spoofing. Website: https://vendors.copg.my",
       "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/AlirezaParsi__COPG.png",
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
@@ -2007,21 +2007,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "7.9.6",
+          "version": "7.9.7",
           "prerelease": false,
-          "versionCode": 796,
-          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip",
-          "changelog": "## COPG v7.9.6\n\n*Important update if you are on v7.9.5: many options did nothing in that version. This one fixes them, makes proxies entered by name work, and lets apps see your spoofed phone's name.*\n\n### Fixes\n*   **Options that did nothing in v7.9.5 work again.** This affected most System-Server Spoofs and several per-app options, for example screenshot unlock, Keep Overlay Windows, CorePatch and the in-app VPN hide. Device profiles, props, CPU and GPU were not affected. Reboot once after updating.\n*   **Per-app proxy: a proxy entered by name works.** Before, only a proxy entered as an IP address could connect on many phones.\n*   **Tweaks** (Do Not Disturb, auto-brightness, keep screen on, stop logging). Saving in the WebUI could crash the service behind them, and it now uses less power.\n*   **Uninstalling COPG** puts your own brightness, screen timeout, Do Not Disturb and DPI back first.\n*   **Canvas fingerprint.** A randomized seed was ignored. If you already have one, open that app and save it once after updating.\n\n### New\n*   **Phone name.** Apps on a device profile now see that phone's name instead of yours, both the device name and the Bluetooth name. The Bluetooth name needs System-Server Spoofs on. Apps on the Random profile still see your real Bluetooth name. FREE.\n*   **Spoof templates can keep exact IDs.** When you save a template you can now keep that app's IDs, instead of each app getting its own. Apps that share IDs can be linked to each other.\n\n---\n---\n**Build Date**: 2026-12-23 21:17:24 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)",
-          "changelogUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.6",
-          "size": 12389592,
-          "sha256": "8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd",
-          "timestamp": 1798060647000,
+          "versionCode": 797,
+          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.7/COPG-v7.9.7.zip",
+          "changelog": "## COPG v7.9.7\n\n*The install window now tells you what you are really installing, modded apps stay after a reboot, and phones that got stuck at boot with COPG start again.*\n\n### New\n*   **Installer Details** (global, FREE). When you install, update or uninstall an app, the system window now shows the package name, the old and new version, if it is an upgrade, a downgrade or a reinstall, if the signature matches the installed app, which app started the install, SDK versions, size, file path and user. Green is good, red is a warning. Tap the option to choose which lines you want. Works with the standard Android installer, and with the China versions of HyperOS and ColorOS when you install or update. Other installers may show nothing. No reboot needed. Thanks to InstallerPlus for the idea.\n*   **File Dates.** Some apps recognise your phone by the dates of its system files, even after you clear their data or reinstall them. This gives the app different dates. PRO, behind the \"use at your own risk\" warning.\n*   **New banner.**\n\n### Fixes\n*   **Install Patches: modded apps stay after a reboot.** Before, Android could delete them at the next start. With Allow downgrade on, an older version of a system app, for example your launcher, stays too.\n*   **Phone stuck at boot.** On ROMs with broken DRM, often ports, the phone could hang while starting after COPG was installed.\n*   **Per-app proxy and v2rayNG.** Saving something in COPG could cut a running v2rayNG tunnel in TPROXY mode.\n*   **PRO license.** If your phone's date was once far in the future, a valid license could stay expired.\n\n---\n---\n**Build Date**: 2026-12-25 12:08:13 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)",
+          "changelogUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.9.7",
+          "size": 12133128,
+          "sha256": "7b2268ac3d4021186eb449ce7c42810186207141586db5858f1a207b58bc980c",
+          "timestamp": 1798200507000,
           "assets": [
             {
-              "name": "COPG-v7.9.6.zip",
-              "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.6/COPG-v7.9.6.zip",
-              "size": 12389592,
-              "sha256": "8da08d541d4f539c0d8c063ea05efddb2c2b4d8933ef33f449632da3cf2f41cd"
+              "name": "COPG-v7.9.7.zip",
+              "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.9.7/COPG-v7.9.7.zip",
+              "size": 12133128,
+              "sha256": "7b2268ac3d4021186eb449ce7c42810186207141586db5858f1a207b58bc980c"
             }
           ]
         }
