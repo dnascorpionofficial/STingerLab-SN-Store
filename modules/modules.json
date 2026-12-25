@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7807,
+      "stars": 7808,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2763,
+      "stars": 2764,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 617,
+      "stars": 618,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
