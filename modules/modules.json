@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26357,
+      "stars": 26358,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 617,
+      "stars": 618,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4826,
+      "stars": 4825,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1314,7 +1314,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 564,
+      "stars": 565,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1416,7 +1416,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2926,
+      "stars": 2927,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1456,7 +1456,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 396,
+      "stars": 397,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -1524,7 +1524,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6573,
+      "stars": 6575,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1558,7 +1558,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1651,
+      "stars": 1650,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1832,7 +1832,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 235,
+      "stars": 236,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -1934,7 +1934,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11763,
+      "stars": 11766,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
