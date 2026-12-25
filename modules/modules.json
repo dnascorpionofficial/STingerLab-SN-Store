@@ -637,7 +637,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4814,
+      "stars": 4815,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26368,
+      "stars": 26369,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1356,7 +1356,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 566,
+      "stars": 567,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1390,7 +1390,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2883,
+      "stars": 2884,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
