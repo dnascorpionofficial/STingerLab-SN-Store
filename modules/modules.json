@@ -637,7 +637,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4824,
+      "stars": 4825,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1914,21 +1914,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.7.0-10240",
+          "version": "v0.7.0-10242",
           "prerelease": false,
-          "versionCode": 10240,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51396320819/YukiZygisk-v0.7.0-10240-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10240`\n- Version code: `10240`\n- Ref: `main`\n- Commit: `bc3c142a93e4c9df0db75726c1ffe955e6d888c6`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/51396320819",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-51396320819",
-          "size": 4895479,
-          "sha256": "be82dfbce86053fb0302e411f73d479cbbdc96d60b8024d44bb6ef4b7c0a3ff8",
-          "timestamp": 1798047626000,
+          "versionCode": 10242,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10242`\n- Version code: `10242`\n- Ref: `main`\n- Commit: `f0e6b1fbf6c26010e35fc16bba12e1465c16818a`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/51863043943",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-51863043943",
+          "size": 4908867,
+          "sha256": "798e888d20ecaa63efd4b86dba4de3c4364d3fe21d8dcbd5b8e684d693f01be1",
+          "timestamp": 1798240881000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.7.0-10240-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51396320819/YukiZygisk-v0.7.0-10240-all-kmi-arm64-v8a.zip",
-              "size": 4895479,
-              "sha256": "be82dfbce86053fb0302e411f73d479cbbdc96d60b8024d44bb6ef4b7c0a3ff8"
+              "name": "YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
+              "size": 4908867,
+              "sha256": "798e888d20ecaa63efd4b86dba4de3c4364d3fe21d8dcbd5b8e684d693f01be1"
             }
           ]
         }
@@ -1977,7 +1977,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 600,
+      "stars": 601,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
