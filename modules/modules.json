@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26341,
+      "stars": 26342,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4828,
+      "stars": 4827,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1939,21 +1939,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.5.3 (900-e83c35c-release)",
+          "version": "1.5.3 (901-b8cb327-release)",
           "prerelease": true,
-          "versionCode": 900,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-900/Zygisk-Next-1.5.3-900-e83c35c-release.zip",
-          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-24 12:59 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-900-e83c35c-release.zip` | 6.84 MiB | `7265dd8dadc18a0632e5e0426aea8bac2457a02a8e5e51ca2bdd593eb71d8eb3` |",
-          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-900",
-          "size": 7175631,
-          "sha256": "7265dd8dadc18a0632e5e0426aea8bac2457a02a8e5e51ca2bdd593eb71d8eb3",
-          "timestamp": 1798117194000,
+          "versionCode": 901,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-901/Zygisk-Next-1.5.3-901-b8cb327-release.zip",
+          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-25 05:52 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-901-b8cb327-release.zip` | 6.85 MiB | `a4d1dc900b5e733d0c956d7c3df3c26775ac2d3646da70b3ca546443ec64b87c` |",
+          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-901",
+          "size": 7185538,
+          "sha256": "a4d1dc900b5e733d0c956d7c3df3c26775ac2d3646da70b3ca546443ec64b87c",
+          "timestamp": 1798177953000,
           "assets": [
             {
-              "name": "Zygisk-Next-1.5.3-900-e83c35c-release.zip",
-              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-900/Zygisk-Next-1.5.3-900-e83c35c-release.zip",
-              "size": 7175631,
-              "sha256": "7265dd8dadc18a0632e5e0426aea8bac2457a02a8e5e51ca2bdd593eb71d8eb3"
+              "name": "Zygisk-Next-1.5.3-901-b8cb327-release.zip",
+              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-901/Zygisk-Next-1.5.3-901-b8cb327-release.zip",
+              "size": 7185538,
+              "sha256": "a4d1dc900b5e733d0c956d7c3df3c26775ac2d3646da70b3ca546443ec64b87c"
             }
           ]
         }
