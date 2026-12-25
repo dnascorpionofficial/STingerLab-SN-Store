@@ -717,7 +717,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 556,
+      "stars": 557,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -1356,7 +1356,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 569,
+      "stars": 570,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
