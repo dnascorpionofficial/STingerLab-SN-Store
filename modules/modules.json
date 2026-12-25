@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1216,
+      "stars": 1217,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26337,
+      "stars": 26338,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 886,
+      "stars": 887,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4827,
+      "stars": 4828,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1758,7 +1758,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13683,
+      "stars": 13684,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 594,
+      "stars": 593,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
