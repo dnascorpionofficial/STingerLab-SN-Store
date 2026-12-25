@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26340,
+      "stars": 26339,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1592,7 +1592,7 @@
       "homepage": "https://github.com/VD171/VD-dropbear",
       "license": "Apache-2.0",
       "category": "SSH",
-      "stars": 41,
+      "stars": 42,
       "repo": "VD171/VD-dropbear",
       "webui": true,
       "versions": [
