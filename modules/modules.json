@@ -180,7 +180,7 @@
       "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 618,
+      "stars": 617,
       "repo": "Pixel-Props/BetterKnownInstalled",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26353,
+      "stars": 26354,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 40,
+      "stars": 41,
       "repo": "LyraVoid/NoShot",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4827,
+      "stars": 4826,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1416,7 +1416,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2925,
+      "stars": 2926,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1626,7 +1626,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 181,
+      "stars": 182,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1758,7 +1758,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13690,
+      "stars": 13689,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
