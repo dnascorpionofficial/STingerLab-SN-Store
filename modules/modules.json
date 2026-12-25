@@ -534,7 +534,7 @@
       "homepage": "https://github.com/Rem01Gaming/encore",
       "license": "Apache-2.0",
       "category": "Gaming",
-      "stars": 553,
+      "stars": 552,
       "repo": "Rem01Gaming/encore",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26352,
+      "stars": 26353,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1314,7 +1314,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 565,
+      "stars": 564,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1934,7 +1934,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11759,
+      "stars": 11760,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
