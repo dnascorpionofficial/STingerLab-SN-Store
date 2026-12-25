@@ -1900,7 +1900,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 596,
+      "stars": 597,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -1939,21 +1939,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.5.3 (901-b8cb327-release)",
+          "version": "1.5.3 (903-ee759c9-release)",
           "prerelease": true,
-          "versionCode": 901,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-901/Zygisk-Next-1.5.3-901-b8cb327-release.zip",
-          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-25 05:52 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-901-b8cb327-release.zip` | 6.85 MiB | `a4d1dc900b5e733d0c956d7c3df3c26775ac2d3646da70b3ca546443ec64b87c` |",
-          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-901",
-          "size": 7185538,
-          "sha256": "a4d1dc900b5e733d0c956d7c3df3c26775ac2d3646da70b3ca546443ec64b87c",
-          "timestamp": 1798177953000,
+          "versionCode": 903,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-903/Zygisk-Next-1.5.3-903-ee759c9-release.zip",
+          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-25 08:59 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-903-ee759c9-release.zip` | 6.84 MiB | `df8671f710678f57d72e9b2750200aefa8b5e4c9e0b6cca77ef571a8734560ec` |",
+          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-903",
+          "size": 7172397,
+          "sha256": "df8671f710678f57d72e9b2750200aefa8b5e4c9e0b6cca77ef571a8734560ec",
+          "timestamp": 1798189178000,
           "assets": [
             {
-              "name": "Zygisk-Next-1.5.3-901-b8cb327-release.zip",
-              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-901/Zygisk-Next-1.5.3-901-b8cb327-release.zip",
-              "size": 7185538,
-              "sha256": "a4d1dc900b5e733d0c956d7c3df3c26775ac2d3646da70b3ca546443ec64b87c"
+              "name": "Zygisk-Next-1.5.3-903-ee759c9-release.zip",
+              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-903/Zygisk-Next-1.5.3-903-ee759c9-release.zip",
+              "size": 7172397,
+              "sha256": "df8671f710678f57d72e9b2750200aefa8b5e4c9e0b6cca77ef571a8734560ec"
             }
           ]
         }
