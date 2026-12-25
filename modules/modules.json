@@ -146,7 +146,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3013,
+      "stars": 3012,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -180,7 +180,7 @@
       "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 617,
+      "stars": 618,
       "repo": "Pixel-Props/BetterKnownInstalled",
       "webui": false,
       "versions": [
@@ -637,7 +637,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4817,
+      "stars": 4819,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -677,7 +677,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2002,
+      "stars": 2003,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
