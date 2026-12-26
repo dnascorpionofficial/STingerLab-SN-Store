@@ -637,7 +637,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4829,
+      "stars": 4830,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1174,7 +1174,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4374,
+      "stars": 4375,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13698,
+      "stars": 13699,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1845,21 +1845,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v7.3.3",
+          "version": "v7.3.4",
           "prerelease": false,
-          "versionCode": 147,
-          "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.3.3/WiFi-Config-Tuner.zip",
-          "changelog": "**Full Changelog**: https://github.com/sms1sis/WiFi-Config-Tuner/compare/v7.3.2...v7.3.3",
-          "changelogUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/tag/v7.3.3",
-          "size": 842155,
-          "sha256": "0c69a1cecba660cb062e49977b6a60232cd04ec59e97b5209bbe19ef415b99ce",
-          "timestamp": 1797832018000,
+          "versionCode": 148,
+          "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.3.4/WiFi-Config-Tuner.zip",
+          "changelog": "## What's Changed\n* docs: highlight most-used Wi-Fi tuning by @sms1sis in https://github.com/sms1sis/WiFi-Config-Tuner/pull/9\n\n\n**Full Changelog**: https://github.com/sms1sis/WiFi-Config-Tuner/compare/v7.3.3...v7.3.4",
+          "changelogUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/tag/v7.3.4",
+          "size": 846577,
+          "sha256": "10e9df1b53346e221ccecffc12234341940500c98be27796c6bfa43944d9a1d8",
+          "timestamp": 1798269716000,
           "assets": [
             {
               "name": "WiFi-Config-Tuner.zip",
-              "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.3.3/WiFi-Config-Tuner.zip",
-              "size": 842155,
-              "sha256": "0c69a1cecba660cb062e49977b6a60232cd04ec59e97b5209bbe19ef415b99ce"
+              "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.3.4/WiFi-Config-Tuner.zip",
+              "size": 846577,
+              "sha256": "10e9df1b53346e221ccecffc12234341940500c98be27796c6bfa43944d9a1d8"
             }
           ]
         }
@@ -1943,7 +1943,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 140,
+      "stars": 141,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
