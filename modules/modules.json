@@ -1458,7 +1458,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2929,
+      "stars": 2930,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1909,7 +1909,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 237,
+      "stars": 238,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
