@@ -637,7 +637,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4831,
+      "stars": 4833,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -717,7 +717,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 559,
+      "stars": 560,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -2011,7 +2011,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11786,
+      "stars": 11787,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
