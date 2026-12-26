@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1223,
+      "stars": 1224,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -677,7 +677,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2007,
+      "stars": 2008,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26394,
+      "stars": 26397,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -998,7 +998,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 893,
+      "stars": 894,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1100,7 +1100,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 941,
+      "stars": 942,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1566,7 +1566,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6579,
+      "stars": 6578,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -2011,7 +2011,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11798,
+      "stars": 11797,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
