@@ -146,7 +146,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3013,
+      "stars": 3012,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -214,7 +214,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1622,
+      "stars": 1623,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -390,7 +390,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 976,
+      "stars": 977,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26390,
+      "stars": 26391,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -998,7 +998,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 891,
+      "stars": 892,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
