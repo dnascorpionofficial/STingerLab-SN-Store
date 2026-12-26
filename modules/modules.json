@@ -637,7 +637,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4830,
+      "stars": 4831,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26385,
+      "stars": 26386,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -825,7 +825,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 689,
+      "stars": 690,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -1977,7 +1977,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 602,
+      "stars": 603,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -2011,7 +2011,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11787,
+      "stars": 11786,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
