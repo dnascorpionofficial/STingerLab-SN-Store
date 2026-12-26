@@ -112,7 +112,7 @@
       "homepage": "https://github.com/fatalcoder524/AK3-Sync",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 9,
+      "stars": 10,
       "repo": "fatalcoder524/AK3-Sync",
       "webui": true,
       "versions": [
@@ -248,7 +248,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 59,
+      "stars": 60,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26379,
+      "stars": 26380,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1424,7 +1424,7 @@
       "homepage": "https://github.com/mcxiaochenn/TeeForge-CD",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 84,
+      "stars": 85,
       "repo": "mcxiaochenn/TeeForge-CD",
       "webui": true,
       "versions": [
@@ -1600,7 +1600,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1651,
+      "stars": 1652,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
