@@ -717,7 +717,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 558,
+      "stars": 559,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26380,
+      "stars": 26381,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1066,7 +1066,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 621,
+      "stars": 622,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1356,7 +1356,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 572,
+      "stars": 573,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1977,7 +1977,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 602,
+      "stars": 601,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
