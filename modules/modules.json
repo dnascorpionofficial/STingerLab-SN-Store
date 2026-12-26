@@ -568,7 +568,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 384,
+      "stars": 385,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26389,
+      "stars": 26390,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1458,7 +1458,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2931,
+      "stars": 2932,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1566,7 +1566,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6578,
+      "stars": 6579,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1977,7 +1977,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 603,
+      "stars": 604,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -2011,7 +2011,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11790,
+      "stars": 11791,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
