@@ -568,7 +568,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 383,
+      "stars": 384,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -958,7 +958,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2766,
+      "stars": 2767,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -2011,7 +2011,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11780,
+      "stars": 11782,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
