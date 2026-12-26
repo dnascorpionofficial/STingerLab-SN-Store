@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26383,
+      "stars": 26385,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1242,7 +1242,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 529,
+      "stars": 530,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1849,7 +1849,7 @@
           "prerelease": false,
           "versionCode": 148,
           "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.3.4/WiFi-Config-Tuner.zip",
-          "changelog": "## What's Changed\n* docs: highlight most-used Wi-Fi tuning by @sms1sis in https://github.com/sms1sis/WiFi-Config-Tuner/pull/9\n\n\n**Full Changelog**: https://github.com/sms1sis/WiFi-Config-Tuner/compare/v7.3.3...v7.3.4",
+          "changelog": "## What's Changed\n\n## v7.3.4\n\n### Fixes\n- **Detect modular Wi-Fi drivers on `icnss2` / `cnss2` platforms.** Checks live loaded modules in `/proc/modules` and `/sys/module/<name>/sections/` before falling back to platform glue driver classification, and reports the loaded module name instead of `icnss2` / `unknown`.\n- **Expanded Wi-Fi module matching.** Added `wlan`, `qca_cld2_wlan`, `qca_cld3_*` SoC variants, `qcawlan`, `ath10k_*`, `ath11k_*`, `ath12k`, and `mt792*`/`mt76*` prefixes while keeping platform glue drivers (`icnss`, `icnss2`, `cnss`, `cnss2`, `wlan_platform`) excluded.\n- **Safe reload on platform glue kernels.** Instead of unbinding `icnss2` (which can panic/reboot), `reload_driver` now locates the matching `.ko` across `/vendor/lib/modules`, `/vendor_dlkm/lib/modules`, `/odm/lib/modules`, `/system_dlkm/lib/modules`, `/system/lib/modules`, `/system/vendor/lib/modules`, `/data/local/tmp`, and `/data/adb/modules/*/` and reloads it via `rmmod` / `insmod` (aborting safely before unloading if no `.ko` is found).\n- Added unit tests for Wi-Fi module detection and `/proc/modules` + `/sys/module/*/sections/` lookup.\n\n* docs: highlight most-used Wi-Fi tuning by @sms1sis in https://github.com/sms1sis/WiFi-Config-Tuner/pull/9\n\n\n**Full Changelog**: https://github.com/sms1sis/WiFi-Config-Tuner/compare/v7.3.3...v7.3.4",
           "changelogUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/tag/v7.3.4",
           "size": 846577,
           "sha256": "10e9df1b53346e221ccecffc12234341940500c98be27796c6bfa43944d9a1d8",
@@ -1909,7 +1909,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 238,
+      "stars": 239,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
