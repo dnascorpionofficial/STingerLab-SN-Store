@@ -112,7 +112,7 @@
       "homepage": "https://github.com/fatalcoder524/AK3-Sync",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 11,
+      "stars": 12,
       "repo": "fatalcoder524/AK3-Sync",
       "webui": true,
       "versions": [
@@ -825,7 +825,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 690,
+      "stars": 689,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
