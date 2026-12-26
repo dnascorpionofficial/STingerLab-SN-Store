@@ -1316,7 +1316,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4263,
+      "stars": 4264,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1356,7 +1356,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 573,
+      "stars": 574,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1948,21 +1948,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v3.1.1.1 (564-c6d4fcf-release)",
+          "version": "v3.1.2 (566-e7b0e67-release)",
           "prerelease": false,
-          "versionCode": 564,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.1.1/ZNNext-v3.1.1.1-564-c6d4fcf-release.zip",
-          "changelog": "## What's Changed\n* chore(deps): bump motion-v from 2.14.0 to 2.14.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/293\n* chore(deps): bump @material-symbols/font-400 from 0.50.0 to 0.51.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/288\n* chore(deps): bump loader/src/external/yukilinker from `7ec855b` to `9573815` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/291\n* chore(deps): bump loader/src/external/yukilinker from `9573815` to `d811c03` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/307\n* chore(deps): bump libc from 0.2.191 to 0.2.192 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/306\n* chore(deps): bump loader/src/external/libarchive from `aeee79d` to `2d3a853` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/304\n* chore(deps): bump @m3e/icons from 2.14.1 to 2.15.1 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/303\n* chore(deps-dev): bump @vitejs/plugin-vue from 6.1.1 to 6.1.2 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/300\n* chore(deps-dev): bump vite from 8.4.3 to 8.4.4 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/299\n* chore(deps): bump vue from 3.5.47 to 3.5.48 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/297\n* chore(deps-dev): bump vue-tsc from 3.4.1 to 3.4.4 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/298\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.1...v3.1.1.1",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.1.1.1",
-          "size": 8358162,
-          "sha256": "667d95d40bba3a5a6c9aa7ba69b2dbbf8cc7e2a0c0680f9dd220e1c4340db226",
-          "timestamp": 1798127929000,
+          "versionCode": 566,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.2/ZNNext-v3.1.2-566-e7b0e67-release.zip",
+          "changelog": "## What's Changed\n* fix(daemon): retry loader injection in a shared linker namespace by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/311\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.1.1...v3.1.2",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.1.2",
+          "size": 8357428,
+          "sha256": "620a62a7879f97511df907d8084dcbc2e2e8a151a89a4211f64fc6747edaa70b",
+          "timestamp": 1798271131000,
           "assets": [
             {
-              "name": "ZNNext-v3.1.1.1-564-c6d4fcf-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.1.1/ZNNext-v3.1.1.1-564-c6d4fcf-release.zip",
-              "size": 8358162,
-              "sha256": "667d95d40bba3a5a6c9aa7ba69b2dbbf8cc7e2a0c0680f9dd220e1c4340db226"
+              "name": "ZNNext-v3.1.2-566-e7b0e67-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.1.2/ZNNext-v3.1.2-566-e7b0e67-release.zip",
+              "size": 8357428,
+              "sha256": "620a62a7879f97511df907d8084dcbc2e2e8a151a89a4211f64fc6747edaa70b"
             }
           ]
         }
