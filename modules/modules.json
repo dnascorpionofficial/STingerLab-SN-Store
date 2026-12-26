@@ -751,7 +751,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26393,
+      "stars": 26394,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1316,7 +1316,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4264,
+      "stars": 4265,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1532,7 +1532,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3609,
+      "stars": 3608,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
