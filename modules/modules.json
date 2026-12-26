@@ -1390,7 +1390,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2885,
+      "stars": 2886,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1977,7 +1977,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 604,
+      "stars": 605,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -2011,7 +2011,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11791,
+      "stars": 11792,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
