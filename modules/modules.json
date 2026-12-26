@@ -112,7 +112,7 @@
       "homepage": "https://github.com/fatalcoder524/AK3-Sync",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 10,
+      "stars": 11,
       "repo": "fatalcoder524/AK3-Sync",
       "webui": true,
       "versions": [
@@ -998,7 +998,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 888,
+      "stars": 889,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1066,7 +1066,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 622,
+      "stars": 623,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13699,
+      "stars": 13698,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
