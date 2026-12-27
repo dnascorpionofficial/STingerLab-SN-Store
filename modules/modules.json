@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26425,
+      "stars": 26426,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1417,7 +1417,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2935,
+      "stars": 2936,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1759,7 +1759,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13708,
+      "stars": 13709,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
