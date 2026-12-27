@@ -146,7 +146,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3013,
+      "stars": 3014,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -464,7 +464,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 570,
+      "stars": 571,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -499,7 +499,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 570,
+      "stars": 571,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/Rem01Gaming/encore",
       "license": "Apache-2.0",
       "category": "Gaming",
-      "stars": 552,
+      "stars": 553,
       "repo": "Rem01Gaming/encore",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26412,
+      "stars": 26413,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 626,
+      "stars": 627,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11816,
+      "stars": 11817,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
