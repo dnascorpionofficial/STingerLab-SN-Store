@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4838,
+      "stars": 4839,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1417,7 +1417,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2934,
+      "stars": 2935,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6579,
+      "stars": 6580,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11807,
+      "stars": 11808,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
