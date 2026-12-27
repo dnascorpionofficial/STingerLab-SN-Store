@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4381,
+      "stars": 4382,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1759,7 +1759,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13705,
+      "stars": 13706,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11821,
+      "stars": 11822,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
