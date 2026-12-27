@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26409,
+      "stars": 26411,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4379,
+      "stars": 4380,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
