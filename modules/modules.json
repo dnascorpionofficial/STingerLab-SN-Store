@@ -1200,7 +1200,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 530,
+      "stars": 531,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1935,7 +1935,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 606,
+      "stars": 607,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11827,
+      "stars": 11828,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
