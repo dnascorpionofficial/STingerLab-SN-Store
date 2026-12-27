@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26426,
+      "stars": 26427,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2768,
+      "stars": 2769,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1759,7 +1759,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13709,
+      "stars": 13710,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
