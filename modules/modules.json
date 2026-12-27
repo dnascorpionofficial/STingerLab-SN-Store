@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4851,
+      "stars": 4852,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26428,
+      "stars": 26427,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1661,7 +1661,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 146,
+      "stars": 147,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1759,7 +1759,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13709,
+      "stars": 13708,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11830,
+      "stars": 11831,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2259,
+      "stars": 2260,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
