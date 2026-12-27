@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7815,
+      "stars": 7814,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26416,
+      "stars": 26417,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11821,
+      "stars": 11820,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
