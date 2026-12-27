@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4852,
+      "stars": 4853,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1833,7 +1833,7 @@
       "homepage": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "license": "",
       "category": "Bootloop Protector",
-      "stars": 216,
+      "stars": 217,
       "repo": "Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "webui": true,
       "versions": [
