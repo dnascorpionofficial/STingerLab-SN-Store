@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1238,
+      "stars": 1239,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26465,
+      "stars": 26466,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1940,21 +1940,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v3.2.0 (568-ee9abb9-release)",
+          "version": "v3.3.1 (573-8c7fffe-release)",
           "prerelease": false,
-          "versionCode": 568,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.2.0/ZNNext-v3.2.0-568-ee9abb9-release.zip",
-          "changelog": "## What's Changed\n* feat: znmod by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/312\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.1.2...v3.2.0",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.2.0",
-          "size": 8502705,
-          "sha256": "e39283b075a30e53766c2204e51a3cf2bdbd7f06b2208f3cd3fd7c85cdd54a29",
-          "timestamp": 1798295399000,
+          "versionCode": 573,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip",
+          "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.0...v3.3.1",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.1",
+          "size": 9040739,
+          "sha256": "97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
+          "timestamp": 1798476734000,
           "assets": [
             {
-              "name": "ZNNext-v3.2.0-568-ee9abb9-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.2.0/ZNNext-v3.2.0-568-ee9abb9-release.zip",
-              "size": 8502705,
-              "sha256": "e39283b075a30e53766c2204e51a3cf2bdbd7f06b2208f3cd3fd7c85cdd54a29"
+              "name": "ZNNext-v3.3.1-573-8c7fffe-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip",
+              "size": 9040739,
+              "sha256": "97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb"
             }
           ]
         }
