@@ -50,7 +50,7 @@ STATE_TAG = re.compile(r"^(frozen|archived)\s+-\s+", re.I)
 TAGS = {}
 MISSING = {}
 GONE_CODES = (404, 451)
-GONE_AFTER = 48 * 60 * 60
+GONE_AFTER = 6
 NOT_A_MODULE = re.compile(r"(^|[-_.\s])(source|sources|src|symbols?|mapping|samples?)([-_.\s]|$)", re.I)
 ARM64 = re.compile(r"arm64|aarch64", re.I)
 DEBUG = re.compile(r"debug", re.I)
@@ -718,8 +718,9 @@ def build_repo(repo, category, olds, seen):
 
 
 def expired(repo):
-    now = int(time.time())
-    return now - MISSING.setdefault(repo.lower(), now) >= GONE_AFTER
+    key = repo.lower()
+    MISSING[key] = min(MISSING.get(key, 0) + 1, GONE_AFTER)
+    return MISSING[key] == GONE_AFTER
 
 
 def clean(name):
