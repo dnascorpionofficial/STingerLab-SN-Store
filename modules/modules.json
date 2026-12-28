@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4383,
+      "stars": 4384,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4832,
+      "stars": 4833,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1759,7 +1759,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13708,
+      "stars": 13709,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1833,7 +1833,7 @@
       "homepage": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "license": "",
       "category": "Bootloop Protector",
-      "stars": 217,
+      "stars": 218,
       "repo": "Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "webui": true,
       "versions": [
