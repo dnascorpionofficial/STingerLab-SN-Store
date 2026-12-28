@@ -280,40 +280,6 @@
       ]
     },
     {
-      "id": "COPG-VD",
-      "name": "COPG-VD",
-      "author": "fork by VD171",
-      "description": "Spoof your device.",
-      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/VD171__COPG-VD.png",
-      "homepage": "https://github.com/VD171/COPG-VD",
-      "license": "AGPL-3.0",
-      "category": "Spoofs",
-      "stars": 213,
-      "repo": "VD171/COPG-VD",
-      "webui": true,
-      "versions": [
-        {
-          "version": "v6.26.1-vd",
-          "prerelease": false,
-          "versionCode": 602601,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip",
-          "changelog": "- Packaging: the signed update baseline now matches the shipped build, so a fresh install no longer performs a one-time redundant self-update.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.26.1-vd",
-          "size": 927299,
-          "sha256": "e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27",
-          "timestamp": 1798018288000,
-          "assets": [
-            {
-              "name": "COPG-VD-v6.26.1-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.26.1-vd/COPG-VD-v6.26.1-vd.zip",
-              "size": 927299,
-              "sha256": "e67a699cdd5973fc1394e7bdd2a94c6468300c8ec3bf00004bacc413ab096c27"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "oh_my_keymint",
       "name": "CustomMyKeymint",
       "author": "James Clef,ITxiao6666",
@@ -342,40 +308,6 @@
               "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-299-8154d0f/CustomMyKeymint-1.4.6-299-8154d0f-release.zip",
               "size": 8159102,
               "sha256": "153bc31fa7e96e04e9bfc6ca9a1408a352d2b829ec81b4a0878efc591bc4e72f"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "deadhand",
-      "name": "deadhand (panic wipe)",
-      "author": "VD171 (fork of nedorazrab0/abootloop)",
-      "description": "[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.",
-      "icon": "",
-      "homepage": "https://github.com/VD171/deadhand",
-      "license": "MIT",
-      "category": "Security",
-      "stars": 16,
-      "repo": "VD171/deadhand",
-      "webui": false,
-      "versions": [
-        {
-          "version": "v0.3.2",
-          "prerelease": false,
-          "versionCode": 5,
-          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.2/deadhand-v0.3.2.zip",
-          "changelog": "<!--\n  ======================================================================\n   DEADHAND  ::  panic wipe\n   Crypto-shred of the FBE keys + factory reset on a configurable key-hold gesture. Ships DISARMED and in DRY_RUN.\n\n   Copyright (C) 2026  VD171\n   SPDX-License-Identifier: MIT\n\n   Fork of nedorazrab0/abootloop (MIT). Free software under the MIT license;\n   see LICENSE. NO WARRANTY: use is entirely at your own risk.\n\n   Site           : https://vd171.ru\n   Site           : https://vd.priv8.ru\n   Site           : https://vd171.github.io/VD-Modules/\n   Source         : https://github.com/VD171/deadhand\n   GitHub         : @VD171 https://github.com/VD171\n   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/\n   Telegram       : @VD_Priv8 https://t.me/VD_Priv8\n   Channel        : @Priv8_VD https://t.me/Priv8_VD\n   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721\n   E-mail         : vd.priv8@pm.me\n  ======================================================================\n-->\n\n###### v0.3.2\n\n- fix(trigger): the hold-window gate now fires only on positive proof of a\n  full, uninterrupted hold, failing safe on any ambiguity.\n- Adds a catalog icon and the VD-Modules catalog to the contact chain, and\n  lands the See-also, banner and separator polish of the standardization pass.\n- No change to the crypto-shred or factory-reset logic.\n\n###### v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n###### v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config. `HOLD_SECONDS` defaults to 5 if absent.\n\n###### v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n###### v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window, debounce, single-instance daemon.\n- Action button arms/disarms and shows state + log.",
-          "changelogUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.2",
-          "size": 107273,
-          "sha256": "d17e13a57f88f94801cfa1934babe46310aa8da615e399026f5208946719b93d",
-          "timestamp": 1796905475000,
-          "assets": [
-            {
-              "name": "deadhand-v0.3.2.zip",
-              "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.2/deadhand-v0.3.2.zip",
-              "size": 107273,
-              "sha256": "d17e13a57f88f94801cfa1934babe46310aa8da615e399026f5208946719b93d"
             }
           ]
         }
@@ -636,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4858,
+      "stars": 4859,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +682,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26446,
+      "stars": 26448,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1585,172 +1517,6 @@
       ]
     },
     {
-      "id": "vddropbear",
-      "name": "VD Dropbear",
-      "author": "VD171",
-      "description": "Standalone, fully configurable Dropbear SSH server for KernelSU/APatch/Magisk. Independent of any other module. Port, binds, host keys, authorized keys, passwords, a hidden version banner and BFU/AFU start behaviour are all set from the WebUI. WARNING: logins default to a ROOT shell.",
-      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/VD171__VD-dropbear.png",
-      "homepage": "https://github.com/VD171/VD-dropbear",
-      "license": "Apache-2.0",
-      "category": "SSH",
-      "stars": 44,
-      "repo": "VD171/VD-dropbear",
-      "webui": true,
-      "versions": [
-        {
-          "version": "v1.21",
-          "prerelease": false,
-          "versionCode": 102100,
-          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.21/VD-dropbear-v1.21.zip",
-          "changelog": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.21.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\n2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5  VD-dropbear-v1.21.zip\n803c3d4432a423c1c1f18bdd37ff60834588fd49bed8943cecc68e6c67dc5f1f  bin/arm64-v8a/dropbearkey\n8a8f505c17580b8a2f4194865e0f8f093030ac270518bdb9b9f9ee83730da571  bin/arm64-v8a/rsync\nd71dab5dec1ae0d4d65dfaf42fd9bf70b5feb6ad7eb0cd4f605d55b540d7a454  bin/arm64-v8a/scp\n430c6b66e8ed3c7d4d5d53f57c169ecc9bd9b453591c9a89f357886dee9377f1  bin/arm64-v8a/sftp-server\n2c1c234442049a62d3d7736861b3aba1c0c0419554259ff3bead22c7aa7ed4bb  bin/arm64-v8a/vddropbear\n6b7b6bde4ccd34a3c0a500c0aa55d98ca9316f6a1b1917d8a398528f00d390ae  bin/armeabi-v7a/dropbearkey\n77fdfb5b710416794829859c252dd237c117679b4f7e3d5b96eeca2ede3f520c  bin/armeabi-v7a/rsync\ne405795cc056dbc6d7639ee509ae435d0e5d090209e9ec5ea8df386512186094  bin/armeabi-v7a/scp\ncf9f6000383c540935ae758d50c0f6696787da8c1b0a94a5591b26b7608f93fa  bin/armeabi-v7a/sftp-server\nb378011eec78fc30f295588a984a8d190612cdda7c32b48378812629b58166cc  bin/armeabi-v7a/vddropbear\nfbb41bb6aeab915e0f89fe08ca27c3f816e7d9035ae20291d29da3c2c6dd1573  bin/x86/dropbearkey\n3ac746d74b29321c19f1fd7e61001b694f8726c15f2a7b92853fd0dce5c8ca33  bin/x86/rsync\ncbc2771c770680f1b27302ef7ed44fd7aad77491ef9412c56f9e6a1479dcfaf1  bin/x86/scp\naeeca79950810831bc5d1983a50eddb7d9ce013a2db8d7e78cf9e60a32f299b7  bin/x86/sftp-server\nf2b245242ef7e65a72b38807df2f017f8b604f66fccf1738b599a7da656365fd  bin/x86/vddropbear\necf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05  bin/x86_64/dropbearkey\ne92ae8e3eb7e46cd4756b1b864ed78106c75200396d76b03c70fb3bc70e70dd6  bin/x86_64/rsync\n32663ba06f3d111e01b30271b9112669bfa2824e524e38164c7500db32057bd2  bin/x86_64/scp\n6a6611a65a40834f97dbd1c21fba9c158316b093cc984fb7e54b4c10e44939e0  bin/x86_64/sftp-server\n230b6bbc2d2993e0caa3ea1877e77966030dc388cab99b8b8165cef86bbae38b  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.21",
-          "size": 2908660,
-          "sha256": "2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5",
-          "timestamp": 1797993326000,
-          "assets": [
-            {
-              "name": "VD-dropbear-v1.21.zip",
-              "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.21/VD-dropbear-v1.21.zip",
-              "size": 2908660,
-              "sha256": "2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "vdgoogle",
-      "name": "VD Google",
-      "author": "VD171",
-      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. Open the WebUI from your root manager.",
-      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/VD171__VD-Google.png",
-      "homepage": "https://github.com/VD171/VD-Google",
-      "license": "AGPL-3.0",
-      "category": "Google",
-      "stars": 183,
-      "repo": "VD171/VD-Google",
-      "webui": true,
-      "versions": [
-        {
-          "version": "v1.21",
-          "prerelease": false,
-          "versionCode": 102100,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.21/VDGoogle-WebUI-v1.21.zip",
-          "changelog": "- The WebUI now has an interface-scale control, so you can adjust the display size (DPI) to taste.\n- The payment-app rows (Google Wallet, Google Pay, Quick Access Wallet) are shown in a neutral tone rather than red: having only one of them is normal (it varies by country), not an error.\n- Status colours now follow a forced light or dark theme correctly.\n- More reliable reads and self-update: RCS data falls back correctly when the database journal is stale, the WebUI update no longer hangs on \"diffing\", and a stuck root command is no longer left running.\n- Internal hardening and documentation tidy-up.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.21",
-          "size": 4995345,
-          "sha256": "541169a355c9409014b72c822e818e5b523f5fa36696d37daaaea05d5230943b",
-          "timestamp": 1797991809000,
-          "assets": [
-            {
-              "name": "VDGoogle-WebUI-v1.21.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.21/VDGoogle-WebUI-v1.21.zip",
-              "size": 4995345,
-              "sha256": "541169a355c9409014b72c822e818e5b523f5fa36696d37daaaea05d5230943b"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "vdbackup",
-      "name": "VDBackup",
-      "author": "VD171",
-      "description": "Full app and data backup & restore.",
-      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/VD171__VD-Backup.png",
-      "homepage": "https://github.com/VD171/VD-Backup",
-      "license": "AGPL-3.0",
-      "category": "Backup",
-      "stars": 147,
-      "repo": "VD171/VD-Backup",
-      "webui": true,
-      "versions": [
-        {
-          "version": "v1.29",
-          "prerelease": false,
-          "versionCode": 102900,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-arm64-v8a-full.zip",
-          "changelog": "Fixed:\n\n- The update check no longer freezes the WebUI. When the app checks for an update as it opens, that check now runs in the background, so the interface stays responsive instead of blocking until it returns.\n- The update status no longer gets stuck after a check finds nothing to apply. A check on a device that is already current now clears its working state instead of leaving the WebUI showing a lingering progress status.\n\nImproved:\n\n- The update engine never re-applies a build the device already has, so a device on the current version is left untouched instead of being needlessly re-synced.\n\nHardened:\n\n- Full local backups work even on a ROM whose only tar lacks incremental-snapshot support, instead of failing. The incremental snapshot is simply skipped when the tool cannot make one.\n- Decrypted KeyStore vault staging is no longer left behind when a vault restore is superseded or interrupted before the reboot that applies it, so no key material lingers on disk.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.29",
-          "size": 61139338,
-          "sha256": "651cd0e14ed0c2281e953b22a2b5436f105fedf153c9cc6805b67ea1bff05867",
-          "timestamp": 1797975709000,
-          "assets": [
-            {
-              "name": "VD-Backup-v1.29-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-arm64-v8a-full.zip",
-              "size": 61139338,
-              "sha256": "651cd0e14ed0c2281e953b22a2b5436f105fedf153c9cc6805b67ea1bff05867"
-            },
-            {
-              "name": "VD-Backup-v1.29-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-armeabi-v7a-full.zip",
-              "size": 61872011,
-              "sha256": "37bd930c9d3fb9ba5f51c1056d254c602a4d0283c7d02f36b4e89a493b07f630"
-            },
-            {
-              "name": "VD-Backup-v1.29-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-full.zip",
-              "size": 267104591,
-              "sha256": "5494a944c9cb6dce19a7475a00905ac05a5929e82f5bf3a921aa8ec1bcdaab2e"
-            },
-            {
-              "name": "VD-Backup-v1.29-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-lite.zip",
-              "size": 66838805,
-              "sha256": "662dad49190ebf4adb3a4286c41f732e1b44ccaa9373e0fbc9af4dbd26db3e32"
-            },
-            {
-              "name": "VD-Backup-v1.29-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-x86-full.zip",
-              "size": 75025527,
-              "sha256": "b2f2443dd61fd921934282577c9fe424acb737c5a579adc4c96006491d890b2e"
-            },
-            {
-              "name": "VD-Backup-v1.29-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-x86_64-full.zip",
-              "size": 72981237,
-              "sha256": "3b3745b1a562f279fa68d92c9168d2fd4fbc146fbbc799399fd3d171cc86dd2e"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "vdinstaller",
-      "name": "VDInstaller",
-      "author": "VD171",
-      "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
-      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/VD171__VD-Installer.png",
-      "homepage": "https://github.com/VD171/VD-Installer",
-      "license": "AGPL-3.0",
-      "category": "Installer",
-      "stars": 57,
-      "repo": "VD171/VD-Installer",
-      "webui": true,
-      "versions": [
-        {
-          "version": "v1.12",
-          "prerelease": false,
-          "versionCode": 101200,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip",
-          "changelog": "- The Theme and Target user selectors now render as the themed dropdown instead of falling back to the plain native control.\n- The Theme and Target user dropdowns are now fully keyboard-navigable and screen-reader friendly (ARIA listbox, arrow keys, typeahead, Escape).\n- The self-updater no longer re-applies the current version over an already up-to-date install, so a redundant check never re-hashes or rewrites the live module tree.\n- The self-updater no longer stalls while comparing a large update journal.\n- Opening the Updates panel no longer blocks the WebUI while an automatic check runs, the check now runs in the background and the panel stays responsive.\n- Changing the theme or the interface scale no longer rewrites the saved install options.\n- Further hardened the backend against a crafted APK manifest on the update path.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.12",
-          "size": 4165333,
-          "sha256": "7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f",
-          "timestamp": 1798010487000,
-          "assets": [
-            {
-              "name": "VD-Installer-v1.12-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.12/VD-Installer-v1.12-universal.zip",
-              "size": 4165333,
-              "sha256": "7da9624d52edd967910d2816418ba4f94fd0857e6cbb592c4d1f1ea0fbf18d4f"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "zygisk_vector",
       "name": "Vector",
       "author": "JingMatrix",
@@ -1759,7 +1525,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13716,
+      "stars": 13717,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1969,7 +1735,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11846,
+      "stars": 11847,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
