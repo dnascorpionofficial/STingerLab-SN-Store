@@ -500,7 +500,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 385,
+      "stars": 386,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7815,
+      "stars": 7814,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4861,
+      "stars": 4862,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -682,7 +682,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26449,
+      "stars": 26450,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2889,
+      "stars": 2890,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13717,
+      "stars": 13716,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
