@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4836,
+      "stars": 4837,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1417,7 +1417,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2937,
+      "stars": 2938,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6583,
+      "stars": 6584,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
