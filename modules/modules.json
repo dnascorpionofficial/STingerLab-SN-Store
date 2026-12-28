@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 483,
+      "stars": 484,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7814,
+      "stars": 7815,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4857,
+      "stars": 4858,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26441,
+      "stars": 26445,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1833,7 +1833,7 @@
       "homepage": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "license": "",
       "category": "Bootloop Protector",
-      "stars": 219,
+      "stars": 220,
       "repo": "Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "webui": true,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11841,
+      "stars": 11842,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
