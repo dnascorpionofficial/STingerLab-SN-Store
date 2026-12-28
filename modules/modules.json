@@ -112,7 +112,7 @@
       "homepage": "https://github.com/fatalcoder524/AK3-Sync",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 15,
+      "stars": 16,
       "repo": "fatalcoder524/AK3-Sync",
       "webui": true,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/Rem01Gaming/encore",
       "license": "Apache-2.0",
       "category": "Gaming",
-      "stars": 553,
+      "stars": 554,
       "repo": "Rem01Gaming/encore",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26438,
+      "stars": 26439,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
