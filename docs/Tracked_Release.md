@@ -1,6 +1,6 @@
 # STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
-**56 repos** · **57 modules**
+**57 repos** · **58 modules**
 
 Auto-generated, don't edit. Add or remove in `repos.txt`.
 
@@ -49,6 +49,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | SUSFS-FOR-KERNELSU | [sidex15/susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module) | SuSFS | ✅ |
 | TeeForge-CD | [mcxiaochenn/TeeForge-CD](https://github.com/mcxiaochenn/TeeForge-CD) | — | ✅ |
 | TEESimulator | [JingMatrix/TEESimulator](https://github.com/JingMatrix/TEESimulator) | Integrity | ✅ |
+| Tosya | [Rouyashiki/Tosya](https://github.com/Rouyashiki/Tosya) | — | ✅ |
 | Treat Wheel | [PerformanC/Treat-Wheel-Zygisk](https://github.com/PerformanC/Treat-Wheel-Zygisk) | RootHide | ✅ |
 | Tricky Addon - Update Target List | [KOWX712/Tricky-Addon-Update-Target-List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) | — | ✅ |
 | Tricky Store | [5ec1cff/TrickyStore](https://github.com/5ec1cff/TrickyStore) | Integrity | ✅ |
