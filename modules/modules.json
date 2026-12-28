@@ -180,7 +180,7 @@
       "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 619,
+      "stars": 620,
       "repo": "Pixel-Props/BetterKnownInstalled",
       "webui": false,
       "versions": [
@@ -682,7 +682,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26450,
+      "stars": 26451,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 630,
+      "stars": 631,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1735,7 +1735,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11849,
+      "stars": 11850,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
