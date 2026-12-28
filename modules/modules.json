@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26468,
+      "stars": 26469,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 103,
+      "stars": 104,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6582,
+      "stars": 6583,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1666,21 +1666,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.21",
+          "version": "v1.22",
           "prerelease": false,
-          "versionCode": 102100,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.21/VDGoogle-WebUI-v1.21.zip",
-          "changelog": "- The WebUI now has an interface-scale control, so you can adjust the display size (DPI) to taste.\n- The payment-app rows (Google Wallet, Google Pay, Quick Access Wallet) are shown in a neutral tone rather than red: having only one of them is normal (it varies by country), not an error.\n- Status colours now follow a forced light or dark theme correctly.\n- More reliable reads and self-update: RCS data falls back correctly when the database journal is stale, the WebUI update no longer hangs on \"diffing\", and a stuck root command is no longer left running.\n- Internal hardening and documentation tidy-up.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.21",
-          "size": 4995345,
-          "sha256": "541169a355c9409014b72c822e818e5b523f5fa36696d37daaaea05d5230943b",
-          "timestamp": 1797991809000,
+          "versionCode": 102200,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip",
+          "changelog": "- An app that already had root on a recent KernelSU could still open without it. It now asks for root through the current KernelSU interface as well.\n- A value that cannot be read says Unknown, with a retry, instead of an endless spinner or a No that was never read. This also applies to the exported report.\n- The Wallet reset confirms its own result: it checks that the old attestation did not come back before it reports success, in the app and in the WebUI.\n- The WebUI stays responsive while it reads, exports or resets, and a page closed halfway leaves no database copy behind.\n- The self-update is more careful. It recovers from an interrupted update or a full disk, never goes back to an older version, and with the boot check turned off it only finishes what was already prepared. The verification of each update is stricter too. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The bundled sqlite3 is now compiled from the official SQLite source and carries no extra libraries. The module and the app read the same databases with a smaller, reproducible and auditable binary that also runs on Android 8.\n- Installing stops when the zip is cut short or the integrity check cannot run, and files written by the module are never writable by other users.\n- The WebUI fits narrow and low screens in every language, works on older WebViews, and can be used with a keyboard or a screen reader. The app now appears in the per-app language settings of Android 13 and later.\n- All 22 languages were reviewed, in the app, the WebUI and the documentation, and the user guide now quotes the labels exactly as the screen shows them.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.22",
+          "size": 4227158,
+          "sha256": "063a9f0dbde05a8120c886f9e38f41d4ad0ef9b13dd3b25cb8531d3c0aec717f",
+          "timestamp": 1798481652000,
           "assets": [
             {
-              "name": "VDGoogle-WebUI-v1.21.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.21/VDGoogle-WebUI-v1.21.zip",
-              "size": 4995345,
-              "sha256": "541169a355c9409014b72c822e818e5b523f5fa36696d37daaaea05d5230943b"
+              "name": "VDGoogle-WebUI-v1.22.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip",
+              "size": 4227158,
+              "sha256": "063a9f0dbde05a8120c886f9e38f41d4ad0ef9b13dd3b25cb8531d3c0aec717f"
             }
           ]
         }
