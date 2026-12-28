@@ -534,7 +534,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7814,
+      "stars": 7815,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -682,7 +682,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26451,
+      "stars": 26452,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1701,7 +1701,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 608,
+      "stars": 609,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -1735,7 +1735,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11850,
+      "stars": 11851,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
