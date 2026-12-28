@@ -903,7 +903,7 @@ def write_contributors():
     old = {}
     if os.path.isfile(path):
         with open(path, encoding="utf-8") as f:
-            old = {c["login"]: c["contributions"] for c in json.load(f)}
+            old = {c["login"]: c for c in json.load(f)}
     os.makedirs(CONTRIB_ICONS, exist_ok=True)
     have = {os.path.splitext(f)[0]: f for f in os.listdir(CONTRIB_ICONS)}
     entries, keep, changes, missed = [], set(), [], []
@@ -926,10 +926,11 @@ def write_contributors():
         keep.add(name)
         url = f"{RAW}/{STORE_REPO}/HEAD/{CONTRIB_ICONS}/{name}" if name else ""
         entries.append({"login": login, "contributions": count, "icon": url})
-        if old.get(login) != count:
-            changes.append(f"{login}: {old[login]} \u2192 {count}" if login in old else f"{login}: {count}")
-    current = {c["login"] for c in people}
-    changes += [f"{login}: removed" for login in old if login not in current]
+        before = old.pop(login, {}).get("contributions")
+        if before != count:
+            changes.append(f"{login}: {count}" if before is None else f"{login}: {before} \u2192 {count}")
+    entries = sorted(entries + [{**c, "missing": True} for c in old.values()], key=lambda c: -c["contributions"])
+    keep.update(os.path.basename(c["icon"]) for c in old.values())
     for stale in set(have.values()) - keep:
         os.remove(os.path.join(CONTRIB_ICONS, stale))
     with open(path, "w", encoding="utf-8") as f:
