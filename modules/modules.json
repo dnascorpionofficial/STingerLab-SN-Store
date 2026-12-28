@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1236,
+      "stars": 1237,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26434,
+      "stars": 26437,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2888,
+      "stars": 2889,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1833,7 +1833,7 @@
       "homepage": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "license": "",
       "category": "Bootloop Protector",
-      "stars": 218,
+      "stars": 219,
       "repo": "Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
       "webui": true,
       "versions": [
