@@ -234,38 +234,32 @@
     {
       "repo": "VD171/COPG-VD",
       "category": "Spoofs",
-      "state": "",
-      "missing": 6
+      "state": ""
     },
     {
       "repo": "VD171/deadhand",
       "category": "Security",
-      "state": "",
-      "missing": 6
+      "state": ""
     },
     {
       "repo": "VD171/VD-Backup",
       "category": "Backup",
-      "state": "",
-      "missing": 6
+      "state": ""
     },
     {
       "repo": "VD171/VD-dropbear",
       "category": "SSH",
-      "state": "",
-      "missing": 6
+      "state": ""
     },
     {
       "repo": "VD171/VD-Google",
       "category": "Google",
-      "state": "",
-      "missing": 6
+      "state": ""
     },
     {
       "repo": "VD171/VD-Installer",
       "category": "Installer",
-      "state": "",
-      "missing": 6
+      "state": ""
     },
     {
       "repo": "VeryBaaad/ZNNext",

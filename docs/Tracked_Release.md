@@ -1,6 +1,6 @@
 # STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
-**56 repos** · **51 modules**
+**56 repos** · **57 modules**
 
 Auto-generated, don't edit. Add or remove in `repos.txt`.
 
@@ -17,9 +17,9 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | .BRENE - SUSFS | [rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE) | SuSFS | ✅ |
 | Cofflon | [LyraVoid/Cofflon](https://github.com/LyraVoid/Cofflon) | — | ✅ |
 | ✨ COPG SPOOF ✨ | [AlirezaParsi/COPG](https://github.com/AlirezaParsi/COPG) | Spoofs | ✅ |
-| COPG-VD | [VD171/COPG-VD](https://github.com/VD171/COPG-VD) | Spoofs | ⚠️ |
+| COPG-VD | [VD171/COPG-VD](https://github.com/VD171/COPG-VD) | Spoofs | ✅ |
 | CustomMyKeymint | [ITxiao6666/CustomMyKeymint](https://github.com/ITxiao6666/CustomMyKeymint) | Integrity | ✅ |
-| deadhand | [VD171/deadhand](https://github.com/VD171/deadhand) | Security | ⚠️ |
+| deadhand (panic wipe) | [VD171/deadhand](https://github.com/VD171/deadhand) | Security | ✅ |
 | Device Faker | [Seyud/device_faker](https://github.com/Seyud/device_faker) | Spoofs | ✅ |
 | DirtySepolicy Bypass | [flipphoneguy/DirtySepolicy_Bypass](https://github.com/flipphoneguy/DirtySepolicy_Bypass) | RootHide | ✅ |
 | Duck ToolBox | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
@@ -53,10 +53,10 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Tricky Addon - Update Target List | [KOWX712/Tricky-Addon-Update-Target-List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) | — | ✅ |
 | Tricky Store | [5ec1cff/TrickyStore](https://github.com/5ec1cff/TrickyStore) | Integrity | ✅ |
 | Tricky Store OSS | [beakthoven/TrickyStoreOSS](https://github.com/beakthoven/TrickyStoreOSS) | Integrity | ✅ |
-| VD-Backup | [VD171/VD-Backup](https://github.com/VD171/VD-Backup) | Backup | ⚠️ |
-| VD-dropbear | [VD171/VD-dropbear](https://github.com/VD171/VD-dropbear) | SSH | ⚠️ |
-| VD-Google | [VD171/VD-Google](https://github.com/VD171/VD-Google) | Google | ⚠️ |
-| VD-Installer | [VD171/VD-Installer](https://github.com/VD171/VD-Installer) | Installer | ⚠️ |
+| VD Dropbear | [VD171/VD-dropbear](https://github.com/VD171/VD-dropbear) | SSH | ✅ |
+| VD Google | [VD171/VD-Google](https://github.com/VD171/VD-Google) | Google | ✅ |
+| VDBackup | [VD171/VD-Backup](https://github.com/VD171/VD-Backup) | Backup | ✅ |
+| VDInstaller | [VD171/VD-Installer](https://github.com/VD171/VD-Installer) | Installer | ✅ |
 | Vector | [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | LSPosed | ✅ |
 | WiFi Config Tuner | [sms1sis/WiFi-Config-Tuner](https://github.com/sms1sis/WiFi-Config-Tuner) | — | ✅ |
 | Yet Another Bootloop Protector | [Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector) | Bootloop Protector | ✅ |
