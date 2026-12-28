@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4264,
+      "stars": 4265,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6578,
+      "stars": 6579,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1759,7 +1759,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13714,
+      "stars": 13715,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11844,
+      "stars": 11846,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
