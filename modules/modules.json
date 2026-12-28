@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4865,
+      "stars": 4866,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 636,
+      "stars": 637,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1632,21 +1632,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.21",
+          "version": "v1.22",
           "prerelease": false,
-          "versionCode": 102100,
-          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.21/VD-dropbear-v1.21.zip",
-          "changelog": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.21.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\n2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5  VD-dropbear-v1.21.zip\n803c3d4432a423c1c1f18bdd37ff60834588fd49bed8943cecc68e6c67dc5f1f  bin/arm64-v8a/dropbearkey\n8a8f505c17580b8a2f4194865e0f8f093030ac270518bdb9b9f9ee83730da571  bin/arm64-v8a/rsync\nd71dab5dec1ae0d4d65dfaf42fd9bf70b5feb6ad7eb0cd4f605d55b540d7a454  bin/arm64-v8a/scp\n430c6b66e8ed3c7d4d5d53f57c169ecc9bd9b453591c9a89f357886dee9377f1  bin/arm64-v8a/sftp-server\n2c1c234442049a62d3d7736861b3aba1c0c0419554259ff3bead22c7aa7ed4bb  bin/arm64-v8a/vddropbear\n6b7b6bde4ccd34a3c0a500c0aa55d98ca9316f6a1b1917d8a398528f00d390ae  bin/armeabi-v7a/dropbearkey\n77fdfb5b710416794829859c252dd237c117679b4f7e3d5b96eeca2ede3f520c  bin/armeabi-v7a/rsync\ne405795cc056dbc6d7639ee509ae435d0e5d090209e9ec5ea8df386512186094  bin/armeabi-v7a/scp\ncf9f6000383c540935ae758d50c0f6696787da8c1b0a94a5591b26b7608f93fa  bin/armeabi-v7a/sftp-server\nb378011eec78fc30f295588a984a8d190612cdda7c32b48378812629b58166cc  bin/armeabi-v7a/vddropbear\nfbb41bb6aeab915e0f89fe08ca27c3f816e7d9035ae20291d29da3c2c6dd1573  bin/x86/dropbearkey\n3ac746d74b29321c19f1fd7e61001b694f8726c15f2a7b92853fd0dce5c8ca33  bin/x86/rsync\ncbc2771c770680f1b27302ef7ed44fd7aad77491ef9412c56f9e6a1479dcfaf1  bin/x86/scp\naeeca79950810831bc5d1983a50eddb7d9ce013a2db8d7e78cf9e60a32f299b7  bin/x86/sftp-server\nf2b245242ef7e65a72b38807df2f017f8b604f66fccf1738b599a7da656365fd  bin/x86/vddropbear\necf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05  bin/x86_64/dropbearkey\ne92ae8e3eb7e46cd4756b1b864ed78106c75200396d76b03c70fb3bc70e70dd6  bin/x86_64/rsync\n32663ba06f3d111e01b30271b9112669bfa2824e524e38164c7500db32057bd2  bin/x86_64/scp\n6a6611a65a40834f97dbd1c21fba9c158316b093cc984fb7e54b4c10e44939e0  bin/x86_64/sftp-server\n230b6bbc2d2993e0caa3ea1877e77966030dc388cab99b8b8165cef86bbae38b  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.21",
-          "size": 2908660,
-          "sha256": "2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5",
-          "timestamp": 1797993326000,
+          "versionCode": 102200,
+          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip",
+          "changelog": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n**What is new in v1.22**\n\n- `rsync` 3.5.2 and OpenSSH 10.7p1 (`scp`, `sftp-server`), with the security fixes of those releases.\n- The daemon keeps trying at boot until every address is bound (Wi-Fi or tethering that comes up late).\n- The keys, passwords and host key follow the BFU setting instead of seeming to vanish.\n- Restart keeps open SSH sessions, Stop closes all of them.\n- Password login is two to nine times faster, most of all on older phones.\n- A setting the daemon cannot start with is rolled back to the last one that worked.\n- Many WebUI, updater and translation fixes.\n\nFull list: https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.22.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\nd16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c  VD-dropbear-v1.22.zip\n803c3d4432a423c1c1f18bdd37ff60834588fd49bed8943cecc68e6c67dc5f1f  bin/arm64-v8a/dropbearkey\na9d8d054a95733a95afd5aa1325a3e8cf4da37e2bc5253a92873150985b038c0  bin/arm64-v8a/rsync\n2d909db08969a09eef7c018f4b051a877e304954a77df66f878dca6c526e35c7  bin/arm64-v8a/scp\n25af6fb7117f02efcb81ebc048697eab968beb8e531af5a41be4b6abd72a1270  bin/arm64-v8a/sftp-server\nb5b3e042580432acc432ee043205dc5c2cf1f49f6c8f883d02c92cbceb92d9bd  bin/arm64-v8a/vddropbear\n6b7b6bde4ccd34a3c0a500c0aa55d98ca9316f6a1b1917d8a398528f00d390ae  bin/armeabi-v7a/dropbearkey\n21c37836ffc038176f9c1e3e1b8bf9efaacf8e48f36aa7e642695282c176e428  bin/armeabi-v7a/rsync\n20f68b21afa8fdf6d96a846cc71be577d25c8547adcafec9ed504ec78d4e8908  bin/armeabi-v7a/scp\n9380f752eb3bebc2e90547b77f597e623b427ac862fb49776072c156d7379f01  bin/armeabi-v7a/sftp-server\nccf04e631479963f6d7e075e33c0dfb9b6a85e8e0f0daf03e8d2aa8366e1ebc6  bin/armeabi-v7a/vddropbear\nfbb41bb6aeab915e0f89fe08ca27c3f816e7d9035ae20291d29da3c2c6dd1573  bin/x86/dropbearkey\n2d7a7afd21585b6ae5f6ba36ad633f4fd144db4fa7502209bc3b04c89f0dc94d  bin/x86/rsync\n13b99ebff5fbdb025c73acee9d5e25a0db11a174e96baa67ea4cc78db3dbaf80  bin/x86/scp\n02072bd051c9c94f56c51eb5a58f4eedb8b3b7e8ad1f72df2fdf628f6f86c68f  bin/x86/sftp-server\n19d227499e5685192000b47adbf7aa2a2ddec5ce45558d6f207de98dd4674397  bin/x86/vddropbear\necf028346f1451130d514510475d0fcbad3163056b1278f2c060de2af8e1fb05  bin/x86_64/dropbearkey\n2eaef984a1a550f461bce258edc2e3d93883f2b15a0b923e58a22aa873465bc6  bin/x86_64/rsync\n9a310481860ee11d366b4772fef1fbeef898e1e7cfdea24c6da4abc0e4cddd12  bin/x86_64/scp\n3e17b952e5143f8d2764db64528edc4e7142f15e5994b8efbb86ac2a3992b110  bin/x86_64/sftp-server\n91165d122359150de3e5c36f3e4cc734b6d8d1096541fd45a18b9affc402e9fa  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.22",
+          "size": 3132071,
+          "sha256": "d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c",
+          "timestamp": 1798482504000,
           "assets": [
             {
-              "name": "VD-dropbear-v1.21.zip",
-              "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.21/VD-dropbear-v1.21.zip",
-              "size": 2908660,
-              "sha256": "2607e9b68134c80151a85da1a23aec73f93deb8329c98cdfa100e7f2d89217b5"
+              "name": "VD-dropbear-v1.22.zip",
+              "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.22/VD-dropbear-v1.22.zip",
+              "size": 3132071,
+              "sha256": "d16f3f17f1dfc2bcfa543118b4b211808514180a0ec1fa6cde6fc48603437a6c"
             }
           ]
         }
@@ -1700,51 +1700,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.29",
+          "version": "v1.30",
           "prerelease": false,
-          "versionCode": 102900,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-arm64-v8a-full.zip",
-          "changelog": "Fixed:\n\n- The update check no longer freezes the WebUI. When the app checks for an update as it opens, that check now runs in the background, so the interface stays responsive instead of blocking until it returns.\n- The update status no longer gets stuck after a check finds nothing to apply. A check on a device that is already current now clears its working state instead of leaving the WebUI showing a lingering progress status.\n\nImproved:\n\n- The update engine never re-applies a build the device already has, so a device on the current version is left untouched instead of being needlessly re-synced.\n\nHardened:\n\n- Full local backups work even on a ROM whose only tar lacks incremental-snapshot support, instead of failing. The incremental snapshot is simply skipped when the tool cannot make one.\n- Decrypted KeyStore vault staging is no longer left behind when a vault restore is superseded or interrupted before the reboot that applies it, so no key material lingers on disk.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.29",
-          "size": 61139338,
-          "sha256": "651cd0e14ed0c2281e953b22a2b5436f105fedf153c9cc6805b67ea1bff05867",
-          "timestamp": 1797975709000,
+          "versionCode": 103000,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-arm64-v8a-full.zip",
+          "changelog": "New:\n\n- Special backups can be saved to a local folder of your choice, such as one on an SD card. Pick it in the Special backups section, where the list shows the backups stored there. They can be restored and imported from there too.\n- Folder and file backups accept a source on an SD card or USB drive, and let you pick the destination.\n- Settings can be exported to, and imported from, a local folder such as one on an SD card.\n- A dry run now shows the size of each item it would back up.\n\nImproved:\n\n- Check backups for corruption now covers much more: it tests the APKs as well, notices when a data archive is missing from an encrypted backup made on the same device, and includes special, folder and /data/adb backups.\n- Backup names, tags and pins now work on backups kept on an SD card or another local destination, not only in internal storage.\n- When a batch restore only partly succeeds, the result names the apps that failed and why, as batch backups already did.\n- The whole WebUI can be used with a keyboard: rows open with Enter, Esc closes the dialog on top, and focus stays inside an open dialog and returns to where it was. Dropdown menus and the /data/adb file tree are announced properly by screen readers.\n- A failed operation keeps its card open until you close it, and deleting a backup names the app and date first.\n- The passphrase of a new encrypted backup is typed twice, so a typo cannot make it impossible to open.\n- When encryption is not available on a device, the message explains the likely causes instead of suggesting a reinstall, and the activity log records the exact one.\n- Changing the language now updates the Updates panel right away, and several labels that were still in English are translated.\n\nFixed:\n\n- Importing special data put fields in the wrong place when one was empty: a calendar event with no location or description lost its all-day setting, and a call or message with no number was skipped.\n- One backup with an unreadable description no longer makes the whole list of backups, destinations or schedules come up empty.\n- A folder, system files or KeyStore vault backup that fails or is cancelled no longer leaves a partial folder behind.\n- Deleting several backups at once removes them one after the other, differentials first, so a Full that they need is no longer refused in the middle.\n- Two settings changes made in quick succession are stored in the order they were made.\n- When the upload of an app backup fails and \"Keep a local copy\" is on, the local copy is kept instead of being deleted with the failed upload.\n- An upload to a server that stopped answering now gives up with an error in a few minutes instead of sitting at \"transfer\" for half an hour.\n- If saving a setting fails while another change is waiting, the screen shows what is really stored instead of the older state.\n- Leaving a batch delete that got no answer reloads the list, so what was already deleted no longer stays on screen.\n- Two folder, system files, KeyStore or special backups started in the same second can no longer end up in the same folder, where a failure of the second deleted the first.\n- Uninstalling also removes the work folders of an operation that was cut short, which used to stay under `/data/local/tmp` for good.\n- The weekly refresh of the bundled tools compares with what the last release really shipped, so it no longer publishes a patch when no tool changed.\n- The WebUI page carries its own content security policy, so it is also enforced in WebUI apps that do not read the one in `config.json`.\n- On an old WebView (Android 11 as shipped), dialogs open centred over the page instead of out of place, and badges, chips and notices keep their borders and fills.\n- On a narrow screen nothing scrolls sideways any more: long button labels and addresses wrap, and in the backup list a long \"Restore\" label moves below the app instead of squeezing its name out.\n- In Arabic and Persian, handles such as @VD_Priv8 are shown with the @ in its place.\n- Drop-down lists scroll inside when the screen is too short for them, so the last option is reachable with the phone in landscape.\n- Updates panel: changing the source during a check no longer shows the answer of the old one, a check that gets no answer gives up, and the reason an update waits is shown in your language.\n- On Android 11, a restored app gets its install source back, and the backup records it. The system tools there dropped the option without an error.\n- On devices whose toybox always forks in `setsid` (Android 11), a running operation is found again: Cancel works and the operation shows up when the WebUI is reopened.\n- A Mirror sent to a folder inside `/sdcard/VDBackup` keeps the owners and permissions of the app files: the cleanup at boot no longer changes them.\n- On Xiaomi, Redmi and POCO, a restore no longer resets the app permissions that only MIUI has (autostart, opening windows from the background): the backup saves them, and restoring an older backup keeps the current ones.\n- On a phone, dragging past the end of a drop-down list no longer scrolls the page and closes the list.\n- \"Restore from cloud\" said a restic destination could not be reached once it held a couple of hundred snapshots, although its test passed. Android refuses a command argument over 128 KB, and long lists went through one. The same limit is gone for the Telegram, rclone and app lists.\n- A restic repository locked by another client, or read-only, can still be tested and listed.\n- When a destination fails, the page and the activity log say why: refused access, wrong address, no connection, too slow, or an unreadable answer.\n- A settings file cut short by a full disk is put aside as `config.json.bad` and the settings can be saved again, instead of every save being refused.\n- Importing special data no longer risks losing rows when Android's own tool reads from the same stream.\n- A Mirror keeps the owners and permissions of the app files across a reboot.\n- Check backups for corruption now includes KeyStore vault backups.\n- Deleting a backup from an rclone remote that does not answer gives up after two minutes instead of holding the page.\n- If the description of an encrypted backup cannot be sealed, the backup fails instead of leaving it readable next to the sealed copy.\n- The Reset text now says what it does: resetting the settings removes the cloud logins saved on this device, and what is stored in the cloud is never touched.\n- The language list, the accent reset and the internal storage destination are translated instead of fixed in English.\n- In Arabic and Persian, app names, paths, sizes and numbers placed inside a sentence are no longer drawn out of order.\n- Translations: wording that changed the meaning was corrected in 18 languages, such as \"installed\" where the app is mounted.\n- With the language set to System, the Android notifications of a backup or restore follow the system language instead of always being in English.\n- An error that has no text of its own now names its code next to the general message.\n- An operation that was killed is no longer shown as still running when Android gives its process number to another app, and cancelling it can no longer signal that other app.\n- Uninstalling the module removes the updater's leftovers (download cache, rollback copies and journal) and keeps your update settings.\n- The updater empties its download cache once an update is done, instead of keeping every file it ever fetched.\n- An update whose list of files is incomplete is refused instead of being applied in part.\n- The Updates panel no longer stays on \"checking\" after an update check that was cut short.\n- Saving the update settings on a full disk can no longer leave them half written.\n\n[Full release notes](https://github.com/VD171/VD-Backup/releases/tag/v1.30)",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.30",
+          "size": 61232371,
+          "sha256": "d60369661af58af11b7e8426660874c4f25c7a014f05ca19fb0b5afd70f84d26",
+          "timestamp": 1798482428000,
           "assets": [
             {
-              "name": "VD-Backup-v1.29-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-arm64-v8a-full.zip",
-              "size": 61139338,
-              "sha256": "651cd0e14ed0c2281e953b22a2b5436f105fedf153c9cc6805b67ea1bff05867"
+              "name": "VD-Backup-v1.30-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-arm64-v8a-full.zip",
+              "size": 61232371,
+              "sha256": "d60369661af58af11b7e8426660874c4f25c7a014f05ca19fb0b5afd70f84d26"
             },
             {
-              "name": "VD-Backup-v1.29-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-armeabi-v7a-full.zip",
-              "size": 61872011,
-              "sha256": "37bd930c9d3fb9ba5f51c1056d254c602a4d0283c7d02f36b4e89a493b07f630"
+              "name": "VD-Backup-v1.30-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-armeabi-v7a-full.zip",
+              "size": 61960243,
+              "sha256": "e42a4fcecd5c130a8ba3d9324caf1e283496c3066641e485c32b7f7f8e7665d8"
             },
             {
-              "name": "VD-Backup-v1.29-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-full.zip",
-              "size": 267104591,
-              "sha256": "5494a944c9cb6dce19a7475a00905ac05a5929e82f5bf3a921aa8ec1bcdaab2e"
+              "name": "VD-Backup-v1.30-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-universal-full.zip",
+              "size": 267299640,
+              "sha256": "b65bcd923c67122e437f001d8a639166297e6468c495d99ce66e78ed48d25834"
             },
             {
-              "name": "VD-Backup-v1.29-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-universal-lite.zip",
-              "size": 66838805,
-              "sha256": "662dad49190ebf4adb3a4286c41f732e1b44ccaa9373e0fbc9af4dbd26db3e32"
+              "name": "VD-Backup-v1.30-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-universal-lite.zip",
+              "size": 67033850,
+              "sha256": "ad61a2dee7fc54904dbff00787a1c1e01fc7a4c80846547dc78477db1365b312"
             },
             {
-              "name": "VD-Backup-v1.29-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-x86-full.zip",
-              "size": 75025527,
-              "sha256": "b2f2443dd61fd921934282577c9fe424acb737c5a579adc4c96006491d890b2e"
+              "name": "VD-Backup-v1.30-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-x86-full.zip",
+              "size": 75122281,
+              "sha256": "72e0c3f3b9756b20835b52a90afa3feb7bc9f60461a9bef81f4414cb95296b52"
             },
             {
-              "name": "VD-Backup-v1.29-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.29/VD-Backup-v1.29-x86_64-full.zip",
-              "size": 72981237,
-              "sha256": "3b3745b1a562f279fa68d92c9168d2fd4fbc146fbbc799399fd3d171cc86dd2e"
+              "name": "VD-Backup-v1.30-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.30/VD-Backup-v1.30-x86_64-full.zip",
+              "size": 73078360,
+              "sha256": "945c0e1a368e618027b76429d6ed45e35343b1f283bdddc63d2cae7574eba894"
             }
           ]
         }
