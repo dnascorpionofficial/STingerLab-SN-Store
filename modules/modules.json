@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 957,
+      "stars": 956,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6585,
+      "stars": 6584,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1593,7 +1593,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1657,
+      "stars": 1658,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1940,21 +1940,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v3.3.1 (573-8c7fffe-release)",
+          "version": "v3.3.2 (576-f39886f-release)",
           "prerelease": false,
-          "versionCode": 573,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip",
-          "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.0...v3.3.1",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.1",
-          "size": 9040739,
-          "sha256": "97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb",
-          "timestamp": 1798476734000,
+          "versionCode": 576,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip",
+          "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v3.3.1...v3.3.2",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.3.2",
+          "size": 9064945,
+          "sha256": "143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190",
+          "timestamp": 1798554820000,
           "assets": [
             {
-              "name": "ZNNext-v3.3.1-573-8c7fffe-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.1/ZNNext-v3.3.1-573-8c7fffe-release.zip",
-              "size": 9040739,
-              "sha256": "97cd9fcb70fb5bb01e91874e333eaa8b6638a1cc45a6d4a249449308182a0edb"
+              "name": "ZNNext-v3.3.2-576-f39886f-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.3.2/ZNNext-v3.3.2-576-f39886f-release.zip",
+              "size": 9064945,
+              "sha256": "143b3aa7e7960c5bc9a906793cc63e46ef324c1aa80eb0bdeff5384e626d3190"
             }
           ]
         }
