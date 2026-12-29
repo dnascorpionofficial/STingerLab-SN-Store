@@ -146,7 +146,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3018,
+      "stars": 3019,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 904,
+      "stars": 905,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4839,
+      "stars": 4840,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
