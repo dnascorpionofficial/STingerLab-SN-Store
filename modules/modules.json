@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1242,
+      "stars": 1243,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4384,
+      "stars": 4385,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4839,
+      "stars": 4840,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 108,
+      "stars": 110,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -2003,24 +2003,24 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11870,
+      "stars": 11872,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
         {
           "version": "1.5.4 (905-8e766fa-release)",
-          "prerelease": true,
+          "prerelease": false,
           "versionCode": 905,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-905/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
-          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 10:19 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-905-8e766fa-release.zip` | 6.87 MiB | `da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa` |",
-          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-905",
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+          "changelog": "- 提升 root 实现最低要求：Magisk 31.1+；KernelSU 内核 UAPI 7+ （3.3.2+）\n- 支持 StepOS 16\n- 点击模块操作按钮可查看运行状态，30 秒内再次进入可收集并分享日志\n- 完善异常提示和日志收集，方便排查模块无法工作的问题\n- 修复其他一些问题\n\n---\n\n- Bump minimum root solution requirements: Magisk 31.1+; KernelSU kernel UAPI 7+ (3.3.2+)\n- Add support for StepOS 16\n- Tap the module action button to view its status; open it again within 30 seconds to collect and share logs\n- Improve error messages and log collection to help troubleshoot module issues\n- Fix some other issues\n\n---\n\nSHA256: da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.4",
           "size": 7203196,
           "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
-          "timestamp": 1798539570000,
+          "timestamp": 1798539991000,
           "assets": [
             {
               "name": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
-              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-905/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/v1.5.4/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
               "size": 7203196,
               "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa"
             }
