@@ -1906,21 +1906,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.7.0-10242",
+          "version": "v0.7.0-10245",
           "prerelease": false,
-          "versionCode": 10242,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10242`\n- Version code: `10242`\n- Ref: `main`\n- Commit: `f0e6b1fbf6c26010e35fc16bba12e1465c16818a`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/51863043943",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-51863043943",
-          "size": 4908867,
-          "sha256": "798e888d20ecaa63efd4b86dba4de3c4364d3fe21d8dcbd5b8e684d693f01be1",
-          "timestamp": 1798240881000,
+          "versionCode": 10245,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10245`\n- Version code: `10245`\n- Ref: `main`\n- Commit: `79b1dec15bc0bc7b884ba42dfa83760210fdf525`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/52609247279",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-52609247279",
+          "size": 5026012,
+          "sha256": "8b0ea629fa9d25091c221d815f158ab1862eacf284b3db4459f70774623482ba",
+          "timestamp": 1798577024000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-51863043943/YukiZygisk-v0.7.0-10242-all-kmi-arm64-v8a.zip",
-              "size": 4908867,
-              "sha256": "798e888d20ecaa63efd4b86dba4de3c4364d3fe21d8dcbd5b8e684d693f01be1"
+              "name": "YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
+              "size": 5026012,
+              "sha256": "8b0ea629fa9d25091c221d815f158ab1862eacf284b3db4459f70774623482ba"
             }
           ]
         }
@@ -2071,7 +2071,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 461,
+      "stars": 460,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
