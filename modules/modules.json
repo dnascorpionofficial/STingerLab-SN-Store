@@ -146,7 +146,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3017,
+      "stars": 3018,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26476,
+      "stars": 26478,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1901,7 +1901,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 239,
+      "stars": 240,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11860,
+      "stars": 11862,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
