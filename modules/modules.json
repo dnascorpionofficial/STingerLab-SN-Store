@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6584,
+      "stars": 6585,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -2008,21 +2008,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.5.3 (904-130c3fb-release)",
+          "version": "1.5.4 (905-8e766fa-release)",
           "prerelease": true,
-          "versionCode": 904,
-          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-904-52308823635-2/Zygisk-Next-1.5.3-904-130c3fb-release.zip",
-          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-28 14:13 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.3-904-130c3fb-release.zip` | 6.86 MiB | `129881721ca9bdc361fd350849f9323a6ac60d8eeedb1ffb315eb9ccffe0b18a` |",
-          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-904-52308823635-2",
-          "size": 7188460,
-          "sha256": "129881721ca9bdc361fd350849f9323a6ac60d8eeedb1ffb315eb9ccffe0b18a",
-          "timestamp": 1798467198000,
+          "versionCode": 905,
+          "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-905/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+          "changelog": "<!-- zygisk-next-ci -->\nAutomated CI pre-release of Zygisk Next (2026-12-29 10:19 UTC).\n\n| File | Size | SHA-256 |\n| --- | --- | --- |\n| `Zygisk-Next-1.5.4-905-8e766fa-release.zip` | 6.87 MiB | `da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa` |",
+          "changelogUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/tag/ci-905",
+          "size": 7203196,
+          "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa",
+          "timestamp": 1798539570000,
           "assets": [
             {
-              "name": "Zygisk-Next-1.5.3-904-130c3fb-release.zip",
-              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-904-52308823635-2/Zygisk-Next-1.5.3-904-130c3fb-release.zip",
-              "size": 7188460,
-              "sha256": "129881721ca9bdc361fd350849f9323a6ac60d8eeedb1ffb315eb9ccffe0b18a"
+              "name": "Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+              "zipUrl": "https://github.com/Dr-TSNG/ZygiskNext/releases/download/ci-905/Zygisk-Next-1.5.4-905-8e766fa-release.zip",
+              "size": 7203196,
+              "sha256": "da8a16694d02d0670651d67e7f3398c260ded3bd7a7f15bdb575e5decc508cfa"
             }
           ]
         }
