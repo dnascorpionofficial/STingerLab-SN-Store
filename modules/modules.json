@@ -390,7 +390,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 982,
+      "stars": 983,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26492,
+      "stars": 26493,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4386,
+      "stars": 4387,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11877,
+      "stars": 11879,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
