@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26480,
+      "stars": 26481,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 902,
+      "stars": 903,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 106,
+      "stars": 108,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
