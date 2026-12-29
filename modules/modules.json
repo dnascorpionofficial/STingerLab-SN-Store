@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2020,
+      "stars": 2021,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2771,
+      "stars": 2770,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4268,
+      "stars": 4267,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 114,
+      "stars": 115,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
