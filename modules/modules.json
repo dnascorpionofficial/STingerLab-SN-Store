@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26499,
+      "stars": 26500,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 112,
+      "stars": 114,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -1838,21 +1838,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v7.4.0",
+          "version": "v7.5.0",
           "prerelease": false,
-          "versionCode": 149,
-          "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.4.0/WiFi-Config-Tuner.zip",
-          "changelog": "## v7.4.0\n\n### Internal\n- The WebUI, installer and boot hook call `wct-backend` directly; the `backend.sh` launcher is removed, saving a shell start on every action (including each stats poll).\n- Removed the unused duplicate `webroot/banner.png` (the module card continues to use root `banner.png`).\n\n### Fixes\n- **Bind-mounted `WCNSS_qcom_cfg.ini` is rewritten in place.** When a root manager bind-mounts the overlay file (e.g. `magic_mount_rs`), replacing the file left the mount serving the old contents until reboot. The backend now rewrites the file in place when it is bind-mounted (keeping the mount valid without `umount`/`mount` calls).\n- **Stale live-config inode guard.** After every config write (`write_config`, `restore_backup`, `apply_mode`, `snapshot_restore`, `apply_custom`, `reapply_custom`), the backend compares the device/inode of the live config path against the overlay file and warns (`\"warning\":\"stale_live_config\"`, `\"Live config is stale until reboot.\"`) if they differ.\n- **Safer driver reload on `icnss2`/`cnss2` kernels.** The Wi-Fi module file is found under its vendor name too (the kernel calls it `wlan`, the vendor file is `qca_cld3_wlan.ko`) and only from read-only system partitions or enabled, root-owned files in `/data/adb/modules` (never `/data/local/tmp`). The first file built for the running kernel is used, and nothing is unloaded if none matches. `insmod` is retried, and if it still fails the message says the driver is unloaded and a reboot is needed.\n- **A stuck action no longer freezes the WebUI.** The action lock gives up after 20s with \"Another operation is still running\".\n\n### Performance\n- The driver type is detected once per boot and remembered (it was recomputed on every action).\n- After `dumpsys wifi` times out, stats skips it for 60s instead of waiting the timeout on every poll.\n- Quick child commands (`getprop`, `cmd`) are polled from 1ms instead of 20ms, and driver reloads wait for the module list or sysfs to change instead of fixed 1s pauses.\n- Added unit tests for module lookup, kernel-version check, in-place writes, bind-mount detection, the stale live-config inode guard, the driver cache, the dumpsys skip and polling.\n\n\n**Full Changelog**: https://github.com/sms1sis/WiFi-Config-Tuner/compare/v7.3.4...v7.4.0",
-          "changelogUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/tag/v7.4.0",
-          "size": 862052,
-          "sha256": "75bec42f072a7ca68d823747d5f9f33efb1c395b9a140eb7481bfaa3e2ec4062",
-          "timestamp": 1798282120000,
+          "versionCode": 150,
+          "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.5.0/WiFi-Config-Tuner.zip",
+          "changelog": "## v7.5.0\n\n### Features\n- **Active Changes vs Stock (`diff_config`)**: Added a backend diff action and a live diff panel on the **Config** tab showing `modified`, `added`, and `removed` active keys compared to the stock `.bak` backup.\n- **Config Validation (`validate_config`)**: Added a **Validate** button and automatic pre-save check in the Config editor to flag empty files, empty keys, malformed lines, duplicate active keys, missing `END` markers, and WCN3980-unsafe `gEnableModulatedDTIM=0` / `gMaxLIModulatedDTIM=0`.\n- **Expanded Custom Profile Builder**: Added opt-in controls for `gOptimizedPowerManagement`, `gEnableModulatedDTIM` (`1..=5`), `gTxPowerCap`, `WmmIsEnabled`, `McastBcastFilter`, and `FastRoamEnabled`.\n\n### Fixes\n- **Crash-safe backups & stock restores**: `backup_once` writes `.bak` atomically; `restore_backup` and `apply_mode(\"stock\")` reject empty backups and write via `write_config_file` (atomic when unmounted, inode-preserving when bind-mounted).\n- **Raw editor safety snapshot**: `write_config` now creates an `auto: before manual edit` snapshot before overwriting the config.\n- **Input & parsing hardening**: `apply_custom` rejects comment-only / zero-parameter patches; `parse_patch` trims whitespace around values; `base64_decode` rejects malformed padding/lengths; `stats()` filters invalid `wpa_cli` sentinel values (`RSSI <= -127`, `LINKSPEED <= 0`, `FREQUENCY <= 0`).\n- **Installer hardening**: `customize.sh` only carries over non-empty `.bak` files (`-s`) and checks `apply_mode` exit status after volume-key profile selection.\n- **WebUI reliability**: Surfaces `stale_live_config` (showing the reboot banner instead of reloading a stale mount) and `dumpsys_timeout` warnings; adds confirmation modals for **Reboot Now** and **Restore Stock Backup**; guards config/snapshot writes against concurrent taps; adds an `execCommand('copy')` fallback for Android WebViews.\n- **Balanced patch tuning (`ginkgo` / `sm6125`)**: Tuned `gDataInactivityTimeout=100` and scan timings (`30`/`15`/`30`) to sit between Stock and Performance.\n\n\n**Full Changelog**: https://github.com/sms1sis/WiFi-Config-Tuner/compare/v7.4.0...v7.5.0",
+          "changelogUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/tag/v7.5.0",
+          "size": 873578,
+          "sha256": "00c7bc4ee9d044e38bb31a0e464da87df8dd31142b379693775140dcfce53e34",
+          "timestamp": 1798557974000,
           "assets": [
             {
               "name": "WiFi-Config-Tuner.zip",
-              "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.4.0/WiFi-Config-Tuner.zip",
-              "size": 862052,
-              "sha256": "75bec42f072a7ca68d823747d5f9f33efb1c395b9a140eb7481bfaa3e2ec4062"
+              "zipUrl": "https://github.com/sms1sis/WiFi-Config-Tuner/releases/download/v7.5.0/WiFi-Config-Tuner.zip",
+              "size": 873578,
+              "sha256": "00c7bc4ee9d044e38bb31a0e464da87df8dd31142b379693775140dcfce53e34"
             }
           ]
         }
@@ -1901,7 +1901,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 242,
+      "stars": 243,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11889,
+      "stars": 11891,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
