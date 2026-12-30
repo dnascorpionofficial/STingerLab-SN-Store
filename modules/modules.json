@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7815,
+      "stars": 7816,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4885,
+      "stars": 4886,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26508,
+      "stars": 26510,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 181,
+      "stars": 182,
       "repo": "OnyxZygisk/OnyxZygisk",
       "webui": true,
       "versions": [
@@ -1901,7 +1901,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 243,
+      "stars": 244,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11899,
+      "stars": 11900,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
