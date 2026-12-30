@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2773,
+      "stars": 2774,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4843,
+      "stars": 4844,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1383,7 +1383,7 @@
       "homepage": "https://github.com/mcxiaochenn/TeeForge-CD",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 86,
+      "stars": 85,
       "repo": "mcxiaochenn/TeeForge-CD",
       "webui": true,
       "versions": [
@@ -1593,7 +1593,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1658,
+      "stars": 1659,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1793,7 +1793,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13719,
+      "stars": 13720,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11915,
+      "stars": 11916,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
