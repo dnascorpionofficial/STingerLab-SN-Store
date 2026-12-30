@@ -112,7 +112,7 @@
       "homepage": "https://github.com/fatalcoder524/AK3-Sync",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 18,
+      "stars": 19,
       "repo": "fatalcoder524/AK3-Sync",
       "webui": true,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4898,
+      "stars": 4899,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26528,
+      "stars": 26529,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -824,7 +824,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 694,
+      "stars": 695,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4269,
+      "stars": 4270,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2895,
+      "stars": 2896,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11927,
+      "stars": 11928,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
