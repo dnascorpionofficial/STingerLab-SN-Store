@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26510,
+      "stars": 26511,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 956,
+      "stars": 957,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 613,
+      "stars": 614,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11900,
+      "stars": 11901,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
