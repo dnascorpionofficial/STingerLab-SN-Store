@@ -568,7 +568,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 390,
+      "stars": 391,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26527,
+      "stars": 26529,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 915,
+      "stars": 914,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4268,
+      "stars": 4269,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1935,7 +1935,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 144,
+      "stars": 143,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11923,
+      "stars": 11925,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
