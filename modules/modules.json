@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4896,
+      "stars": 4897,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 644,
+      "stars": 645,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4392,
+      "stars": 4393,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11921,
+      "stars": 11923,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
@@ -2071,7 +2071,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 461,
+      "stars": 462,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
