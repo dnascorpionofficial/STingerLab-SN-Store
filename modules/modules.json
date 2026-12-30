@@ -146,7 +146,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "CallRecorder",
-      "stars": 3019,
+      "stars": 3020,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11910,
+      "stars": 11909,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
