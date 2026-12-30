@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1249,
+      "stars": 1250,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4893,
+      "stars": 4894,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26521,
+      "stars": 26522,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -882,7 +882,7 @@
       "homepage": "https://github.com/vincentng295/Magic_V2Ray",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 114,
+      "stars": 115,
       "repo": "vincentng295/Magic_V2Ray",
       "webui": false,
       "versions": [
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2893,
+      "stars": 2894,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1793,7 +1793,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13720,
+      "stars": 13721,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11916,
+      "stars": 11918,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
