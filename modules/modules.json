@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4897,
+      "stars": 4898,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4844,
+      "stars": 4843,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 579,
+      "stars": 580,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1935,7 +1935,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 143,
+      "stars": 144,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
