@@ -390,7 +390,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 984,
+      "stars": 985,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7815,
+      "stars": 7816,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -1793,7 +1793,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13722,
+      "stars": 13723,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
