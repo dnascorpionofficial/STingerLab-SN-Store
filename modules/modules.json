@@ -214,7 +214,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1631,
+      "stars": 1632,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -1906,21 +1906,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.7.0-10245",
+          "version": "v0.7.0-10246",
           "prerelease": false,
-          "versionCode": 10245,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10245`\n- Version code: `10245`\n- Ref: `main`\n- Commit: `79b1dec15bc0bc7b884ba42dfa83760210fdf525`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/52609247279",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-52609247279",
-          "size": 5026012,
-          "sha256": "8b0ea629fa9d25091c221d815f158ab1862eacf284b3db4459f70774623482ba",
-          "timestamp": 1798577024000,
+          "versionCode": 10246,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.7.0-10246`\n- Version code: `10246`\n- Ref: `main`\n- Commit: `6e2772faa7443a73474ae05a31677dca27a348e4`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/52821267599",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-52821267599",
+          "size": 5026079,
+          "sha256": "1af26325312b82f5b3f16d425296ef1c72402e3c1d2a2f727fac7d06f103eccc",
+          "timestamp": 1798658378000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52609247279/YukiZygisk-v0.7.0-10245-all-kmi-arm64-v8a.zip",
-              "size": 5026012,
-              "sha256": "8b0ea629fa9d25091c221d815f158ab1862eacf284b3db4459f70774623482ba"
+              "name": "YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-52821267599/YukiZygisk-v0.7.0-10246-all-kmi-arm64-v8a.zip",
+              "size": 5026079,
+              "sha256": "1af26325312b82f5b3f16d425296ef1c72402e3c1d2a2f727fac7d06f103eccc"
             }
           ]
         }
