@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26515,
+      "stars": 26516,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -887,21 +887,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "v8.1.4",
+          "version": "v8.1.5",
           "prerelease": false,
-          "versionCode": 265,
-          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.4/magic_v2ray-v8.1.4-stub.zip",
-          "changelog": "# Magic V2Ray v8.1.4 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
-          "changelogUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.4",
-          "size": 3455,
-          "sha256": "1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633",
-          "timestamp": 1798599018000,
+          "versionCode": 267,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.5/magic_v2ray-v8.1.5-stub.zip",
+          "changelog": "# Magic V2Ray v8.1.5 Release Notes\n\n- **Xray-core on Android 9 and older.** Xray is now built for Android API 26, so it no longer links against system symbols that are missing on these versions (`CANNOT LINK EXECUTABLE`).\n- **TLS 1.3-only servers on Android 9 and older.** When the system TLS handshake fails, in-app requests such as subscription updates now retry with the bundled curl.\n- **Unsaved changes in the node editor.** Pressing Back now asks whether to save, discard or keep editing.\n- **Back navigation.** Going Back right after one window closes and another opens (for example menu → Edit) no longer leaves the WebUI unexpectedly.\n- **Decoy.** TLS ClientHello splitting is improved, with configurable TLS record cuts. Hop measurement and TTL caching adapt better, silent connection failures are detected, and resend and WinDivert recovery are improved on Windows.\n- Fix TPROXY & bpf2socks reply path when the link goes down or loses its address, but keeps it's rule\n- Update APKs are now downloaded into Internal storage\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+          "changelogUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v8.1.5",
+          "size": 3453,
+          "sha256": "3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb",
+          "timestamp": 1798614146000,
           "assets": [
             {
-              "name": "magic_v2ray-v8.1.4-stub.zip",
-              "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.4/magic_v2ray-v8.1.4-stub.zip",
-              "size": 3455,
-              "sha256": "1d0136fd97c0a8b0033c6841a2feb6b3a7c094c640c5d4331aaf3326d2825633"
+              "name": "magic_v2ray-v8.1.5-stub.zip",
+              "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1.5/magic_v2ray-v8.1.5-stub.zip",
+              "size": 3453,
+              "sha256": "3f4a4d92fd90535319a7841f65c6cb9cf7bf34983e6dadd7a23332481636fccb"
             }
           ]
         }
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 913,
+      "stars": 914,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 118,
+      "stars": 119,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3613,
+      "stars": 3614,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1901,7 +1901,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 244,
+      "stars": 245,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -1935,7 +1935,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 143,
+      "stars": 144,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
