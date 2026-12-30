@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26514,
+      "stars": 26515,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 958,
+      "stars": 957,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1833,7 +1833,7 @@
       "homepage": "https://github.com/sms1sis/WiFi-Config-Tuner",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 1,
+      "stars": 2,
       "repo": "sms1sis/WiFi-Config-Tuner",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11910,
+      "stars": 11912,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
