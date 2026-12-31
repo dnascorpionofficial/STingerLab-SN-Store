@@ -1,6 +1,6 @@
 # STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
-**59 repos** · **60 modules**
+**58 repos** · **59 modules**
 
 Auto-generated, don't edit. Add or remove in `repos.txt`.
 
@@ -25,7 +25,6 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Duck ToolBox | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
 | Duck ToolBox Lite | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
 | Encore Tweaks | [Rem01Gaming/encore](https://github.com/Rem01Gaming/encore) | Gaming | ✅ |
-| Ferret | [AlirezaParsi/ferret-releases](https://github.com/AlirezaParsi/ferret-releases) | — | ✅ |
 | fgetpriority | [aerath-stuff/fgetpriority](https://github.com/aerath-stuff/fgetpriority) | — | ✅ |
 | GooglePhotos DeVanced | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ✅ |
 | HMA-OSS Zygisk | [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) | RootHide | ✅ |

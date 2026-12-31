@@ -560,40 +560,6 @@
       ]
     },
     {
-      "id": "ferret",
-      "name": "Ferret",
-      "author": "AlirezaParsi",
-      "description": "Memory scanner and code injection tool. 999,999 coins, gems and levels in your games, full health, game speed, save files and GameGuardian scripts. For developers: Lua injection with native and Java access, your own .dex and .so, class names, disassembler and patches.",
-      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-SN-Store/HEAD/modules/icons/AlirezaParsi__ferret-releases.png",
-      "homepage": "https://github.com/AlirezaParsi/ferret-releases",
-      "license": "",
-      "category": "",
-      "stars": 12,
-      "repo": "AlirezaParsi/ferret-releases",
-      "webui": true,
-      "versions": [
-        {
-          "version": "1.1.0",
-          "prerelease": false,
-          "versionCode": 582,
-          "zipUrl": "https://github.com/AlirezaParsi/ferret-releases/releases/download/v1.1.0/Ferret-1.1.0.zip",
-          "changelog": "The biggest update so far. Ferret is a Zygisk module now, opens your games and apps with your own mods in them, and has a new home screen.\nEverything that was free in 1.0.0 is still free.\n\n### Zygisk module\n* Ferret comes as one zip with the app in it. Install it in KernelSU, APatch or Magisk and restart the phone\n* Your mods are in an app before the app itself starts, and only in apps you allowed\n* Mods work without Zygisk too, Ferret picks what your phone can do\n* Your root app tells you when a new version is out and installs it\n* If the phone fails to start three times in a row, the module turns itself off\n* The APK alone is still there for everybody who does not want a module\n\n### Ferret Pro\n* Mods for one app: scripts, Java code and native libraries that run inside it, also for ordinary apps\n* Say what you miss and the AI assistant writes the mod\n* Call the methods of a Unity game yourself, or change what a method does each time the game runs it\n* Mods can have a menu of their own: switches, sliders, numbers and buttons\n* Clock speed, for games that have no speed setting of their own\n* One licence for one phone, works without internet once it is added\n* Only for offline apps. A game with anti-cheat can see mods and ban you, so Ferret asks before the first one\n\n### Home screen\n* Tap a game and it opens with the bubble already on it\n* Lists for running, installed and with mods. Hold an app to close it completely\n* A quick settings tile that floats Ferret or puts it away\n\n### Search and results\n* Undo for results, and choose how many to show\n* Small counters of old Java games are found, also in J2ME Loader\n* Types show the short names you know from GameGuardian\n* Persian numbers and a keypad that reads left to right\n\n### Names\n* The panel says what an app is made with, like Unity, Unreal, Godot, Cocos or GameMaker\n* See and watch who uses a Unity method, with or without playing\n* Start with a tap on Money, Prices, Health or Damage, or save all names of a game to one file\n* Change or hold a value in all objects of a class at once, like the health of every enemy\n* Java names for Android 10 to 17\n\n### Speed and save files\n* Game speed works in more Unity games, and says what is missing when it does not\n* Files a game writes itself can be changed too (XML, JSON, cfg), one search looks in all of them, and one button puts the old file back\n\n### Scripts\n* Add a script from any folder, or get scripts of other players for your game, checked before they show\n* Scripts can read and change the files of the picked game, after asking you once\n\n### AI assistant\n* Shrinks to a small box, so you can play and chat\n* Runs, reads and edits your saved scripts, and writes ones with menus\n* Your own instructions, a second cheaper profile for long searches, and groups for your profiles\n* See how many tokens each profile used today and this month\n* Name, star or lock a saved chat\n* Long chats and Claude cost less\n\n### Community\n* ferret.copg.my has notes and scripts for games, with votes for what works\n\n### Look and feel\n* The panel fits around the notch, the status bar and the keyboard on many more phones, also in landscape\n* Better to read over bright games, settings in groups\n* Persian texts read right, also with English words in them\n\n### Help\n* Make the report in Settings, Help: one file to send when Ferret has a problem. Your AI keys, chats and scripts are not in it\n\n### Fixed\n* Ferret was closed by Android when a big game needed the memory\n* Touches went dead on some Android 12 phones while Ferret drew over the game\n* Crashes in the results list, problems with the bubble tile, Gemini and full screen in landscape\n\nAll changes: [changelog.md](https://github.com/AlirezaParsi/ferret-releases/blob/main/changelog.md)",
-          "changelogUrl": "https://github.com/AlirezaParsi/ferret-releases/releases/tag/v1.1.0",
-          "size": 5713711,
-          "sha256": "855eaefbb4b9f7c1734a779c8533910ced646475bd043c28745009cabd9ecab3",
-          "timestamp": 1798377381000,
-          "assets": [
-            {
-              "name": "Ferret-1.1.0.zip",
-              "zipUrl": "https://github.com/AlirezaParsi/ferret-releases/releases/download/v1.1.0/Ferret-1.1.0.zip",
-              "size": 5713711,
-              "sha256": "855eaefbb4b9f7c1734a779c8533910ced646475bd043c28745009cabd9ecab3"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fgetpriority",
       "name": "fgetpriority",
       "author": "xx, frknkrc44",
@@ -710,7 +676,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2024,
+      "stars": 2025,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
