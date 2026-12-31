@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4917,
+      "stars": 4919,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2026,
+      "stars": 2027,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26558,
+      "stars": 26559,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2776,
+      "stars": 2777,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 917,
+      "stars": 918,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1309,7 +1309,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4271,
+      "stars": 4272,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
