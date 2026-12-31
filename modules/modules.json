@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4925,
+      "stars": 4926,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2028,
+      "stars": 2029,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26563,
+      "stars": 26564,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -882,7 +882,7 @@
       "homepage": "https://github.com/vincentng295/Magic_V2Ray",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 115,
+      "stars": 116,
       "repo": "vincentng295/Magic_V2Ray",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 647,
+      "stars": 648,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 135,
+      "stars": 136,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
