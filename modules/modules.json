@@ -424,7 +424,7 @@
       "homepage": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
       "license": "Apache-2.0",
       "category": "RootHide",
-      "stars": 93,
+      "stars": 94,
       "repo": "flipphoneguy/DirtySepolicy_Bypass",
       "webui": false,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4906,
+      "stars": 4907,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2023,
+      "stars": 2024,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26544,
+      "stars": 26546,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
