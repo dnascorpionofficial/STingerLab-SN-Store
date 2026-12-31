@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26550,
+      "stars": 26551,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 959,
+      "stars": 958,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1417,7 +1417,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2948,
+      "stars": 2947,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 129,
+      "stars": 130,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -1970,6 +1970,7 @@
       "license": "Apache-2.0",
       "category": "",
       "stars": 614,
+      "archived": true,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [

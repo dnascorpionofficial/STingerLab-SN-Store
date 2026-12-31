@@ -63,6 +63,6 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Yet Another Bootloop Protector | [Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector) | Bootloop Protector | ✅ |
 | YukiZygisk | [Rouyashiki/YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | Zygisk | ✅ |
 | ZNNext | [VeryBaaad/ZNNext](https://github.com/VeryBaaad/ZNNext) | — | ✅ |
-| Zygisk - FuseHide | [XiaoTong6666/FuseHide](https://github.com/XiaoTong6666/FuseHide) | — | ✅ |
+| Zygisk - FuseHide | [XiaoTong6666/FuseHide](https://github.com/XiaoTong6666/FuseHide) | — | 🗄️ |
 | Zygisk Next | [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) | Zygisk | ✅ |
 | zygisk-detach | [j-hc/zygisk-detach](https://github.com/j-hc/zygisk-detach) | — | ✅ |
