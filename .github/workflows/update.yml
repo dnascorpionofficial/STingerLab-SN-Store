@@ -3,7 +3,6 @@ name: Update store
 on:
   push:
     paths:
-      - repos.txt
       - scripts/build.py
   workflow_dispatch:
     inputs:
