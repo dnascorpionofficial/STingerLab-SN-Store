@@ -1695,7 +1695,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 150,
+      "stars": 151,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1901,7 +1901,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 245,
+      "stars": 246,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
