@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2775,
+      "stars": 2776,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 915,
+      "stars": 916,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 130,
+      "stars": 131,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -2004,7 +2004,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11935,
+      "stars": 11933,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
@@ -2072,7 +2072,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 462,
+      "stars": 463,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
