@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2778,
+      "stars": 2779,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 919,
+      "stars": 920,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1309,7 +1309,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4273,
+      "stars": 4274,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11938,
+      "stars": 11939,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
