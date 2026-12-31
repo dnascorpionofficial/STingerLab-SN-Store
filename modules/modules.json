@@ -390,7 +390,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 987,
+      "stars": 988,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4907,
+      "stars": 4909,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26547,
+      "stars": 26549,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1417,7 +1417,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2947,
+      "stars": 2948,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1901,7 +1901,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 246,
+      "stars": 247,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11935,
+      "stars": 11936,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
