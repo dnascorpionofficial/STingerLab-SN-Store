@@ -112,7 +112,7 @@
       "homepage": "https://github.com/fatalcoder524/AK3-Sync",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 19,
+      "stars": 20,
       "repo": "fatalcoder524/AK3-Sync",
       "webui": true,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4922,
+      "stars": 4923,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26561,
+      "stars": 26563,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 648,
+      "stars": 647,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1309,7 +1309,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4272,
+      "stars": 4273,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
