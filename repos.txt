@@ -12,5 +12,5 @@ ADD_REPOS BELOW 👇
 2.
 
 REMOVE_REPOS BELOW 👇
-1.
+1. https://github.com/AlirezaParsi/ferret-releases
 2.
