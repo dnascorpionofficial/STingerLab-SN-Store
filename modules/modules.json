@@ -464,7 +464,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 575,
+      "stars": 576,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -499,7 +499,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 575,
+      "stars": 576,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4905,
+      "stars": 4906,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26543,
+      "stars": 26544,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2774,
+      "stars": 2775,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1024,7 +1024,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 646,
+      "stars": 647,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
