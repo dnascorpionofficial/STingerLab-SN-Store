@@ -8,8 +8,8 @@ STingerLab-SN Store by dnascorpionofficial
 # https://github.com/owner/name.git
 
 ADD_REPOS BELOW 👇
-1. https://github.com/AlirezaParsi/NextBoard
-2. https://github.com/AlirezaParsi/ferret-releases
+1.
+2.
 
 REMOVE_REPOS BELOW 👇
 1.

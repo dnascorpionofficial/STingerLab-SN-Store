@@ -1,6 +1,6 @@
 # STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
-**57 repos** · **58 modules**
+**59 repos** · **60 modules**
 
 Auto-generated, don't edit. Add or remove in `repos.txt`.
 
@@ -25,6 +25,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Duck ToolBox | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
 | Duck ToolBox Lite | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
 | Encore Tweaks | [Rem01Gaming/encore](https://github.com/Rem01Gaming/encore) | Gaming | ✅ |
+| Ferret | [AlirezaParsi/ferret-releases](https://github.com/AlirezaParsi/ferret-releases) | — | ✅ |
 | fgetpriority | [aerath-stuff/fgetpriority](https://github.com/aerath-stuff/fgetpriority) | — | ✅ |
 | GooglePhotos DeVanced | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ✅ |
 | HMA-OSS Zygisk | [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) | RootHide | ✅ |
@@ -35,6 +36,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Magic Mount-rs | [Tools-cx-app/meta-magic_mount-rs](https://github.com/Tools-cx-app/meta-magic_mount-rs) | MetaModule | ✅ |
 | Magic V2Ray | [vincentng295/Magic_V2Ray](https://github.com/vincentng295/Magic_V2Ray) | — | ✅ |
 | NeoZygisk | [JingMatrix/NeoZygisk](https://github.com/JingMatrix/NeoZygisk) | Zygisk | ✅ |
+| NextBoard | [AlirezaParsi/NextBoard](https://github.com/AlirezaParsi/NextBoard) | — | ✅ |
 | NoMount | [maxsteeel/nomount](https://github.com/maxsteeel/nomount) | MetaModule | ✅ |
 | NoShot Zygisk | [LyraVoid/NoShot](https://github.com/LyraVoid/NoShot) | — | ✅ |
 | NyaZygisk | [HSSkyBoy/NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk) | Zygisk | ✅ |
