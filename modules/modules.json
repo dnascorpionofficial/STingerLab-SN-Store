@@ -214,7 +214,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1633,
+      "stars": 1634,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4921,
+      "stars": 4922,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 918,
+      "stars": 919,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 133,
+      "stars": 134,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
