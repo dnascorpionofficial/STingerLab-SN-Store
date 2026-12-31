@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26551,
+      "stars": 26552,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 131,
+      "stars": 132,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -1901,7 +1901,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "Zygisk",
-      "stars": 247,
+      "stars": 248,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
@@ -2072,7 +2072,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 463,
+      "stars": 462,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
