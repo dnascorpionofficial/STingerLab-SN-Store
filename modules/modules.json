@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 958,
+      "stars": 959,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 128,
+      "stars": 129,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11934,
+      "stars": 11935,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
