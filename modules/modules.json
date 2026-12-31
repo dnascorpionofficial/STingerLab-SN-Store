@@ -390,7 +390,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 986,
+      "stars": 987,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26536,
+      "stars": 26541,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
