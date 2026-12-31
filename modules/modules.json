@@ -1451,7 +1451,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2947,
+      "stars": 2948,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1700,21 +1700,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.22",
+          "version": "v1.23",
           "prerelease": false,
-          "versionCode": 102200,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip",
-          "changelog": "- An app that already had root on a recent KernelSU could still open without it. It now asks for root through the current KernelSU interface as well.\n- A value that cannot be read says Unknown, with a retry, instead of an endless spinner or a No that was never read. This also applies to the exported report.\n- The Wallet reset confirms its own result: it checks that the old attestation did not come back before it reports success, in the app and in the WebUI.\n- The WebUI stays responsive while it reads, exports or resets, and a page closed halfway leaves no database copy behind.\n- The self-update is more careful. It recovers from an interrupted update or a full disk, never goes back to an older version, and with the boot check turned off it only finishes what was already prepared. The verification of each update is stricter too. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The bundled sqlite3 is now compiled from the official SQLite source and carries no extra libraries. The module and the app read the same databases with a smaller, reproducible and auditable binary that also runs on Android 8.\n- Installing stops when the zip is cut short or the integrity check cannot run, and files written by the module are never writable by other users.\n- The WebUI fits narrow and low screens in every language, works on older WebViews, and can be used with a keyboard or a screen reader. The app now appears in the per-app language settings of Android 13 and later.\n- All 22 languages were reviewed, in the app, the WebUI and the documentation, and the user guide now quotes the labels exactly as the screen shows them.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.22",
-          "size": 4227158,
-          "sha256": "063a9f0dbde05a8120c886f9e38f41d4ad0ef9b13dd3b25cb8531d3c0aec717f",
-          "timestamp": 1798481652000,
+          "versionCode": 102300,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip",
+          "changelog": "- Google Pay: when it has blocked your device, the Wallet tab now shows the reason and the time it saved. It also explains that the block can come back without a new check, and that it is separate from the Wallet attestation. Both values go into the exported report.\n- A reading that fails says Unknown on every row, in the app and in the WebUI, and a slow answer no longer counts as a failed one.\n- RCS: the carrier entitlement is read from the package manager and shown as Yes or No. In the exported report it is now true or false.\n- The Wallet reset keeps your other settings even when Play services stops in the middle of a write.\n- Screen readers now read each row in one stop, with the answer before the explanation, and section titles are announced as headings.\n- The app: colours, scrolling and system bars follow the chosen theme, and swiping between tabs follows right-to-left languages. Its root helper is aligned for 16 KB memory pages.\n- The WebUI: a long name wraps instead of covering its value, dialogs fit low screens, and spacing is correct on older WebViews.\n- The self-update also works on devices without curl, and on a full disk it changes nothing instead of stopping halfway. New update settings are filled in when the module is installed. The updater itself is only replaced by installing the zip, so install this version that way once.\n- The new texts are in all 22 languages, and Arabic and Persian documents keep their direction on GitHub.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.23",
+          "size": 4241615,
+          "sha256": "853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b",
+          "timestamp": 1798735780000,
           "assets": [
             {
-              "name": "VDGoogle-WebUI-v1.22.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.22/VDGoogle-WebUI-v1.22.zip",
-              "size": 4227158,
-              "sha256": "063a9f0dbde05a8120c886f9e38f41d4ad0ef9b13dd3b25cb8531d3c0aec717f"
+              "name": "VDGoogle-WebUI-v1.23.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.23/VDGoogle-WebUI-v1.23.zip",
+              "size": 4241615,
+              "sha256": "853b5cc2129d96463749a29405849c0ea3ba09754a912915cffc3236606b0a3b"
             }
           ]
         }
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11937,
+      "stars": 11938,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
