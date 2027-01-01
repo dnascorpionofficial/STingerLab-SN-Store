@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7817,
+      "stars": 7816,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26599,
+      "stars": 26600,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1092,7 +1092,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 969,
+      "stars": 970,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
