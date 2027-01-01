@@ -607,21 +607,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "v8.2.1.1030128190 (patches 2.0.0.mpp)",
+          "version": "v8.2.1.1030128190 (patches 2.0.1.mpp)",
           "prerelease": false,
-          "versionCode": 20221142,
-          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221142/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
-          "changelog": "GooglePhotos: 8.2.1.1030128190  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: RookieEnough/De-Vanced/patches-2.0.0.mpp  \n[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    \n\nSkipped:  \nPatches: MorpheApp/morphe-patches/patches-2.8.0.mpp  \nPatches: crimera/piko/patches-3.13.0.mpp",
-          "changelogUrl": "https://github.com/j-hc/revanced-magisk-module/releases/tag/20221142",
-          "size": 228275793,
-          "sha256": "b386cd0bbadcdf4d8b44c5699cb3858cbb3baadca0682ea35fa02bf69e173609",
-          "timestamp": 1798301227000,
+          "versionCode": 20221144,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221144/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
+          "changelog": "GooglePhotos: 8.2.1.1030128190  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.14.0-dev.4.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.14.0-dev.4)\n\nPatches: RookieEnough/De-Vanced/patches-2.0.1.mpp  \n[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-all.jar    \n\nSkipped:  \nPatches: MorpheApp/morphe-patches/patches-2.8.0.mpp",
+          "changelogUrl": "https://github.com/j-hc/revanced-magisk-module/releases/tag/20221144",
+          "size": 228274019,
+          "sha256": "ebcbe784a49baf16b92816635b4f60775b13bd00433965c484bcafd289c427ed",
+          "timestamp": 1798819590000,
           "assets": [
             {
               "name": "googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
-              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221142/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
-              "size": 228275793,
-              "sha256": "b386cd0bbadcdf4d8b44c5699cb3858cbb3baadca0682ea35fa02bf69e173609"
+              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221144/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
+              "size": 228274019,
+              "sha256": "ebcbe784a49baf16b92816635b4f60775b13bd00433965c484bcafd289c427ed"
             }
           ]
         }
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26595,
+      "stars": 26596,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 921,
+      "stars": 922,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1092,7 +1092,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 968,
+      "stars": 969,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1451,7 +1451,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2953,
+      "stars": 2952,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
