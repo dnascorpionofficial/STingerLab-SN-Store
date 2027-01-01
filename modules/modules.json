@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2782,
+      "stars": 2783,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1200,7 +1200,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4843,
+      "stars": 4844,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3619,
+      "stars": 3620,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1593,7 +1593,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6589,
+      "stars": 6590,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1627,7 +1627,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1663,
+      "stars": 1664,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1827,7 +1827,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13737,
+      "stars": 13738,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
