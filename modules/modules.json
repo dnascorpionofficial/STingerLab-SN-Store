@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1259,
+      "stars": 1260,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26583,
+      "stars": 26585,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1827,7 +1827,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13732,
+      "stars": 13733,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
