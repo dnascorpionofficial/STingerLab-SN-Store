@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4940,
+      "stars": 4942,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -961,21 +961,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.0.9",
+          "version": "1.1.0",
           "prerelease": false,
-          "versionCode": 115,
-          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip",
-          "changelog": "### Fixed\n* The button was missing after a restart on some phones, until Gboard started again\n* While the phone is locked, nobody can open your clips, Scan or Fix it\n* Tapping \"Write a report\" many times could turn NextBoard off",
-          "changelogUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.0.9",
-          "size": 513670,
-          "sha256": "84e73eba598786cdb13a53a77515a3d1f42ef5ea84b4f91afc6e3cd30e512086",
-          "timestamp": 1798714783000,
+          "versionCode": 122,
+          "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.1.0/NextBoard-1.1.0.zip",
+          "changelog": "### New: Format\n* **Bold, code, lists, links** and more with one tap\n* Writes them the way GitHub, .md files, Telegram, WhatsApp or Discord want\n* Changes only what you selected, or the word at the cursor\n* A second tap takes it off again\n* Works in Termux too\n\nOpen it from the Edit page or the NextBoard menu.\n\n### Also new\n* **Paste as code:** hold a clip\n* **Calmer bar:** Symbols and Fonts moved to the NextBoard menu\n\n### Fixed\n* Short messages were hidden when Gboard's notifications are off",
+          "changelogUrl": "https://github.com/AlirezaParsi/NextBoard/releases/tag/v1.1.0",
+          "size": 534019,
+          "sha256": "5388add1c5d9638b2ba80679da1f952e043ff0d80de4a841861914aaa73e9ad8",
+          "timestamp": 1798815767000,
           "assets": [
             {
-              "name": "NextBoard-1.0.9.zip",
-              "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.0.9/NextBoard-1.0.9.zip",
-              "size": 513670,
-              "sha256": "84e73eba598786cdb13a53a77515a3d1f42ef5ea84b4f91afc6e3cd30e512086"
+              "name": "NextBoard-1.1.0.zip",
+              "zipUrl": "https://github.com/AlirezaParsi/NextBoard/releases/download/v1.1.0/NextBoard-1.1.0.zip",
+              "size": 534019,
+              "sha256": "5388add1c5d9638b2ba80679da1f952e043ff0d80de4a841861914aaa73e9ad8"
             }
           ]
         }
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 920,
+      "stars": 921,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 650,
+      "stars": 651,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
