@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4931,
+      "stars": 4932,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/AlirezaParsi/NextBoard",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 26,
+      "stars": 27,
       "repo": "AlirezaParsi/NextBoard",
       "webui": true,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 649,
+      "stars": 650,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4396,
+      "stars": 4397,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1234,7 +1234,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 532,
+      "stars": 533,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1451,7 +1451,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2948,
+      "stars": 2949,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11953,
+      "stars": 11954,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
