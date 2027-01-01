@@ -1695,7 +1695,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 185,
+      "stars": 186,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11955,
+      "stars": 11956,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
