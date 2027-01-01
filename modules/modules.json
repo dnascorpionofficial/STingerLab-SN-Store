@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26597,
+      "stars": 26598,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -882,7 +882,7 @@
       "homepage": "https://github.com/vincentng295/Magic_V2Ray",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 117,
+      "stars": 118,
       "repo": "vincentng295/Magic_V2Ray",
       "webui": false,
       "versions": [
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 587,
+      "stars": 588,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11966,
+      "stars": 11967,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
