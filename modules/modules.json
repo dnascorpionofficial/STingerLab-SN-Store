@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1257,
+      "stars": 1258,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26578,
+      "stars": 26579,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1695,7 +1695,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 184,
+      "stars": 185,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11952,
+      "stars": 11953,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
