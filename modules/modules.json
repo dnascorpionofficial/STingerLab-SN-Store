@@ -824,7 +824,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 696,
+      "stars": 697,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 923,
+      "stars": 924,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11973,
+      "stars": 11974,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
