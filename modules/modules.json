@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26570,
+      "stars": 26571,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2780,
+      "stars": 2779,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/AlirezaParsi/NextBoard",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 23,
+      "stars": 24,
       "repo": "AlirezaParsi/NextBoard",
       "webui": true,
       "versions": [
@@ -1200,7 +1200,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4841,
+      "stars": 4842,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 145,
+      "stars": 144,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11946,
+      "stars": 11947,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
