@@ -1234,7 +1234,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 533,
+      "stars": 532,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1793,7 +1793,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 57,
+      "stars": 58,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11944,
+      "stars": 11945,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
