@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7818,
+      "stars": 7817,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 922,
+      "stars": 923,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1243,7 +1243,7 @@
           "prerelease": false,
           "versionCode": 820,
           "zipUrl": "https://github.com/ZG089/Re-Malwack/releases/download/v8.2/Re-Malwack_v8.2.zip",
-          "changelog": "### Bug Fixes\n\n**Core**\n- Fixed idle protection status handling (the stage after un-idling)\n- Fixed emoji placement behind \"Profile\" text\n\n**WebUI**\n- Fixed logo rendering faliure issue that caused WebUI failing to load\n\n### General Changes\n\n**Code Quality & Maintenance**\n- Create counts directory for storing blocked entries counts when running service.sh\n\n\n\n---\n\n### 🌐 Community\n\n[![Telegram Support group](https://img.shields.io/badge/Re--Malwack_Community-252850?style=for-the-badge&color=blue&logo=telegram&logoColor=white)](https://t.me/Re_Malwack) [![Discord Server](https://img.shields.io/discord/1463971306054881302?style=for-the-badge&logo=discord&label=Re-Malwack%20Community&color=7289da&logoColor=white)](https://discord.gg/6fgQCJWY2F) [![XDA Support thread](https://img.shields.io/badge/XDA_Support_thread-252850?style=for-the-badge&color=gray&logo=xdadevelopers)](https://xdaforums.com/t/re-malwack-revival-of-malwack-module.4690049/) [![Projects Channel on Telegram](https://img.shields.io/badge/Follow_Channel-ZGX_Projects-252850?style=for-the-badge&color=blue&logo=telegram)](https://t.me/zgx_projects)\n\n---\n\n### ☕ Support Development\n\n[![Donation](https://img.shields.io/badge/Support%20Development-black?style=for-the-badge&logo=buymeacoffee&logoColor=black&logoSize=auto&color=%23FFDD00)](https://buymeacoffee.com/zg089)",
+          "changelog": "### Bug Fixes\n\n**Core**\n- Fixed idle protection status handling (the stage after un-idling)\n- Fixed emoji placement behind \"Profile\" text\n\n**WebUI**\n- Fixed logo rendering faliure issue that caused WebUI failing to load\n\n### General Changes\n\n**Code Quality & Maintenance**\n- Create counts directory for storing blocked entries counts when running service.sh\n\n---\n\n### ☕ Support Development\n\n[![Donation](https://img.shields.io/badge/Support%20Development-black?style=for-the-badge&logo=buymeacoffee&logoColor=black&logoSize=auto&color=%23FFDD00)](https://buymeacoffee.com/zg089)",
           "changelogUrl": "https://github.com/ZG089/Re-Malwack/releases/tag/v8.2",
           "size": 2843070,
           "sha256": "687100afaa9172a472f343509a84ca6ffbad92f514c4da75a7f9a0739c7a7290",
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 399,
+      "stars": 400,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -2072,7 +2072,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2262,
+      "stars": 2261,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
