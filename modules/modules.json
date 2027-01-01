@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 2029,
+      "stars": 2030,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -1383,7 +1383,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2897,
+      "stars": 2898,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 614,
+      "stars": 615,
       "archived": true,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11959,
+      "stars": 11961,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
