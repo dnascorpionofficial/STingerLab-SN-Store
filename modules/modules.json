@@ -390,7 +390,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 988,
+      "stars": 989,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11958,
+      "stars": 11959,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
