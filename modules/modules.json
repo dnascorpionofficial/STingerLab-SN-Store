@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26616,
+      "stars": 26617,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1092,7 +1092,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 974,
+      "stars": 975,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1349,7 +1349,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 589,
+      "stars": 590,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1627,7 +1627,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1664,
+      "stars": 1665,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11980,
+      "stars": 11981,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
