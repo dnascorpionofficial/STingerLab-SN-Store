@@ -1422,21 +1422,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.8.2",
+          "version": "v1.0.0",
           "prerelease": false,
-          "versionCode": 187,
-          "zipUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/download/v0.8.2/teeforge_cd-v0.8.2.zip",
-          "changelog": "## TeeForge-CD v0.8.2\n\n### 构建信息 Build Info\n- Version: `v0.8.2`\n- Version Code: `187`\n- Commit: `d4a70da8bbc3083e01eb98a4ed65bb2d6c265b25`\n\n### 更新内容 Changes\n- d4a70da release: v0.8.2（Action Keybox 来源顺序）\n- b181356 fix(action): Keybox 来源改为远程公共密钥池优先\n- 1abf524 keybox: sync status 2026-11-16 [auto]\n- d8dba6d keybox: sync status 2026-11-13 [auto]\n- 1e85716 keybox: sync status 2026-11-06 [auto]\n\n### 安装 Installation\n1. 下载 `teeforge_cd-v0.8.2.zip`\n2. 在 Magisk/KernelSU 中安装\n\n### 下载 Download\n| 文件 File | 说明 Description |\n|----------|-----------------|\n| teeforge_cd-v0.8.2.zip | Magisk 模块安装包 |\n| teeforge | 独立二进制（调试用）|",
-          "changelogUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/tag/v0.8.2",
-          "size": 3006709,
-          "sha256": "49834b3d37cd50399a432459a55fd293b1b289b3479ecdd13bd636e37179db48",
-          "timestamp": 1794932589000,
+          "versionCode": 202,
+          "zipUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/download/v1.0.0/teeforge_cd-v1.0.0.zip",
+          "changelog": "# 🚀 TeeForge-CD v1.0.0\n\n> **从 `v0.8.2` 直接跃升至 `v1.0.0` —— 架构底座、运行机制与工程体系的全面重塑。**\n\n继 Rust 四 ABI 核心、WebUI v2、设备端 RKP 签发与独立弱隐引擎相继落地之后，TeeForge-CD 迎来迄今最彻底的一次系统级重构，正式迈入 `1.0` 时代。以统一抽象、清晰状态机、有界容错与严谨工程门禁为基石，`v1.0.0` 开启 TeeForge-CD 首个长期里程碑篇章。\n\n---\n\n## 🏛️ 核心架构重构 · Backend Architecture Overhaul\n\n`v1.0.0` 彻底重写了后端适配层，将分散的适配判断收拢为单一真相源：\n\n- **静态后端注册表（`backend/`）**：将 **Tricky Store**、**TEESimulator-RS**、**TEESimulator** 与 **Oh My Keymint (OMK)** 四大后端的身份声明、探测逻辑、渲染适配与能力位收拢进编译期封闭枚举与静态注册表，由 `target`、`keybox`、`info` 统一分发，在编译期消除分支遗漏。\n- **五态探测状态机**：建立 `Ready` / `NotInstalled` / `Disabled` / `Uninitialized` / `Broken` 五态模型，清晰表达每一次跳过与中止——未安装静默跳过、未初始化明确告警、路径异常或权限损坏直接中止事务。\n- **正交写/备份策略**：将权限与元数据策略（`Standard` / `Private0600` / `PreserveMetadata`）与备份命名策略（`None` / `DotBak` / `TeeforgeBak`）彻底解耦；私密 Keybox 采用 `0600` 原子提交，OMK 通过 `O_NOFOLLOW` 单 fd 完整保留 UID/GID/mode/SELinux 上下文并生成专属 `.teeforge.bak` 备份。\n- **可扩展性跃迁**：借助注册表与策略分发，**新增一套后端的改动面从 12+ 处压缩至 2 处**（实现后端适配 + 注册表登记）。\n\n---\n\n## ✨ 体验焕新 · Experience & Usability\n\n- **安装日志脱胎换骨**：重写 `customize.sh` 为 **5 阶段**纯 ASCII 分级输出（`[1/5]`–`[5/5]`，`[OK]` / `[INFO]` / `[SKIP]` / `[WARN]` / `[FAIL]`），直观呈现完整性校验、ABI、Root 环境、配置保留与每个后端的真实状态，彻底告别 `OMK: 0` 式晦涩输出；同步停写 `sys.conf` 废弃死键，提升运行时日志与模块描述的时间可读性。\n- **拥抱管理器原生更新**：正式移除 WebUI「模块与更新」页与 CLI `--self-update`，WebUI 精简聚焦 **Home / Target / Keybox / RKP** 四大核心视图，升级全面交由 **KernelSU / Magisk / APatch** 通过 `updateJson` 原生完成，更轻量、更契合 Root 生态标准。\n- **RKP 证书有效期可视化**：签发与查看产物时自动解析证书链叶子 `not_before` 与全链最早 `not_after`（兼容回读旧产物 `cert-chain.pem`），在 `--rkp-status`、`--rkp-artifacts` 与 WebUI 中直接呈现证书有效区间与过期状态。\n- **RKP Probe 变体可配置**：新增 `--rkp-variant <name>` 与 `config.conf` 的 `rkp_ta_variant` 配置项，不同高通固件可直接复用 `--rkp-probe` 探测出的有效调用约定；默认 `auto` 模式在 `baseline` 空响应时自动回退至 `zero-buffer`。\n\n---\n\n## ⚡ 性能、体积与启动保障 · Performance, Footprint & Boot Safety\n\n- **定向裁剪瘦身**：针对非 `arm64` 目标（`armeabi-v7a`、`x86`、`x86_64`）通过条件依赖裁剪 `p256`、`ciborium` 等 RKP 密码学与签发实现，保留只读诊断与产物管理，四 ABI 完整模块包体积从 **5.16 MB 降至 4.82 MB**。\n- **告别 4.5 分钟断网假死**：远程 Keybox 与 RKP 传输层精准区分「工具不可用」与「真实传输故障（断网/DNS/超时）」，后者即刻快速失败、不再跨下载工具级联重复超时，并加入单请求总预算（Keybox 25s / RKP 35s）；WebUI 同步将长操作回退超时放宽至 90–180s，实现断网速退、弱网不误杀。\n- **跨进程 `flock` 互斥保护**：基于 `/data/adb/teeforge/.lock`（`O_NOFOLLOW`）建立跨进程文件锁，**联网下载与 TA 签发全部在锁外执行，仅本地落盘提交持锁**，在防止并发写入冲突的同时不让网络阻塞拖慢其他操作。\n- **`teeforge-hide` 全面加固**：\n  - **启动超时熔断**：为同步阻塞开机的 `early` 阶段设立 **15 秒全局 deadline**（`late` 阶段 30 秒）与连续 2 次超时熔断，保障属性服务异常时系统顺畅启动。\n  - **消除启动暴露窗口**：将 `late` 阶段二次加固前移至 `sys.boot_completed=1` 后的第一时间（先于模块描述与目标应用生成），移除冗余等待窗口。\n  - **更精准的属性策略**：保留 `ro.oem_unlock_supported` 与 `ro.crypto.state` 原值以兼顾零售锁机与 DFE ROM；停止删除 `build.prop` 中的 `ro.build.selinux`，避免留下属性 trie 删除痕迹；当指纹含 `userdebug`/`eng`/`test-keys`/`dev-keys` 时默认跳过 `build.type`/`build.tags` 改写并提示（可通过 `blhide_force_build=1` 显式开启）；`resetprop -n` 能力仅在明确返回 usage 错误时缓存，`persist.*` 始终保持内存态修改、不回退写盘。\n\n---\n\n## 🛡️ 可靠性与关键修复 · Reliability & Bug Fixes\n\n本次重构同步清扫了一批长期潜伏的关键缺陷：\n\n- **修复升级误删 RKP 私钥与产物**：升级选择「保留配置」（含超时与音量键不可用默认保留路径）时，完整保留 `config.conf`、`target-selection.json` 与整个 `RKP/` 目录，仅清理日志、缓存与运行时状态。\n- **修复全新安装误报「无配置文件，清除目录」**：新增 `--rootdetect --no-save` 只读探测，避免安装器在检查历史安装前提前创建 `/data/adb/teeforge/` 触发误判。\n- **修复 RKP 全部 13 条 TA 错误码解释不可达**：修正 WebUI `RkpPage` 错误展示顺序被通用 `hint` 短路的问题，补齐三语字典缺失键，并在主机单测中锁定 Rust `with_hint()` 与三语字典的键与占位符一致性。\n- **修复 Target 页切换手动模式可能覆写选集**：引入数据同步门控，切换 `manual` 后若拉取列表失败立即回滚模式并锁定编辑与应用，防止全量应用列表覆盖历史手选集合。\n- **修复 `teeforge-hide` 回退抓取必定失败**：`dump_resetprop` 同时兼容标准 `[k]: [v]`（含跨行值）与 `k=v` 格式，确保 `getprop` 异常时回退基线稳定可用。\n\n---\n\n## ⚙️ 工程化与质量保障 · Engineering & Quality\n\n- **前端类型门禁入 CI**：WebUI 接入 `vue-tsc --noEmit` 类型检查作为 CI 必过门禁，前后端 JSON 契约变更在合并前即被捕获。\n- **构建链与供应链加固**：修复 `xtask` 覆盖 `NPM_CONFIG_CACHE` 导致的 CI npm 缓存失效问题；全部 GitHub Actions 工作流（CI / Dev / Release / Keybox Sync）依赖 **100% 锁定完整 Commit SHA**。\n- **开源合规随包分发**：根目录 `LICENSE`（GNU GPL-3.0-or-later）正式纳入模块 ZIP 归档随包分发。\n- **203 项自动化测试 + 多轮独立审查**：工作区自动化测试扩充至 **203 项**；重构全程经过多轮独立代码审查，检出的 **7 个 Blocking 级问题**全部完成二次深度修复与回归验证。\n\n---\n\n## 📦 安装与升级 · Installation & Upgrade\n\n### 安装方式\n1. 从本页 Assets 下载发布包 `teeforge_cd-v1.0.0.zip`。\n2. 在 **Magisk / KernelSU / APatch** 管理器中刷入模块 ZIP 并重启。\n3. 后续版本可直接在对应 Root 管理器内通过 `updateJson` 检测并更新。\n\n> [!IMPORTANT]\n> **从 `v0.8.x` 升级**\n> - **破坏性变更**：WebUI「模块与更新」页与 CLI `--self-update` 已正式移除，后续升级统一通过 Root 管理器原生更新完成。\n> - **数据保留**：覆盖刷入时按「音量+」或等待 10 秒，默认保留 `config.conf`、`target-selection.json` 与 `RKP/` 本机产物。\n> - **OMK 状态刷新**：若后续新安装或启用了 Oh My Keymint，重新刷入 TeeForge-CD 即可刷新安装期探测状态。\n\n---\n\n## 🙏 致谢 · Acknowledgements\n\nTeeForge-CD `v1.0.0` 的诞生离不开以下优秀的开源项目与社区生态：\n\n- **Root 基础设施**：[Magisk](https://github.com/topjohnwu/Magisk)、[KernelSU](https://github.com/tiann/KernelSU)、[APatch](https://github.com/bmax121/APatch)\n- **兼容后端生态**：[Tricky Store](https://github.com/5ec1cff/TrickyStore)、[TEESimulator](https://github.com/JingMatrix/TEESimulator)、[TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS)、[Oh My Keymint](https://github.com/qwq233/OhMyKeymint)\n- **设备端 RKP 上游参考**：[Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox)（RKP 签发流程、CSR_V2 帧格式与证书链校验，MIT）\n\n感谢每一位在测试版中积极反馈问题、提供日志与建议的社区伙伴——欢迎来到 **TeeForge-CD v1.0.0**！",
+          "changelogUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/tag/v1.0.0",
+          "size": 2851891,
+          "sha256": "b8425b46e0d663b82b88cbbd65c0beeb938fb877ff58e2b5e6f63d5c2262a008",
+          "timestamp": 1798893126000,
           "assets": [
             {
-              "name": "teeforge_cd-v0.8.2.zip",
-              "zipUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/download/v0.8.2/teeforge_cd-v0.8.2.zip",
-              "size": 3006709,
-              "sha256": "49834b3d37cd50399a432459a55fd293b1b289b3479ecdd13bd636e37179db48"
+              "name": "teeforge_cd-v1.0.0.zip",
+              "zipUrl": "https://github.com/mcxiaochenn/TeeForge-CD/releases/download/v1.0.0/teeforge_cd-v1.0.0.zip",
+              "size": 2851891,
+              "sha256": "b8425b46e0d663b82b88cbbd65c0beeb938fb877ff58e2b5e6f63d5c2262a008"
             }
           ]
         }
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 142,
+      "stars": 143,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11983,
+      "stars": 11984,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
