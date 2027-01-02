@@ -3,7 +3,7 @@
   "modules": [
     {
       "id": "brene",
-      "name": ".BRENE - SUSFS",
+      "name": ".BRENE",
       "author": "rrr333nnn333, simonpunk, KOWX712",
       "description": "Root hiding module for KernelSU with SUSFS support and more",
       "icon": "",
@@ -15,21 +15,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.0.79",
+          "version": "v0.0.80",
           "prerelease": false,
-          "versionCode": 79,
-          "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip",
-          "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\n\n⚫ Revert \"drop: Spoof verified boot hash property\"\n⚫ improve: move Verified Boot Hash Property spoofing to post-fs-data stage\n⚫ add: BreZygisk Unmount toggle\n⚫ disable: Hide third party apps\n⚫ webui: fix: BreZygisk Unmount file not being created\n⚫ add: Hide ADB socket\n⚫ improve: Hide KernelSU directories: add com.resukisu.resukisu.dev package name\n⚫ webui: add BetterKnownInstalled (BKI) module (detectable module)\n⚫ webui: update the Integrity Box module id\n⚫ webui: minor changes\n\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.78...v0.0.79",
-          "changelogUrl": "https://github.com/rrr333nnn333/BRENE/releases/tag/v0.0.79",
-          "size": 122813,
-          "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc",
-          "timestamp": 1797863830000,
+          "versionCode": 80,
+          "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.80/BRENE-v0.0.80.zip",
+          "changelog": "Supports SUSFS 2.2.0, 2.3.0, 2.4.0 and 2.4.0+ (2.5.0?)\n\n⚫ webui: add NM File Hide module to incompatible/untested modules\n⚫ add: \"Expose sus paths to root allowed apps\" toggle\n⚫ webui: drop BreWheel module\n⚫ improve: Hide KernelSU directories: add com.rrr333nnn333.breksu package name\n⚫ webui: move \"Hide OEM unlocking toggle\" to advanced section\n⚫ change: some default configs\n⚫ Revert \"add: \"Expose sus paths to root allowed apps\" toggle\"\n⚫ improve: update susfs binary\n⚫ drop: kernel umount support\n⚫ drop: Hide framework-res.apk\n⚫ webui: reduce md-switch scale\n\n**Full Changelog**: https://github.com/rrr333nnn333/BRENE/compare/v0.0.79...v0.0.80",
+          "changelogUrl": "https://github.com/rrr333nnn333/BRENE/releases/tag/v0.0.80",
+          "size": 122228,
+          "sha256": "9ff9b72286b00be3321f985ba6983fec55dc381f1f9fa5bafcc2900795a7633b",
+          "timestamp": 1798870605000,
           "assets": [
             {
-              "name": "BRENE-v0.0.79.zip",
-              "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.79/BRENE-v0.0.79.zip",
-              "size": 122813,
-              "sha256": "9dec830f5e9bb4f256d48c87b12b4c9a9ae10c6b87951b1f89b4d29d3fd52abc"
+              "name": "BRENE-v0.0.80.zip",
+              "zipUrl": "https://github.com/rrr333nnn333/BRENE/releases/download/v0.0.80/BRENE-v0.0.80.zip",
+              "size": 122228,
+              "sha256": "9ff9b72286b00be3321f985ba6983fec55dc381f1f9fa5bafcc2900795a7633b"
             }
           ]
         }
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26612,
+      "stars": 26613,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -824,7 +824,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 698,
+      "stars": 699,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 925,
+      "stars": 926,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -2003,7 +2003,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 614,
+      "stars": 613,
       "archived": true,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11979,
+      "stars": 11980,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [

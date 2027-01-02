@@ -14,7 +14,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | BCR | [chenxiaolong/BCR](https://github.com/chenxiaolong/BCR) | CallRecorder | ✅ |
 | BetterKnownInstalled (BKI) | [Pixel-Props/BetterKnownInstalled](https://github.com/Pixel-Props/BetterKnownInstalled) | — | ✅ |
 | bindhosts | [bindhosts/bindhosts](https://github.com/bindhosts/bindhosts) | Adblocker | ✅ |
-| .BRENE - SUSFS | [rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE) | SuSFS | ✅ |
+| .BRENE | [rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE) | SuSFS | ✅ |
 | Cofflon | [LyraVoid/Cofflon](https://github.com/LyraVoid/Cofflon) | — | ✅ |
 | ✨ COPG SPOOF ✨ | [AlirezaParsi/COPG](https://github.com/AlirezaParsi/COPG) | Spoofs | ✅ |
 | COPG-VD | [VD171/COPG-VD](https://github.com/VD171/COPG-VD) | Spoofs | ✅ |
