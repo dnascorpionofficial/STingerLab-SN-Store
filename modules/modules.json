@@ -322,7 +322,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1266,
+      "stars": 1267,
       "repo": "ITxiao6666/CustomMyKeymint",
       "webui": true,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4957,
+      "stars": 4958,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2783,
+      "stars": 2782,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1092,7 +1092,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 972,
+      "stars": 973,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1729,7 +1729,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 155,
+      "stars": 156,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
