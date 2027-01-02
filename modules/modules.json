@@ -956,7 +956,7 @@
       "homepage": "https://github.com/AlirezaParsi/NextBoard",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 30,
+      "stars": 31,
       "repo": "AlirezaParsi/NextBoard",
       "webui": true,
       "versions": [
@@ -1200,7 +1200,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4844,
+      "stars": 4843,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [

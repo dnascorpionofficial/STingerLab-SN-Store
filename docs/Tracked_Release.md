@@ -9,7 +9,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Module | Repo | Category | Status |
 |---|---|---|---|
 | ADB Disabler | [Shuos118/ADB-Disabler](https://github.com/Shuos118/ADB-Disabler) | — | ✅ |
-| Advanced Charging Controller (ACC) with WebUI | [Infiniti151/acc-with-webui](https://github.com/Infiniti151/acc-with-webui) | — | ✅ |
+| Advanced Charging Controller (ACC) with WebUI | [Infiniti151/acc-with-webui](https://github.com/Infiniti151/acc-with-webui) | — | ⚠️ |
 | AK3-Sync | [fatalcoder524/AK3-Sync](https://github.com/fatalcoder524/AK3-Sync) | — | ✅ |
 | BCR | [chenxiaolong/BCR](https://github.com/chenxiaolong/BCR) | CallRecorder | ✅ |
 | BetterKnownInstalled (BKI) | [Pixel-Props/BetterKnownInstalled](https://github.com/Pixel-Props/BetterKnownInstalled) | — | ✅ |
@@ -18,7 +18,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Cofflon | [LyraVoid/Cofflon](https://github.com/LyraVoid/Cofflon) | — | ✅ |
 | ✨ COPG SPOOF ✨ | [AlirezaParsi/COPG](https://github.com/AlirezaParsi/COPG) | Spoofs | ✅ |
 | COPG-VD | [VD171/COPG-VD](https://github.com/VD171/COPG-VD) | Spoofs | ✅ |
-| CustomMyKeymint | [ITxiao6666/CustomMyKeymint](https://github.com/ITxiao6666/CustomMyKeymint) | Integrity | ✅ |
+| CustomMyKeymint | [ITxiao6666/CustomMyKeymint](https://github.com/ITxiao6666/CustomMyKeymint) | Integrity | ⚠️ |
 | deadhand (panic wipe) | [VD171/deadhand](https://github.com/VD171/deadhand) | Security | ✅ |
 | Device Faker | [Seyud/device_faker](https://github.com/Seyud/device_faker) | Spoofs | ✅ |
 | DirtySepolicy Bypass | [flipphoneguy/DirtySepolicy_Bypass](https://github.com/flipphoneguy/DirtySepolicy_Bypass) | RootHide | ✅ |
@@ -26,15 +26,15 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Duck ToolBox Lite | [eltavine/Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox) | Integrity | ✅ |
 | Encore Tweaks | [Rem01Gaming/encore](https://github.com/Rem01Gaming/encore) | Gaming | ✅ |
 | fgetpriority | [aerath-stuff/fgetpriority](https://github.com/aerath-stuff/fgetpriority) | — | ✅ |
-| GooglePhotos DeVanced | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ✅ |
+| GooglePhotos DeVanced | [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | — | ⚠️ |
 | HMA-OSS Zygisk | [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) | RootHide | ✅ |
-| Hybrid Mount | [Hybrid-Mount/meta-hybrid_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) | MetaModule | ✅ |
+| Hybrid Mount | [Hybrid-Mount/meta-hybrid_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) | MetaModule | ⚠️ |
 | KPatch-Next | [KernelSU-Next/KPatch-Next-Module](https://github.com/KernelSU-Next/KPatch-Next-Module) | — | ✅ |
 | LSPosed | [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) | LSPosed | ✅ |
 | LSPosed - Irena X | [silvzr/LSP-IrenaX](https://github.com/silvzr/LSP-IrenaX) | LSPosed | ✅ |
 | Magic Mount-rs | [Tools-cx-app/meta-magic_mount-rs](https://github.com/Tools-cx-app/meta-magic_mount-rs) | MetaModule | ✅ |
 | Magic V2Ray | [vincentng295/Magic_V2Ray](https://github.com/vincentng295/Magic_V2Ray) | — | ✅ |
-| NeoZygisk | [JingMatrix/NeoZygisk](https://github.com/JingMatrix/NeoZygisk) | Zygisk | ✅ |
+| NeoZygisk | [JingMatrix/NeoZygisk](https://github.com/JingMatrix/NeoZygisk) | Zygisk | ⚠️ |
 | NextBoard | [AlirezaParsi/NextBoard](https://github.com/AlirezaParsi/NextBoard) | — | ✅ |
 | NoMount | [maxsteeel/nomount](https://github.com/maxsteeel/nomount) | MetaModule | ✅ |
 | NoShot Zygisk | [LyraVoid/NoShot](https://github.com/LyraVoid/NoShot) | — | ✅ |
@@ -46,10 +46,10 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | Re-Malwack \| Not just a normal ad-blocker module ✨ | [ZG089/Re-Malwack](https://github.com/ZG089/Re-Malwack) | Adblocker | ✅ |
 | ReLSPosed | [ThePedroo/ReLSPosed](https://github.com/ThePedroo/ReLSPosed) | LSPosed | 🗄️ |
 | ReZygisk | [PerformanC/ReZygisk](https://github.com/PerformanC/ReZygisk) | Zygisk | ✅ |
-| SUSFS Guard (LKM) | [inforcqb/susfs4ksu-for-lkm](https://github.com/inforcqb/susfs4ksu-for-lkm) | SuSFS | ✅ |
+| SUSFS Guard (LKM) | [inforcqb/susfs4ksu-for-lkm](https://github.com/inforcqb/susfs4ksu-for-lkm) | SuSFS | ⚠️ |
 | SUSFS-FOR-KERNELSU | [sidex15/susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module) | SuSFS | ✅ |
 | TeeForge-CD | [mcxiaochenn/TeeForge-CD](https://github.com/mcxiaochenn/TeeForge-CD) | — | ✅ |
-| TEESimulator | [JingMatrix/TEESimulator](https://github.com/JingMatrix/TEESimulator) | Integrity | ✅ |
+| TEESimulator | [JingMatrix/TEESimulator](https://github.com/JingMatrix/TEESimulator) | Integrity | ⚠️ |
 | Tosya | [Rouyashiki/Tosya](https://github.com/Rouyashiki/Tosya) | — | ✅ |
 | Treat Wheel | [PerformanC/Treat-Wheel-Zygisk](https://github.com/PerformanC/Treat-Wheel-Zygisk) | RootHide | ✅ |
 | Tricky Addon - Update Target List | [KOWX712/Tricky-Addon-Update-Target-List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) | — | ✅ |
@@ -59,11 +59,11 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | VD Google | [VD171/VD-Google](https://github.com/VD171/VD-Google) | Google | ✅ |
 | VDBackup | [VD171/VD-Backup](https://github.com/VD171/VD-Backup) | Backup | ✅ |
 | VDInstaller | [VD171/VD-Installer](https://github.com/VD171/VD-Installer) | Installer | ✅ |
-| Vector | [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | LSPosed | ✅ |
+| Vector | [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | LSPosed | ⚠️ |
 | WiFi Config Tuner | [sms1sis/WiFi-Config-Tuner](https://github.com/sms1sis/WiFi-Config-Tuner) | — | ✅ |
 | Yet Another Bootloop Protector | [Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector) | Bootloop Protector | ✅ |
 | YukiZygisk | [Rouyashiki/YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | Zygisk | ✅ |
 | ZNNext | [VeryBaaad/ZNNext](https://github.com/VeryBaaad/ZNNext) | — | ✅ |
 | Zygisk - FuseHide | [XiaoTong6666/FuseHide](https://github.com/XiaoTong6666/FuseHide) | — | 🗄️ |
 | Zygisk Next | [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) | Zygisk | ✅ |
-| zygisk-detach | [j-hc/zygisk-detach](https://github.com/j-hc/zygisk-detach) | — | ✅ |
+| zygisk-detach | [j-hc/zygisk-detach](https://github.com/j-hc/zygisk-detach) | — | ⚠️ |
