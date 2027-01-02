@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26622,
+      "stars": 26625,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/AlirezaParsi/NextBoard",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 29,
+      "stars": 30,
       "repo": "AlirezaParsi/NextBoard",
       "webui": true,
       "versions": [
@@ -1309,7 +1309,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4276,
+      "stars": 4277,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/Rouyashiki/Tosya",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 141,
+      "stars": 142,
       "repo": "Rouyashiki/Tosya",
       "webui": false,
       "versions": [
