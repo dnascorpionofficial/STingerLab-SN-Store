@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26601,
+      "stars": 26602,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 652,
+      "stars": 653,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1200,7 +1200,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4844,
+      "stars": 4843,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1309,7 +1309,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4273,
+      "stars": 4274,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
