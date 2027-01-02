@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7817,
+      "stars": 7816,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4961,
+      "stars": 4960,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 654,
+      "stars": 655,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1827,7 +1827,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13740,
+      "stars": 13741,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -2038,7 +2038,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11982,
+      "stars": 11983,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
