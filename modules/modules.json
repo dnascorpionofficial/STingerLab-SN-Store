@@ -636,7 +636,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4958,
+      "stars": 4960,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -750,7 +750,7 @@
       "homepage": "https://github.com/LSPosed/LSPosed",
       "license": "",
       "category": "LSPosed",
-      "stars": 26615,
+      "stars": 26616,
       "repo": "LSPosed/LSPosed",
       "webui": false,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4401,
+      "stars": 4402,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
